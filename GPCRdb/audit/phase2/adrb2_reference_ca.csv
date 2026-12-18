@@ -1,0 +1,9 @@
+pdb,chain,residue,aa3,x,y,z,source_url
+2RH1,A,131,ARG,-24.520,36.762,6.342,https://files.rcsb.org/download/2RH1.pdb
+2RH1,A,268,GLU,-30.929,43.706,12.257,https://files.rcsb.org/download/2RH1.pdb
+2RH1,A,272,LEU,-29.359,37.599,13.151,https://files.rcsb.org/download/2RH1.pdb
+2RH1,A,326,TYR,-39.934,33.054,11.884,https://files.rcsb.org/download/2RH1.pdb
+3SN6,R,131,ARG,14.963,3.333,18.044,https://files.rcsb.org/view/3SN6.pdb
+3SN6,R,268,GLU,3.561,17.853,22.387,https://files.rcsb.org/view/3SN6.pdb
+3SN6,R,272,LEU,6.368,16.081,17.001,https://files.rcsb.org/view/3SN6.pdb
+3SN6,R,326,TYR,21.614,12.361,13.496,https://files.rcsb.org/view/3SN6.pdb

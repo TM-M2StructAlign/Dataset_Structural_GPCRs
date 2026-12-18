@@ -1,0 +1,3 @@
+file,state,retrieved_utc,sha256,coordinates_url,structure_url
+8WWK.pdb.gz,active,2026-12-18T16:19:56+00:00,41762a20c623ec63aa3607e1480b2c51b8e94e390b53ccbad24483f890c81651,https://files.rcsb.org/download/8WWK.pdb.gz,https://www.rcsb.org/structure/8WWK
+8YNS.cif.gz,inactive,2026-12-18T16:20:16+00:00,7616c2dfadfc96854e989f87d2817acfcb7f2e211d1e9d02c5371b8d8f9b2108,https://files.rcsb.org/download/8YNS.cif.gz,https://www.rcsb.org/structure/8YNS

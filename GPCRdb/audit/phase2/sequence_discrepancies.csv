@@ -1,0 +1,10 @@
+panel,id,accession,benchmark_aa,pdb_declared_aa,ca_aa,mapped_ca,same_length_differences_benchmark_to_pdb,unmapped_benchmark_ranges,tm_ca_coverage
+classA_001,adrb1_human,P08588,477,477,477,476,R389G,389,1.000000
+classA_002,mchr1_human,Q99705,422,353,353,353,,1-69,1.000000
+classA_002,npy4r_human,P50391,375,375,375,374,R240C,240,1.000000
+classA_003,fshr_human,P23945,695,695,695,694,N680S,680,1.000000
+classA_003,tshr_human,P16473,764,764,764,763,D727E,727,1.000000
+classA_004,oxer1_human,Q8TDS5,423,384,384,384,,1-39,1.000000
+classB2,celr1_human,Q9NYQ6-2,3014,1397,1397,1394,,1395-3014,0.000000
+classB2,agrg4_human,Q8IZF6,3080,,267,267,,1-2721;2736;2879-2883;2926-2930;3000-3080,1.000000
+classB2,agrv1_human,Q8WXG9-4,6306,1466,1466,1460,,1461-6306,0.000000
