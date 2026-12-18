@@ -1,0 +1,3 @@
+state,method,model_date,file,zip_sha256,retrieved_utc,source_url
+active,AFMS,2024-05-15,ClassA_lshr_human_Active_AFMS_2024-05-15_GPCRdb.zip,e127b72429e89ff5b0afbe580dcfe54fc1cb187c3f4ecc18292048acad74aa00,2026-12-18T16:31:15+00:00,https://gpcrdb.org/structure/structure_models/receptor/lshr_human_active
+inactive,AF,2024-05-15,ClassA_lshr_human_Inactive_AF_2024-05-15_GPCRdb.zip,1e1ee002346cbdf8fa8822429fb18f7e52e17cff05f704b755d415d66ac227bf,2026-12-18T16:31:15+00:00,https://gpcrdb.org/structure/structure_models/receptor/lshr_human_inactive

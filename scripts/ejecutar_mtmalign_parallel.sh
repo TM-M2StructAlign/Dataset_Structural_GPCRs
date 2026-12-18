@@ -1,10 +1,11 @@
 
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -euo pipefail
 
 # Directorio que contiene las subcarpetas de los datasets
-BASE_DIR="/home/azureuser/Dataset_Structural_GPCRs/GPCRdb/alphafold_pdb"
+BASE_DIR="$BENCHMARK_DATA_ROOT/alphafold_pdb"
 
 # Ejecutable compilado de mTM-align
 MTMALIGN_BIN="/home/azureuser/mTM-align/src/mTM-align"
@@ -64,10 +65,19 @@ ejecutar_dataset() {
     START_TIME=$(date +%s)
 
     cd "$OUTPUT_DIR"
+    local resolved_list="$OUTPUT_DIR/pdb_inputs.txt"
+    local entry model
+    while IFS= read -r entry || [[ -n "$entry" ]]; do
+        entry="${entry%$'\r'}"
+        [[ -n "$entry" ]] || continue
+        model="$BASE_DIR/$DATASET_NAME/${entry##*/}"
+        [[ -f "$model" ]] || { echo "PDB ausente: $model" >&2; return 1; }
+        printf '%s\n' "$model"
+    done < "$INPUT_LIST" > "$resolved_list"
 
    /usr/bin/time -v \
     "$MTMALIGN_BIN" \
-    -i "$INPUT_LIST" \
+    -i "$resolved_list" \
     -o "$OUTPUT_DIR/result.pdb" \
     -outdir "$OUTPUT_DIR" \
     > "$OUTPUT_DIR/stdout.log" \
@@ -80,7 +90,7 @@ ejecutar_dataset() {
     {
         echo
         echo "Dataset: $DATASET_NAME"
-        echo "Input list: $INPUT_LIST"
+        echo "Input list: $resolved_list"
         echo "Número de PDB: $NUM_PDB"
         echo "Tiempo total en segundos: $ELAPSED"
         echo "Código de salida: $STATUS"

@@ -1,0 +1,7 @@
+Retinal/opn3_human.pdb
+Retinal/opn4_human.pdb
+Retinal/opn5_human.pdb
+Retinal/opsb_human.pdb
+Retinal/opsd_human.pdb
+Retinal/opsg_human.pdb
+Retinal/opsr_human.pdb

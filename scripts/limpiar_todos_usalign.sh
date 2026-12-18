@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -u
 set -o pipefail
 
 # Directorio que contiene las carpetas de los datasets
-BASE_DIR="${1:-/home/azureuser/Dataset_Structural_GPCRs/GPCRdb/precomputed}"
+BASE_DIR="${1:-$BENCHMARK_DATA_ROOT/precomputed}"
 
 LOG_FILE="${BASE_DIR}/limpieza_usalign.log"
 ERROR_LOG="${BASE_DIR}/limpieza_usalign_errors.log"

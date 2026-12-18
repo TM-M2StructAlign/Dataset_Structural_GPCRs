@@ -1,0 +1,2 @@
+Steroid/gpbar_human.pdb
+Steroid/gper1_human.pdb

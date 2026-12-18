@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -Eeuo pipefail
 
 PROJECT_DIR="${PROJECT_DIR:-/home/azureuser}"
 JAR_FILE="${JAR_FILE:-$PROJECT_DIR/TM-MSAStructAligner.jar}"
 EXECUTIONS_DIR="${EXECUTIONS_DIR:-/home/azureuser/results_tm_m2structalign/ejecuciones}"
-REFERENCE_DIR="${REFERENCE_DIR:-/home/azureuser/Dataset_Structural_GPCRs/GPCRdb/reference_alignments}"
-TOPOLOGY_DIR="${TOPOLOGY_DIR:-/home/azureuser/Dataset_Structural_GPCRs/GPCRdb/sequences/tmregions}"
+REFERENCE_DIR="${REFERENCE_DIR:-$BENCHMARK_REFERENCE_ROOT}"
+TOPOLOGY_DIR="${TOPOLOGY_DIR:-$BENCHMARK_DATA_ROOT/sequences/tmregions}"
 OUTPUT_DIR="${OUTPUT_DIR:-/home/azureuser/results_tm_m2structalign/evaluation}"
 
 GLOBAL_OUTPUT="${GLOBAL_OUTPUT:-$OUTPUT_DIR/all_datasets_evaluation.csv}"

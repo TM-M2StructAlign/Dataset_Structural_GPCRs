@@ -1,6 +1,8 @@
 import os
 import shutil
 
+from dataset_paths import data_root
+
 # =============================
 # RUTAS FUENTE (PLANAS)
 # =============================
@@ -12,7 +14,7 @@ WEIGHT_SRC = r"D:\Nube\TM-MSA\AlphaFolds2\script\weights"
 # =============================
 # RUTAS DESTINO (AGRUPADAS)
 # =============================
-GPCR_BASE = r"D:\Nube\TM-MSA\Datasets\GPCRdb"
+GPCR_BASE = data_root()
 
 PDB_DST = os.path.join(GPCR_BASE, "alphafold_pdb")
 JSON_DST = os.path.join(GPCR_BASE, "alphafold_json")
@@ -22,7 +24,7 @@ WEIGHT_DST = os.path.join(GPCR_BASE, "weights")
 # =============================
 # FASTA POR CLASE
 # =============================
-FASTA_CLASSES_DIR = r"D:\Nube\TM-MSA\Datasets\GPCRdb\sequences\fasta"
+FASTA_CLASSES_DIR = GPCR_BASE / "sequences/fasta"
 
 # =============================
 # LEER IDS DESDE FASTA

@@ -245,6 +245,10 @@ def audit(db, output, donor, evidence):
     groups = dict.fromkeys(row["panel"] for row in records)
     sequences = {p: fasta(db / "sequences" / "fasta" / f"{p}.fasta") for p in groups}
     topology = {p: topologies(db / "sequences" / "tmregions" / f"{p}_predicted_topologies.3line") for p in groups}
+    topology_sources = db / "sequences/tmregions/topology_sources.csv"
+    installed_topology = {r["id"]: r for r in table(topology_sources)} if topology_sources.is_file() else {}
+    structural_inputs = db / "structural_inputs.csv"
+    installed_models = {r["id"]: r for r in table(structural_inputs) if r["dataset_root"] == "."} if structural_inputs.is_file() else {}
     gpcrdb_states = model_refs(phase1 / "models.tsv")
     phase1_ids = {r["id"]: r for r in table(phase1 / "manifest.csv")}
     seen = set()
@@ -268,9 +272,13 @@ def audit(db, output, donor, evidence):
                     tm_status = "absent"
                     if tm_sequence == sequence:
                         tm_positions = {i for i, value in enumerate(tm_symbols, 1) if value == "M"}
-                        tm_status = "historical_DeepTMHMM_exact_sequence"
+                        installed = installed_topology.get(entry)
+                        if installed and sha256(tm_symbols.encode()).hexdigest() == installed["mask_sha256"]:
+                            tm_status = installed["source"]
+                        else:
+                            tm_status = "historical_DeepTMHMM_exact_sequence" if row["source"] == "historical" else "unverified_topology_source"
                     elif tm_sequence:
-                        tm_status = "historical_DeepTMHMM_sequence_mismatch"
+                        tm_status = "topology_sequence_mismatch"
                     result.update(tm_source=tm_status, tm_residues=len(tm_positions) if tm_positions else "")
                     model_id = entry if entry in gpcrdb_states else phase1_ids[entry]["model_id"]
                     result.update(gpcrdb_model_id=model_id, gpcrdb_reported_model_states=";".join(sorted(gpcrdb_states.get(model_id, []))))
@@ -286,6 +294,13 @@ def audit(db, output, donor, evidence):
                         result.update(local_pdb=dest.relative_to(output).as_posix(), model_scope="staged_candidate")
                     if model.is_file():
                         result.update(inspect_model(row, model, sequence, tm_positions, writer))
+                        installed = installed_models.get(entry)
+                        if installed and installed["pdb_sha256"] == result["pdb_sha256"]:
+                            result["model_source"] = installed["model_source"]
+                            result["pdb_date"] = installed["model_date"]
+                            if installed["model_state"] != "unassigned":
+                                result["local_model_state"] = "predicted_" + installed["model_state"]
+                            result["state_evidence"] = installed["model_url"]
                         annotation = annotations.get(entry)
                         if annotation and all(result.get(key) == annotation[key] for key in ("pdb_sha256", "pdb_id", "receptor_chain", "model_accession")):
                             result.update(local_model_state=annotation["state"], state_evidence=annotation["evidence"])
@@ -340,10 +355,10 @@ def audit(db, output, donor, evidence):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("db", type=Path, help="GPCRdb directory with the Phase 1 manifest")
+    parser.add_argument("db", type=Path, help="Data directory with the Phase 1 manifest")
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--donor-pdb", type=Path, help="Local AlphaFold source or the archived candidate_models path")
-    parser.add_argument("--evidence-dir", type=Path, help="Curated reference CSV directory (default: GPCRdb/audit/phase2)")
+    parser.add_argument("--evidence-dir", type=Path, help="Curated reference CSV directory (default: <data-root>/audit/phase2)")
     args = parser.parse_args()
     db = args.db.resolve()
     audit(db, args.output.resolve(), args.donor_pdb.resolve() if args.donor_pdb else None,

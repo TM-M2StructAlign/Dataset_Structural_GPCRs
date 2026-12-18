@@ -1,0 +1,12 @@
+Nucleotide/aa1r_human.pdb
+Nucleotide/aa2ar_human.pdb
+Nucleotide/aa2br_human.pdb
+Nucleotide/aa3r_human.pdb
+Nucleotide/p2ry1_human.pdb
+Nucleotide/p2ry2_human.pdb
+Nucleotide/p2ry4_human.pdb
+Nucleotide/p2ry6_human.pdb
+Nucleotide/p2y11_human.pdb
+Nucleotide/p2y12_human.pdb
+Nucleotide/p2y13_human.pdb
+Nucleotide/p2y14_human.pdb

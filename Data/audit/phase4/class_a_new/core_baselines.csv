@@ -1,0 +1,11 @@
+panel,state,method,SOPwTP,lDDT,relative_file
+Alicarboxylic_acid,active,control_center_star,4591.0,0.6791826987363355,active/precomputed/Alicarboxylic_acid/control_center_star_Alicarboxylic_acid.fasta
+Alicarboxylic_acid,inactive,control_center_star,4591.0,0.6646925737707399,inactive/precomputed/Alicarboxylic_acid/control_center_star_Alicarboxylic_acid.fasta
+Melatonin,active,control_center_star,1309.0,0.900626200134117,active/precomputed/Melatonin/control_center_star_Melatonin.fasta
+Melatonin,inactive,control_center_star,1309.0,0.9101558448796091,inactive/precomputed/Melatonin/control_center_star_Melatonin.fasta
+Nucleotide,active,control_center_star,-15058.0,0.4845140488068637,active/precomputed/Nucleotide/control_center_star_Nucleotide.fasta
+Nucleotide,inactive,control_center_star,-15058.0,0.4885911696277149,inactive/precomputed/Nucleotide/control_center_star_Nucleotide.fasta
+Proton,active,control_center_star,3250.0,0.727108401470008,active/precomputed/Proton/control_center_star_Proton.fasta
+Proton,inactive,control_center_star,3250.0,0.7298731642955988,inactive/precomputed/Proton/control_center_star_Proton.fasta
+Steroid,active,control_center_star,-98.0,0.4361498338617777,active/precomputed/Steroid/control_center_star_Steroid.fasta
+Steroid,inactive,control_center_star,-98.0,0.44452368924162183,inactive/precomputed/Steroid/control_center_star_Steroid.fasta

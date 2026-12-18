@@ -1,0 +1,12 @@
+panel,id,decision,local_pdb,receptor_chain,ca_coverage,tm_ca_coverage,local_distance_index,index_relationship
+classA_001,adrb1_human,hold_sequence_coverage_or_isoform,alphafold_pdb/classA_001/adrb1_human.pdb,A,0.997904,1.000000,distances/classA_001/adrb1_human_idx.csv,matches_chain_numbering
+classA_002,mchr1_human,hold_sequence_coverage_or_isoform,alphafold_pdb/classA_002/mchr1_human.pdb,A,0.836493,1.000000,distances/classA_002/mchr1_human_idx.csv,matches_chain_numbering
+classA_002,npy4r_human,hold_sequence_coverage_or_isoform,alphafold_pdb/classA_002/npy4r_human.pdb,A,0.997333,1.000000,distances/classA_002/npy4r_human_idx.csv,matches_chain_numbering
+classA_003,fshr_human,hold_sequence_coverage_or_isoform,alphafold_pdb/classA_003/fshr_human.pdb,A,0.998561,1.000000,distances/classA_003/fshr_human_idx.csv,matches_chain_numbering
+classA_003,tshr_human,hold_sequence_coverage_or_isoform,alphafold_pdb/classA_003/tshr_human.pdb,A,0.998691,1.000000,distances/classA_003/tshr_human_idx.csv,matches_chain_numbering
+classA_004,oxer1_human,hold_sequence_coverage_or_isoform,alphafold_pdb/classA_004/oxer1_human.pdb,A,0.907801,1.000000,distances/classA_004/oxer1_human_idx.csv,matches_chain_numbering
+classB2,celr1_human,hold_sequence_coverage_or_isoform,alphafold_pdb/classB2/celr1_human.pdb,A,0.462508,0.000000,,
+classB2,celr2_human,hold_missing_pdb,,,,,,
+classB2,celr3_human,hold_missing_pdb,,,,,,
+classB2,agrg4_human,hold_sequence_coverage_or_isoform,alphafold_pdb/classB2/agrg4_human.pdb,E,0.086688,1.000000,,
+classB2,agrv1_human,hold_sequence_coverage_or_isoform,alphafold_pdb/classB2/agrv1_human.pdb,A,0.231526,0.000000,,

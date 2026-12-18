@@ -4,26 +4,20 @@ import csv
 import re
 from pathlib import Path
 
+from dataset_paths import data_root
+
 
 # ============================================================
 # CONFIGURACIÓN
 # ============================================================
 
-FASTA_BASE = Path(
-    r"C:\GDrive2026\TM-MSA\Datasets\GPCRdb\sequences\fasta"
-)
+FASTA_BASE = data_root() / "sequences/fasta"
 
-PDB_BASE = Path(
-    r"C:\GDrive2026\TM-MSA\Datasets\GPCRdb\alphafold_pdb"
-)
+PDB_BASE = data_root() / "alphafold_pdb"
 
-OUTPUT_DIR = Path(
-    r"C:\GDrive2026\TM-MSA\Datasets\GPCRdb\missing_pdb_by_family"
-)
+OUTPUT_DIR = data_root() / "missing_pdb_by_family"
 
-REPORT_CSV = Path(
-    r"C:\GDrive2026\TM-MSA\Datasets\GPCRdb\missing_pdb_report.csv"
-)
+REPORT_CSV = data_root() / "missing_pdb_report.csv"
 
 # Extensiones FASTA aceptadas
 FASTA_EXTENSIONS = {".fasta", ".fa", ".fas"}

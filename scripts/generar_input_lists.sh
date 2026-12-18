@@ -1,9 +1,10 @@
 
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -euo pipefail
 
-BASE_DIR="/home/azureuser/Dataset_Structural_GPCRs/GPCRdb/alphafold_pdb"
+BASE_DIR="$BENCHMARK_DATA_ROOT/alphafold_pdb"
 
 if [[ ! -d "$BASE_DIR" ]]; then
     echo "ERROR: No existe el directorio:"
@@ -35,7 +36,9 @@ for DATASET_DIR in "$BASE_DIR"/*; do
         -iname "*.pdb" \
         -print0 |
         sort -z |
-        tr '\0' '\n' > "$INPUT_LIST"
+        while IFS= read -r -d '' pdb; do
+            printf '%s/%s\n' "$DATASET_NAME" "${pdb##*/}"
+        done > "$INPUT_LIST"
 
     NUM_PDB=$(wc -l < "$INPUT_LIST")
 

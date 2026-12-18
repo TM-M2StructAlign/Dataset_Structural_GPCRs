@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -u
 
@@ -7,7 +8,7 @@ set -u
 # ============================================================
 
 USALIGN_BIN="/home/azureuser/USalign"
-DATA_ROOT="/home/azureuser/Dataset_Structural_GPCRs/GPCRdb/alphafold_pdb"
+DATA_ROOT="$BENCHMARK_DATA_ROOT/alphafold_pdb"
 RESULTS_ROOT="/home/azureuser/results_usalign"
 
 # Solo existen tres trabajos seleccionados

@@ -27,6 +27,8 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
+from dataset_paths import data_root
+
 try:
     import matplotlib.pyplot as plt
     import numpy as np
@@ -65,7 +67,7 @@ class Solution:
 ROOT = Path(r"C:\GDrive2026\TM-MSA\Pruebas2")
 EXECUTIONS_ROOT = ROOT / "ejecuciones"
 OUTPUT_ROOT = EXECUTIONS_ROOT / "resultados"
-BASELINES_ROOT = Path(r"C:\GDrive2026\TM-MSA\Datasets\GPCRdb\precomputed")
+BASELINES_ROOT = data_root() / "precomputed"
 
 FUN_NAME = "FUN.tsv"
 F1_NAME = "topology-aware Sum-of-Pairs"

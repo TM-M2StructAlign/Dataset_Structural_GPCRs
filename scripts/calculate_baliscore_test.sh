@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 BASE="$HOME/results_tm_m2structalign/ejecuciones"
-REF_BASE="$HOME/Dataset_Structural_GPCRs/GPCRdb/reference_alignments"
+REF_BASE="$BENCHMARK_REFERENCE_ROOT"
 BALI="bali_score"
 
 # Archivo CSV de salida

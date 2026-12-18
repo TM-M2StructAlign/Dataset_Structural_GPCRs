@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -u
 
@@ -6,7 +7,7 @@ set -u
 EXEC_BASE="$HOME/results_tm_m2structalign/ejecuciones"
 
 # PDB AlphaFold organizados por dataset
-PDB_BASE="$HOME/Dataset_Structural_GPCRs/GPCRdb/alphafold_pdb"
+PDB_BASE="$BENCHMARK_DATA_ROOT/alphafold_pdb"
 
 # Destino de las DB de FoldMason
 DB_BASE="$HOME/foldmason_lddt/db"

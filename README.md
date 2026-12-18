@@ -1,4 +1,4 @@
-# GPCRdb Structural Alignment Benchmark Dataset
+# Human GPCR Structural Alignment Benchmark Dataset
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23243974.svg)](https://doi.org/10.5281/zenodo.23243974)
 
@@ -9,10 +9,10 @@ The dataset integrates **sequence data, AlphaFold2-predicted structures, distanc
 It is designed to support **reproducible research** in structural bioinformatics, topology-aware alignment, and multi-objective optimization of MSAs.
 
 **Dataset Overview:**
-- **Phase 1 candidate:** 316 human GPCR sequences across 15 panels
+- **Revision candidate:** 316 human GPCR sequences across 15 panels
 - **Coverage:** Nine historical panels and six additional Class A panels
 - **Sequence source:** GPCRdb, with UniProt-linked identifiers used for structure retrieval
-- **Structure data:** AlphaFold Protein Structure Database coordinate models (PDB) and Predicted Aligned Error records (JSON)
+- **Structure data:** Predicted coordinates from AlphaFold DB and GPCRdb, with PAE records where available
 - **Alignment tools evaluated:** sequence-based baselines plus major structure-based tools
 - **New additions:** dedicated experiment outputs and workflow scripts for Mustang, Caretta, mTM-align, FoldMason, and US-align
 
@@ -48,7 +48,7 @@ The companion data-article manuscript is maintained in [TM-M2StructAlign_Dataset
 
 ## Phase 1 sequence inventory
 
-The local candidate contains 316 human receptor sequences in 15 panels. The nine historical panels retain their membership, identifiers, order, and sequences. The six added Class A panels are provisional until their GPCRdb classification, UniProt identity, and experimental inputs have been verified.
+The local candidate contains 316 human receptor sequences in 15 panels. The nine historical panels retain their membership, identifiers, order, and sequences. The six added Class A panels have runnable Transept inputs, with the model-state and topology qualifications described below.
 
 | Panel | Receptors |
 | --- | ---: |
@@ -69,7 +69,7 @@ The local candidate contains 316 human receptor sequences in 15 panels. The nine
 | Proton | 4 |
 | **Total** | **316** |
 
-[The panel inventory](GPCRdb/sequences/panel_inventory.csv) records counts and FASTA hashes. [The sequence manifest](GPCRdb/sequences/manifest.csv) records the ordered receptors and sequence hashes. [The Phase 1 audit](GPCRdb/audit/phase1/README.md) documents source snapshots, unresolved groups and reproducibility. The seven reduced panels and their original artifacts are available in the archived release.
+[The panel inventory](Data/sequences/panel_inventory.csv) records counts and FASTA hashes. [The sequence manifest](Data/sequences/manifest.csv) records the ordered receptors and sequence hashes. [The Phase 1 audit](Data/audit/phase1/README.md) documents source snapshots, unresolved groups and reproducibility. The seven reduced panels and their original artifacts are available in the archived release.
 
 ---
 
@@ -77,12 +77,13 @@ The local candidate contains 316 human receptor sequences in 15 panels. The nine
 
 | Path | Contents |
 | --- | --- |
-| `GPCRdb/sequences/` | Panel FASTA, active inventory and receptor manifest, historical CSV, GFF3 and topology files |
-| `GPCRdb/alphafold_pdb/` and `GPCRdb/alphafold_json/` | Existing structures and PAE records |
-| `GPCRdb/distances/` and `GPCRdb/weights/` | Existing residue distances and confidence weights |
-| `GPCRdb/reference_alignments/` | Existing GPCRdb-derived alignments |
-| `GPCRdb/precomputed/` | Existing full-panel baselines and alignment files |
-| `GPCRdb/audit/phase1/` | Input snapshots, audit records, checksums and archive inventory |
+| `Data/sequences/` | Panel FASTA, active inventory and receptor manifest, historical CSV, GFF3 and topology files |
+| `Data/alphafold_pdb/` and `Data/alphafold_json/` | Coordinate models and available PAE records |
+| `Data/distances/` and `Data/weights/` | Cα distances, residue indices and available confidence weights |
+| `Data/GPCRdb_reference_alignments/` | Historical full-length alignments and numbered GPCRdb reference views |
+| `Data/precomputed/` | Historical full-panel alignments and sequence-only controls for the six additions |
+| `Data/conditions/active/` and `Data/conditions/inactive/` | Transept data roots for the matched prediction sets of the six added panels |
+| `Data/audit/phase1/` | Input snapshots, audit records, checksums and archive inventory |
 | `Tests/` | Historical execution outputs and reports from v1.0.0 |
 | `scripts/` | Data utilities and historical alignment workflows |
 
@@ -97,30 +98,35 @@ The local candidate contains 316 human receptor sequences in 15 panels. The nine
 - **Transmembrane regions:** Pre-identified and annotated TM regions for each protein
 
 ### Structural Data
-- **AlphaFold Protein Structure Database records:**
-  - **PDB format** (`alphafold_pdb/`): Predicted coordinate models used for structural analysis
-  - **JSON format** (`alphafold_json/`): Predicted Aligned Error (PAE) records associated with the retrieved models
+- **PDB format** (`alphafold_pdb/`): Predicted coordinate models used for structural analysis
+- **JSON format** (`alphafold_json/`): Available Predicted Aligned Error (PAE) records associated with the retrieved models. The new GPCRdb PDB export did not contain PAE.
 
 ### Derived Data
 - **Distance Matrices** (`distances/`): Pairwise Cα distance matrices computed from the predicted structures
 - **Weights** (`weights/`): Auxiliary PAE-derived confidence-weight matrices retained for reproducible confidence-aware analyses and alternative scoring workflows. These matrices are not consumed by the current TM-M2StructAlign structural objective.
 
-### Reference Alignments (`reference_alignments/`)
-The existing GPCRdb-derived reference alignments correspond to historical full panels. Reference coverage and generic-number annotations will be audited during the revision.
+### Reference Alignments (`GPCRdb_reference_alignments/`)
+The full-length references at this directory level correspond to the nine historical panels. The `tm1_tm7/` and `tm1_tm7_h8/` views and their column maps cover all 15 panels. `numbered_residue_map.csv` maps their reference positions to the complete FASTA sequences. Use the views for masked evaluation of numbered residues. Full-length references for the six additional panels are pending.
 
 ---
 
 ## Software evaluation results
 
-`GPCRdb/precomputed/baselines.csv` indexes existing alignment outputs for the nine historical full panels. `Tests/` holds historical runs, including reduced-panel results for reproducibility. Use the sequence inventory to determine current panel membership.
+`Data/precomputed/baselines.csv` indexes existing alignment outputs for the nine historical full panels. `Tests/` holds historical runs, including reduced-panel results for reproducibility. Use the sequence inventory to determine current panel membership.
 
-The six added panels currently contain sequence data. Structure selection, topology and reference alignment validation are required before experimental use.
+The [RMSD and quality-control audit](Data/audit/phase5/README.md) documents the archived Caretta and mTM-align outputs and the current RMSD diagnostic using GPCRdb-numbered TM1–TM7 positions. It reports the paired Cα count and coverage for each comparison.
+
+The six added panels have de novo sequence-only controls generated by center-star alignment. Those controls support loading and scoring checks. The protocol's sequence and structure baselines remain to be generated.
 
 ---
 
 ## Usage
 
-Use `GPCRdb/sequences/fasta/` for candidate sequences. For the archived workflows and their experimental inputs, use the exact v1.0.0 snapshot. Phase 1 prepares membership for the revised benchmark. Experimental evaluation with Transept requires the structural and reference audits and a frozen release.
+Use `Data` as Transept's `--data-root` and select a panel by its FASTA filename stem, for example `--dataset Nucleotide`. The main root contains full FASTA and topology records, PDBs, matrices and residue indices for the 32 added receptors. It uses 31 models labelled inactive by GPCRdb as the default structural input. Retinal includes an exact-sequence AlphaFold DB model for `opsr_human` with unassigned state. `opsb_human` and `opsr_human` use curated GPCRdb TM1–TM7 masks in the 3-line topology format. The other 30 receptors use sequence-matched DeepTMHMM annotations. [Topology sources](Data/sequences/tmregions/topology_sources.csv) · [Structural inputs and SHA-256 hashes](Data/structural_inputs.csv).
+
+For the matched-state comparison, use `--data-root Data/conditions/active` and `--data-root Data/conditions/inactive` with the same panel name. The two roots have identical receptor sets, sequences, topology and controls, and each uses the model for its indicated state. Retinal contains six matched receptors in each root. State labels are prediction annotations. Six pairs flagged by geometric screening and the two provisional Retinal TM masks remain under review. [Structural selection](Data/audit/phase2/class_a_selection/README.md) · [Transept loading and scoring checks](Data/audit/phase4/installed_class_a/README.md).
+
+The revised tree uses `Data/` for the benchmark and `Data/GPCRdb_reference_alignments/` for reference alignments. It is the local candidate for the proposed v2.0.0 release. See the [migration notes and verification procedure](Data/audit/phase6/README.md). Use the exact v1.0.0 snapshot for archived workflows and their experimental inputs.
 
 ---
 
@@ -148,13 +154,19 @@ Cedeño-Muñoz, J., Zambrano-Vega, C., and Nebro, A. J. *TM-M2StructAlign: A Mul
 
 ## License and Terms of Use
 
-The **compiled and derived dataset** is released under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license, as indicated in the Zenodo record.
+The **archived v1.0.0 dataset** was released under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license, as indicated in its Zenodo record.
 
 Upstream sequence, annotation, and structure resources retain their respective licenses, terms of use, and attribution requirements. Users reusing GPCRdb, UniProt-linked, or AlphaFold Protein Structure Database records should also comply with the conditions of the corresponding upstream resource.
 
 ---
 
 ## Changelog
+
+### Proposed v2.0.0 (local candidate)
+
+- Renamed the active data root and GPCRdb reference directory.
+- Installed the six validated Class A inputs and paired state datasets, numbered reference views and quality-control audits.
+- Made the baseline index and structure-aligner lists portable across checkouts.
 
 ### Phase 1 (local candidate)
 - Added 32 provisional Class A sequences and verified membership of the 15-panel candidate.

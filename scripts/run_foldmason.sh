@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 set -euo pipefail
 
 ###############################################################################
 # CONFIGURACIÓN
 ###############################################################################
 
-DATASET_ROOT="$HOME/Dataset_Structural_GPCRs/GPCRdb/alphafold_pdb"
+DATASET_ROOT="$BENCHMARK_DATA_ROOT/alphafold_pdb"
 RESULT_ROOT="$HOME/FoldMason_results"
 
 FOLDMASON_BIN="$HOME/foldmason/bin/foldmason"

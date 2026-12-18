@@ -1,13 +1,12 @@
 #!/bin/bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 ###############################################################################
 # Ejecutar MUSTANG en paralelo para todos los datasets GPCR
 ###############################################################################
 
-ROOT="/home/azureuser/Dataset_Structural_GPCRs"
-
-INPUT_DIR="${ROOT}/GPCRdb/alphafold_pdb"
-OUTPUT_DIR="${ROOT}/GPCRdb/Mustang"
+INPUT_DIR="$BENCHMARK_DATA_ROOT/alphafold_pdb"
+OUTPUT_DIR="$BENCHMARK_DATA_ROOT/Mustang"
 
 MUSTANG_BIN="/home/azureuser/MUSTANG/bin/mustang"
 
@@ -35,11 +34,26 @@ run_mustang() {
     mkdir -p "${outdir}"
 
     log_file="${outdir}/${dataset}.log"
+    local resolved_desc="${outdir}/pdb_inputs.txt"
+    local line model
+    {
+        printf '> %s/%s\n' "$INPUT_DIR" "$dataset"
+        while IFS= read -r line || [[ -n "$line" ]]; do
+            line="${line%$'\r'}"
+            [[ "$line" == "+ "* ]] || continue
+            model="${line#+ }"
+            [[ -f "$INPUT_DIR/$dataset/$model" ]] || {
+                echo "PDB ausente: $INPUT_DIR/$dataset/$model" >&2
+                return 1
+            }
+            printf '+ %s\n' "$model"
+        done < "$desc"
+    } > "$resolved_desc"
 
     echo "[$(date '+%Y-%m-%d %H:%M:%S')] Iniciando ${dataset}"
 
     "${MUSTANG_BIN}" \
-        -f "${desc}" \
+        -f "$resolved_desc" \
         -o "${prefix}" \
         -F fasta \
         -s ON \
@@ -59,7 +73,6 @@ run_mustang() {
     return "${status}"
 }
 
-export ROOT
 export INPUT_DIR
 export OUTPUT_DIR
 export MUSTANG_BIN

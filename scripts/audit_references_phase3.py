@@ -8,6 +8,8 @@ import re
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
+from dataset_paths import reference_root
+
 XML = {"s": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 TM = tuple(f"TM{i}" for i in range(1, 8))
 SEGMENTS = TM + ("H8",)
@@ -205,11 +207,13 @@ def audit(db, output, sources):
     sequences = {p: fasta(db / "sequences/fasta" / f"{p}.fasta") for p in panels}
     historic = {}
     for panel in panels:
-        path = db / "reference_alignments" / f"{panel}.fasta"
+        path = reference_root(db) / f"{panel}.fasta"
         historic[panel] = fasta(path) if path.is_file() else {}
         if len({len(seq) for seq in historic[panel].values()}) > 1:
             raise ValueError(f"Historical alignment is not rectangular: {panel}")
-    historical_tm = {p: topology(db/"sequences/tmregions"/f"{p}_predicted_topologies.3line") for p in panels}
+    historical_panels = {row["panel"] for row in rows if row["source"] == "historical"}
+    historical_tm = {p: topology(db/"sequences/tmregions"/f"{p}_predicted_topologies.3line")
+                     for p in historical_panels}
     extra_tm = topology(sources / "supplemental_deeptmhmm.3line")
     raw = source_numbered(sources)
     priority = db / "audit/phase2/priority_sequence_verification.csv"
@@ -232,7 +236,7 @@ def audit(db, output, sources):
         per_receptor[name] = sites
         discrep.extend(excluded)
         historical_col, old_status = history_mapping(historic[panel].get(name), seq)
-        topo = historical_tm[panel].get(name)
+        topo = historical_tm.get(panel, {}).get(name)
         tm_source = "historical" if topo else "supplemental_exact_match" if name in extra_tm else "absent"
         topo = topo or extra_tm.get(name)
         if topo and topo[0] != seq:

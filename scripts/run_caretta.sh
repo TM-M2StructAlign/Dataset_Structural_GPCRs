@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -u
 set -o pipefail
@@ -8,7 +9,7 @@ set -o pipefail
 ###############################################################################
 
 # Carpeta que contiene classA_001, classB1, classC, etc.
-INPUT_ROOT="${1:-$HOME/Dataset_Structural_GPCRs/GPCRdb/alphafold_pdb}"
+INPUT_ROOT="${1:-$BENCHMARK_DATA_ROOT/alphafold_pdb}"
 
 # Carpeta donde se guardarán los resultados
 OUTPUT_ROOT="${2:-$HOME/results/caretta}"

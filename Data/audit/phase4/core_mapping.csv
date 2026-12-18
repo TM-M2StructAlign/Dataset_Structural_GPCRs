@@ -1,0 +1,7 @@
+state,receptor,status,identity,coverage,comparable_control_contact
+"active","fshr_human","NUMBERED","1.0","1.0","true"
+"active","lshr_human","NUMBERED","1.0","1.0","true"
+"active","tshr_human","NUMBERED","1.0","1.0","true"
+"inactive","fshr_human","NUMBERED","1.0","1.0","true"
+"inactive","lshr_human","NUMBERED","1.0","1.0","true"
+"inactive","tshr_human","NUMBERED","1.0","1.0","true"

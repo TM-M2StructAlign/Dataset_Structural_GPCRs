@@ -2,11 +2,13 @@ import os
 import numpy as np
 from Bio.PDB import PDBParser
 
+from dataset_paths import data_root
+
 # ============================================================
 # CONFIGURACIÓN (ajusta si cambias rutas)
 # ============================================================
-PDB_ROOT = r"D:\Nube\TM-MSA\Datasets\GPCRdb\alphafold_pdb"   # contiene subcarpetas classA_001, classA_002, ...
-OUT_ROOT = r"D:\Nube\TM-MSA\Datasets\GPCRdb\distances"      # se crearán subcarpetas equivalentes
+PDB_ROOT = data_root() / "alphafold_pdb"   # contiene subcarpetas classA_001, classA_002, ...
+OUT_ROOT = data_root() / "distances"      # se crearán subcarpetas equivalentes
 
 CONTACT_ATOM = "CA"
 MAX_DIST = 50.0

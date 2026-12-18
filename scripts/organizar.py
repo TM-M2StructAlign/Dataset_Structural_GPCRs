@@ -1,17 +1,19 @@
 import os
 import shutil
 
+from dataset_paths import data_root
+
 # ----------------------------
 # RUTAS
 # ----------------------------
-FASTA_DIR = r"D:\Nube\TM-MSA\Datasets\GPCRdb\sequences\fasta"
+FASTA_DIR = data_root() / "sequences/fasta"
 
 PDB_DIR = r"D:\Nube\TM-MSA\AlphaFolds2\script\AlphaFold_PDB"
 JSON_DIR = r"D:\Nube\TM-MSA\AlphaFolds2\script\AlphaFold_JSON"
 DIST_DIR = r"D:\Nube\TM-MSA\AlphaFolds2\script\distance"
 WEIGHT_DIR = r"D:\Nube\TM-MSA\AlphaFolds2\script\weights"
 
-OUTPUT_DIR = r"D:\Nube\TM-MSA\Datasets\GPCRdb"
+OUTPUT_DIR = data_root()
 
 # ----------------------------
 # LEER IDS DESDE FASTA

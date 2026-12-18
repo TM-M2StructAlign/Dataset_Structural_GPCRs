@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -euo pipefail
 
-INPUT_DIR="$HOME/Dataset_Structural_GPCRs/GPCRdb/sequences/fasta"
+INPUT_DIR="$BENCHMARK_DATA_ROOT/sequences/fasta"
 OUTPUT_BASE="$HOME/muscle_results"
 LOG_DIR="$OUTPUT_BASE/logs_muscle5"
 

@@ -1,0 +1,15 @@
+classB1/calcr_human.pdb
+classB1/calrl_human.pdb
+classB1/crfr1_human.pdb
+classB1/crfr2_human.pdb
+classB1/ghrhr_human.pdb
+classB1/gipr_human.pdb
+classB1/glp1r_human.pdb
+classB1/glp2r_human.pdb
+classB1/glr_human.pdb
+classB1/pacr_human.pdb
+classB1/pth1r_human.pdb
+classB1/pth2r_human.pdb
+classB1/sctr_human.pdb
+classB1/vipr1_human.pdb
+classB1/vipr2_human.pdb

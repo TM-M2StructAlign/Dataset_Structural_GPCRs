@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -u
 
-PRECOMP_BASE="$HOME/Dataset_Structural_GPCRs/GPCRdb/precomputed"
+PRECOMP_BASE="$BENCHMARK_DATA_ROOT/precomputed"
 DB_BASE="$HOME/foldmason_lddt/db"
 
 OUT="$HOME/lddt_precomputed.csv"

@@ -1,10 +1,10 @@
 import os
-from pathlib import Path
+from dataset_paths import data_root
 
 # Configuración de rutas
 # AJUSTA ESTA RUTA SEGÚN TU SISTEMA
-BASE_PATH = "/home/azureuser/Dataset_Structural_GPCRs/GPCRdb"
-ALPHAFOLD_PDB_DIR = "c:\\GDrive2026\\TM-MSA\\Datasets\\GPCRdb\\alphafold_pdb"
+BASE_PATH = data_root()
+ALPHAFOLD_PDB_DIR = BASE_PATH / "alphafold_pdb"
 
 def get_pdb_files(directory):
     """Obtiene lista de archivos .pdb en un directorio"""
@@ -15,11 +15,11 @@ def get_pdb_files(directory):
         print(f"Error leyendo directorio {directory}: {e}")
         return []
 
-def create_description_file(folder_name, pdb_files, output_dir, base_path):
+def create_description_file(folder_name, pdb_files, output_dir):
     """Crea un fichero de descripción para mTM-align"""
     
     # Ruta completa del directorio
-    full_path = f"{base_path}/alphafold_pdb/{folder_name}"
+    full_path = folder_name
     
     # Nombre del fichero de salida (sin extensión)
     output_file = os.path.join(output_dir, f"{folder_name}_mustang")
@@ -71,7 +71,7 @@ def main():
         pdb_files = get_pdb_files(folder_path)
         
         if pdb_files:
-            if create_description_file(folder, pdb_files, ALPHAFOLD_PDB_DIR, BASE_PATH):
+            if create_description_file(folder, pdb_files, ALPHAFOLD_PDB_DIR):
                 success_count += 1
         else:
             print(f"⚠ {folder}: No contiene archivos .pdb")

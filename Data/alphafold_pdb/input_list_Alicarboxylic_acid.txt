@@ -1,0 +1,5 @@
+Alicarboxylic_acid/hcar1_human.pdb
+Alicarboxylic_acid/hcar2_human.pdb
+Alicarboxylic_acid/hcar3_human.pdb
+Alicarboxylic_acid/oxgr1_human.pdb
+Alicarboxylic_acid/sucr1_human.pdb

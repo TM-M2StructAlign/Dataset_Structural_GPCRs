@@ -1,0 +1,11 @@
+classF/fzd10_human.pdb
+classF/fzd1_human.pdb
+classF/fzd2_human.pdb
+classF/fzd3_human.pdb
+classF/fzd4_human.pdb
+classF/fzd5_human.pdb
+classF/fzd6_human.pdb
+classF/fzd7_human.pdb
+classF/fzd8_human.pdb
+classF/fzd9_human.pdb
+classF/smo_human.pdb

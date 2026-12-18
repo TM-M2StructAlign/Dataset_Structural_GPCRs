@@ -1,0 +1,14 @@
+panel,state,receptors,deeptmhmm_exact,missing_deeptmhmm,ready_for_paired_transept
+Alicarboxylic_acid,active,5,5,,True
+Alicarboxylic_acid,inactive,5,5,,True
+Melatonin,active,2,2,,True
+Melatonin,inactive,2,2,,True
+Nucleotide,active,12,12,,True
+Nucleotide,inactive,12,12,,True
+Proton,active,4,4,,True
+Proton,inactive,4,4,,True
+Retinal,active,6,5,opsb_human,False
+Retinal,inactive,6,5,opsb_human,False
+Retinal,unassigned,1,0,opsr_human,False
+Steroid,active,2,2,,True
+Steroid,inactive,2,2,,True

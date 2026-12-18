@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 set -Eeuo pipefail
 
 JAR="/home/azureuser/TM-MSAStructAligner.jar"
-DATA_ROOT="/home/azureuser/Dataset_Structural_GPCRs/GPCRdb"
+DATA_ROOT="$BENCHMARK_DATA_ROOT"
 OUTPUT_ROOT="/home/azureuser/results_tm_m2structalign"
 
 MAX_EVALUATIONS=10000

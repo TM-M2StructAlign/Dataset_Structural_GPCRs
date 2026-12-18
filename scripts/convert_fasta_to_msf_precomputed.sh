@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
+source "$(dirname -- "${BASH_SOURCE[0]}")/dataset_paths.sh"
 
 set -u
 
-BASE_DIR="$HOME/Dataset_Structural_GPCRs/GPCRdb/precomputed"
+BASE_DIR="$BENCHMARK_DATA_ROOT/precomputed"
 
 if ! command -v mview >/dev/null 2>&1; then
     echo "ERROR: mview no está disponible en el PATH."

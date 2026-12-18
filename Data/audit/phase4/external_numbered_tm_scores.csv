@@ -1,0 +1,7 @@
+method,scope,reference_pairs,predicted_pairs,true_positive,false_positive,false_negative,precision,recall,pair_f1,duplicate_of,normalized_alignment_sha256
+control_center_star,both_state_conditions,649,649,649,0,0,1.000000000,1.000000000,1.000000000,,f406e1f0fd42f259b15a4c2bedd50bac5d8fe2cb2c23f3f797495991fe13e1b4
+projected_clustalw,both_state_conditions,649,649,649,0,0,1.000000000,1.000000000,1.000000000,,5de1b4f6766af7dd08075c8174fbcbb55c74d68642ce1fdc744d09c69c83e709
+projected_kalign,both_state_conditions,649,649,649,0,0,1.000000000,1.000000000,1.000000000,,84f49c08bd1074cc4e8aa935a721717bf5f76abdec83205d7042c0887a8dd2d5
+projected_mafft,both_state_conditions,649,649,649,0,0,1.000000000,1.000000000,1.000000000,,b77515ca8984b4fa8d9dc5cd99df96ea6594f335e8d0f855c2e598bf0fadb1a7
+projected_muscle5,both_state_conditions,649,649,649,0,0,1.000000000,1.000000000,1.000000000,,712cd5ffbec9ff44e11846227f59ccfd59d297c004e5a3a1257fd05f52e509f3
+projected_tcoffee,both_state_conditions,649,649,649,0,0,1.000000000,1.000000000,1.000000000,,d742ffd2f1bc2c2ea8a97dfa74dc185960c27634da878b96d059709ca5cbb473
