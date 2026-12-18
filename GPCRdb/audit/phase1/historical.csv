@@ -1,0 +1,10 @@
+panel,slug,n,min,max,reduced_n,first19_order,list_order,script_order
+classA_001,001_001,36,339,590,19,True,True,True
+classA_002,001_002,76,290,757,19,True,True,True
+classA_003,001_003,30,333,764,19,False,True,True
+classA_004,001_004,36,300,488,19,True,True,True
+classB1,002,15,411,593,0,NA,NA,NA
+classB2,003,33,457,6306,19,False,True,True
+classC,004,22,345,2367,19,True,True,True
+classF,006,11,537,787,0,NA,NA,NA
+classT2,009,25,291,338,19,True,True,True

@@ -9,8 +9,8 @@ The dataset integrates **sequence data, AlphaFold2-predicted structures, distanc
 It is designed to support **reproducible research** in structural bioinformatics, topology-aware alignment, and multi-objective optimization of MSAs.
 
 **Dataset Overview:**
-- **Total human GPCR sequences:** 284 (or 133 in the reduced 19-protein version)
-- **GPCR classes covered:** 9 main classes/subclasses
+- **Phase 1 candidate:** 316 human GPCR sequences across 15 panels
+- **Coverage:** Nine historical panels and six additional Class A panels
 - **Sequence source:** GPCRdb, with UniProt-linked identifiers used for structure retrieval
 - **Structure data:** AlphaFold Protein Structure Database coordinate models (PDB) and Predicted Aligned Error records (JSON)
 - **Alignment tools evaluated:** sequence-based baselines plus major structure-based tools
@@ -46,123 +46,45 @@ The companion data-article manuscript is maintained in [TM-M2StructAlign_Dataset
 
 ---
 
-## Dataset Versions
+## Phase 1 sequence inventory
 
-The dataset is provided in **two complementary versions** to support different experimental scenarios.
+The local candidate contains 316 human receptor sequences in 15 panels. The nine historical panels retain their membership, identifiers, order, and sequences. The six added Class A panels are provisional until their GPCRdb classification, UniProt identity, and experimental inputs have been verified.
 
-### 1. Full Dataset (Complete Version)
+| Panel | Receptors |
+| --- | ---: |
+| Class A · Aminergic | 36 |
+| Class A · Peptide | 76 |
+| Class A · Protein | 30 |
+| Class A · Lipid | 36 |
+| Class B1 · Secretin | 15 |
+| Class B2 · Adhesion | 33 |
+| Class C · Glutamate | 22 |
+| Class F · Frizzled | 11 |
+| Class T2 · Taste 2 | 25 |
+| Melatonin | 2 |
+| Nucleotide | 12 |
+| Steroid | 2 |
+| Alicarboxylic acid | 5 |
+| Retinal | 7 |
+| Proton | 4 |
+| **Total** | **316** |
 
-The complete dataset includes **all available human GPCR sequences** grouped by biologically meaningful subclasses. This version is intended for:
-
-- Large-scale MSA benchmarking
-- Statistical and evolutionary analysis
-- Scalability evaluation of alignment algorithms
-
-**Composition of the full dataset:**
-
-| Class (group)                    | Number of sequences |
-| -------------------------------- | ------------------- |
-| Class Aα (Rhodopsin – Aminergic) | 36                  |
-| Class Aβ (Rhodopsin – Peptide)   | 76                  |
-| Class Aγ (Rhodopsin – Protein)   | 30                  |
-| Class Aδ (Rhodopsin – Lipid)     | 36                  |
-| Class B1 (Secretin)              | 15                  |
-| Class B2 (Adhesion)              | 33                  |
-| Class C (Glutamate)              | 22                  |
-| Class F (Frizzled)               | 11                  |
-| Class T2 (Taste 2)               | 25                  |
-| **Total**                        | **284**             |
-
-Sequence characteristics:
-- **Length range:** Approximately 290 to 6,000+ amino acids
-- **Longest sequences:** Adhesion GPCRs (Class B2), with multiple extracellular domains
-- **Alignment focus:** Transmembrane (TM) regions identified and extracted
-- **Sequence coverage:** All major human GPCR classes and well-studied subfamilies
+[The panel inventory](GPCRdb/sequences/panel_inventory.csv) records counts and FASTA hashes. [The sequence manifest](GPCRdb/sequences/manifest.csv) records the ordered receptors and sequence hashes. [The Phase 1 audit](GPCRdb/audit/phase1/README.md) documents source snapshots, unresolved groups and reproducibility. The seven reduced panels and their original artifacts are available in the archived release.
 
 ---
 
-### 2. Reduced Dataset (_19 Version)
+## Directory structure
 
-A reduced version of the dataset was constructed, containing **exactly 19 proteins per class/subclass** (where applicable).
-
-This version was created to accommodate methodological constraints of certain structure-based alignment tools:
-
-> Dong et al., *mTM-align: an algorithm for fast and accurate multiple protein structure alignment*, Bioinformatics, 34:1719–1725 (2018)
-
-The original **mTM-align** implementation enforces a hard limit of **19 PDB structures per input**.
-
-**Reduced Dataset Composition:**
-- **Seven deterministic 19-protein subsets:** `classA_001_19`, `classA_002_19`, `classA_003_19`, `classA_004_19`, `classB2_19`, `classC_19`, and `classT2_19`
-- **Total sequence instances:** 133 (7 × 19)
-- **Classes B1 and F:** used directly from the full collection because they contain 15 and 11 proteins, respectively
-- **Suffix notation:** `_19` appended to the seven reduced subset names
-- **Purpose:** Standardize structural-alignment input size and support workflows with practical input-size constraints
-
----
-
-## Directory Structure
-
-```
-📦 Datasets/
-├── 📄 README.md                    # This file
-├── 📁 GPCRdb/                      # Main dataset directory
-│   ├── 📄 List19Proteins.txt       # List of proteins in reduced 19-protein version
-│   ├── 📁 sequences/               # Sequence data in multiple formats
-│   ├── 📁 alphafold_pdb/           # AlphaFold2 structures (PDB format)
-│   ├── 📁 alphafold_json/          # AlphaFold2 structures (JSON format)
-│   ├── 📁 distances/               # Distance matrices from structures
-│   ├── 📁 weights/                 # Auxiliary PAE-derived confidence-weight matrices
-│   ├── 📁 reference_alignments/    # GPCRdb-derived reference alignments
-│   ├── 📁 precomputed/             # Precomputed structural-alignment experiment outputs
-│   │   ├── classA_001/
-│   │   ├── classA_001_19/
-│   │   ├── classA_002/
-│   │   ├── classA_002_19/
-│   │   ├── classA_003/
-│   │   ├── classA_003_19/
-│   │   ├── classA_004/
-│   │   ├── classA_004_19/
-│   │   ├── classB1/
-│   │   ├── classB2/
-│   │   ├── classB2_19/
-│   │   ├── classC/
-│   │   ├── classC_19/
-│   │   ├── classF/
-│   │   ├── classT2/
-│   │   ├── classT2_19/
-│   │   └── resultados_precomputed.txt
-│   └── 📁 resultados_software/     # Alignment results from sequence-based baseline tools
-│       ├── clustalw/
-│       ├── kalign/
-│       ├── mafft/
-│       ├── tcoffee/
-│       └── tm-aligner/
-├── 📁 Tests/                      # Outputs from structural-alignment experiments
-│   ├── 📁 mustang/
-│   ├── 📁 caretta/
-│   │   ├── caretta_execution_summary.tsv
-│   │   ├── caretta_global.log
-│   │   └── logs/
-│   ├── 📁 mtmalign/
-│   ├── 📁 foldmason/
-│   └── 📁 usalign/
-└── 📁 scripts/                     # Utility scripts for data processing and workflow execution
-    ├── 📄 download.py
-    ├── 📄 downloadsequences.py
-    ├── 📄 downloadmsareferences_19.py
-    ├── 📄 generar.py
-    ├── 📄 generar_19version.py
-    ├── 📄 organizar.py
-    ├── 📄 groupfiles.py
-    ├── 📄 groupsfiles2.py
-    ├── 📄 mustang_run.sh
-    ├── 📄 run_caretta.sh
-    ├── 📄 ejecutar_mtmalign_parallel.sh
-    ├── 📄 run_foldmason.sh
-    ├── 📄 run_usalign.sh
-    ├── 📄 gpcr_list.csv
-    └── 📄 adhesion_gpcr_human_33.csv
-```
+| Path | Contents |
+| --- | --- |
+| `GPCRdb/sequences/` | Panel FASTA, active inventory and receptor manifest, historical CSV, GFF3 and topology files |
+| `GPCRdb/alphafold_pdb/` and `GPCRdb/alphafold_json/` | Existing structures and PAE records |
+| `GPCRdb/distances/` and `GPCRdb/weights/` | Existing residue distances and confidence weights |
+| `GPCRdb/reference_alignments/` | Existing GPCRdb-derived alignments |
+| `GPCRdb/precomputed/` | Existing full-panel baselines and alignment files |
+| `GPCRdb/audit/phase1/` | Input snapshots, audit records, checksums and archive inventory |
+| `Tests/` | Historical execution outputs and reports from v1.0.0 |
+| `scripts/` | Data utilities and historical alignment workflows |
 
 ---
 
@@ -170,7 +92,7 @@ The original **mTM-align** implementation enforces a hard limit of **19 PDB stru
 
 ### Sequences (`sequences/`)
 - **FASTA files:** High-quality protein sequences in FASTA format
-- **Dataset Summary:** CSV file with metadata for all sequences
+- **Active inventory:** Panel summary in `panel_inventory.csv` and ordered receptor records in `manifest.csv`. The archived summary describes the nine historical panels.
 - **GFF3 annotations:** Gene feature format annotations
 - **Transmembrane regions:** Pre-identified and annotated TM regions for each protein
 
@@ -184,64 +106,21 @@ The original **mTM-align** implementation enforces a hard limit of **19 PDB stru
 - **Weights** (`weights/`): Auxiliary PAE-derived confidence-weight matrices retained for reproducible confidence-aware analyses and alternative scoring workflows. These matrices are not consumed by the current TM-M2StructAlign structural objective.
 
 ### Reference Alignments (`reference_alignments/`)
-The repository contains **GPCRdb-derived reference multiple alignments** named with the same dataset identifiers used by the sequence and structure folders. Reduced reference alignments were generated for the explicit 19-protein subsets and are stored in FASTA and MSF-compatible representations for reproducible scoring and benchmarking.
+The existing GPCRdb-derived reference alignments correspond to historical full panels. Reference coverage and generic-number annotations will be audited during the revision.
 
 ---
 
-## Software Evaluation Results
+## Software evaluation results
 
-The repository now contains both baseline sequence-based alignments and a dedicated set of structural-alignment experiments. The main resources are organized as follows:
+`GPCRdb/precomputed/baselines.csv` indexes existing alignment outputs for the nine historical full panels. `Tests/` holds historical runs, including reduced-panel results for reproducibility. Use the sequence inventory to determine current panel membership.
 
-| Tool | Category | Repository location | Notes |
-|---|---|---|---|
-| **ClustalW / Kalign / MAFFT / T-Coffee** | Sequence-based baselines | GPCRdb/resultados_software/ | Standard MSA outputs organized by GPCR class |
-| **mTM-align** | Structure-based | Tests/mtmalign/ | Per-dataset execution folders and parallel log files |
-| **Mustang** | Structure-based | Tests/mustang/ | Class-based result folders for structural alignment experiments |
-| **Caretta** | Structure-based | Tests/caretta/ | Includes execution summary, global logs, and per-dataset outputs |
-| **FoldMason** | Structure-based | Tests/foldmason/ | Dataset-level result directories generated by the workflow script |
-| **US-align** | Structure-based | Tests/usalign/ | Batch outputs produced from the US-align workflow |
-
-**Results organization:**
-- Each tool has its own result directory under Tests/
-- The outputs are organized by GPCR class, including both full and reduced (_19) datasets where applicable
-- A consolidated summary of precomputed results is available in GPCRdb/precomputed/resultados_precomputed.txt
-
-### Structural-alignment workflow scripts
-- scripts/mustang_run.sh
-- scripts/run_caretta.sh
-- scripts/ejecutar_mtmalign_parallel.sh
-- scripts/run_foldmason.sh
-- scripts/run_usalign.sh
-
-These scripts automate the execution of the structure-based workflows and prepare the result folders used for downstream analysis.
+The six added panels currently contain sequence data. Structure selection, topology and reference alignment validation are required before experimental use.
 
 ---
 
-## Key Features
+## Usage
 
-✅ **Comprehensive Dataset:** 284 human GPCR sequences across 9 major classes  
-✅ **Dual Versions:** Full dataset and reduced 19-protein version for flexibility  
-✅ **Multi-format Structure Data:** PDB and JSON formats for diverse use cases  
-✅ **Reference Alignments:** GPCRdb-derived reference alignments for reproducible evaluation  
-✅ **Reproducible Results:** Outputs from both sequence-based and structural-alignment tools  
-✅ **Structural Alignment Benchmarks:** Dedicated experiment folders for Mustang, Caretta, mTM-align, FoldMason, and US-align  
-✅ **Precomputed Results:** Consolidated outputs stored under GPCRdb/precomputed/ for rapid reuse  
-✅ **Transmembrane-aware:** Emphasis on TM region alignment accuracy  
-✅ **Utility Scripts:** Python and shell scripts for dataset generation, organization, and workflow execution  
-
----
-
-## Usage Example
-
-To evaluate a new MSA method on this dataset:
-
-1. Use FASTA sequences from `sequences/fasta/`
-2. Optionally incorporate structural information from `alphafold_pdb/` or `alphafold_json/`
-3. Compare results against `reference_alignments/`
-4. Benchmark against outputs in `resultados_software/`
-5. Use `distances/` for distance-based structure-aware scoring; `weights/` contains auxiliary PAE-derived matrices for alternative confidence-aware analyses
-
-For structure-based methods, extract PDB files from the corresponding class directory.
+Use `GPCRdb/sequences/fasta/` for candidate sequences. For the archived workflows and their experimental inputs, use the exact v1.0.0 snapshot. Phase 1 prepares membership for the revised benchmark. Experimental evaluation with Transept requires the structural and reference audits and a frozen release.
 
 ---
 
@@ -276,6 +155,10 @@ Upstream sequence, annotation, and structure resources retain their respective l
 ---
 
 ## Changelog
+
+### Phase 1 (local candidate)
+- Added 32 provisional Class A sequences and verified membership of the 15-panel candidate.
+- Retired the reduced panels from the active data tree and baseline index.
 
 ### v1.0.0 (Zenodo archival release)
 - Archived the dataset in Zenodo: https://doi.org/10.5281/zenodo.23243974

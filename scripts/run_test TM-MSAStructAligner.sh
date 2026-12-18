@@ -12,13 +12,9 @@ OBSERVER_FREQUENCY=200
 
 DATASETS=(
   "classA_001"
-  "classA_001_19"
   "classA_002"
-  "classA_002_19"
   "classA_003"
-  "classA_003_19"
   "classA_004"
-  "classA_004_19"
 )
 
 SEEDS=(0 21 42 84 126 168 210 252 294 336)

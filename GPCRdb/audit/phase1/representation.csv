@@ -1,0 +1,75 @@
+panel,model_family,full,reduced
+classA_001,5-Hydroxytryptamine,12,12
+classA_001,Acetylcholine (muscarinic),5,5
+classA_001,Dopamine,5,1
+classA_001,Adrenoceptors,9,1
+classA_001,Histamine,4,0
+classA_001,Trace amine,1,0
+classA_002,Angiotensin,2,2
+classA_002,Apelin,1,1
+classA_002,Bombesin,3,3
+classA_002,Bradykinin,2,2
+classA_002,Cholecystokinin,2,2
+classA_002,Complement peptide,3,3
+classA_002,Endothelin,2,2
+classA_002,Formylpeptide,3,3
+classA_002,Galanin,3,1
+classA_002,Ghrelin,1,0
+classA_002,Gonadotrophin-releasing hormone,1,0
+classA_002,Kisspeptin,1,0
+classA_002,unmatched,1,0
+classA_002,Melanin-concentrating hormone,1,0
+classA_002,Melanocortin,5,0
+classA_002,Motilin,1,0
+classA_002,Neuromedin U,2,0
+classA_002,Neuropeptide FF/neuropeptide AF,2,0
+classA_002,Neuropeptide S,1,0
+classA_002,Neuropeptide W/neuropeptide B,2,0
+classA_002,Neuropeptide Y,5,0
+classA_002,Neurotensin,2,0
+classA_002,Opioid,4,0
+classA_002,Orexin,2,0
+classA_002,QRFP,1,0
+classA_002,Prolactin-releasing peptide,1,0
+classA_002,Proteinase-activated,4,0
+classA_002,Relaxin family peptide,4,0
+classA_002,Somatostatin,5,0
+classA_002,Tachykinin,3,0
+classA_002,Thyrotropin-releasing hormone,1,0
+classA_002,Urotensin,1,0
+classA_002,Vasopressin and oxytocin,4,0
+classA_003,Chemerin receptor,2,1
+classA_003,Chemokine,23,18
+classA_003,Glycoprotein hormone,3,0
+classA_003,Prokineticin,2,0
+classA_004,Free fatty acid,5,5
+classA_004,Leukotriene,5,5
+classA_004,Lysophospholipid (LPA),6,6
+classA_004,Lysophospholipid (S1P),5,3
+classA_004,Cannabinoid,2,0
+classA_004,"GPR18, GPR55 and GPR119",3,0
+classA_004,Platelet-activating factor,1,0
+classA_004,Prostanoid,9,0
+classB1,Calcitonin,2,NA
+classB1,unmatched,2,NA
+classB1,Glucagon,6,NA
+classB1,Parathyroid hormone,2,NA
+classB1,VIP and PACAP,3,NA
+classB2,ADGRL,4,4
+classB2,ADGRE,5,5
+classB2,ADGRA,3,3
+classB2,ADGRC,3,0
+classB2,ADGRD,2,2
+classB2,ADGRF,5,5
+classB2,ADGRB,3,0
+classB2,ADGRG,7,0
+classB2,unmatched,1,0
+classC,Calcium-sensing,1,1
+classC,GABA_{B},2,2
+classC,Metabotropic glutamate,8,8
+classC,Taste 1,3,3
+classC,Orphan,7,4
+classC,unmatched,1,1
+classF,WNT,10,NA
+classF,Oxysterol,1,NA
+classT2,Taste 2,25,19

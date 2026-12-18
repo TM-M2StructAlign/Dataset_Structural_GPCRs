@@ -71,7 +71,6 @@ export NUMBA_NUM_THREADS="$THREADS_PER_JOB"
 
 DATASETS=(
 	"classC"
-	"classC_19"
 )
 
 ###############################################################################

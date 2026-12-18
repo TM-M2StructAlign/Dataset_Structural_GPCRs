@@ -12,6 +12,7 @@ for dataset_dir in "$BASE"/*; do
     [ -d "$dataset_dir" ] || continue
 
     dataset=$(basename "$dataset_dir")
+    [[ "$dataset" == *_19 ]] && continue
     db="$DB_BASE/$dataset"
 
     echo "========================================"

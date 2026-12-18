@@ -96,8 +96,9 @@ total_msa=0
 global_header_written=0
 
 while IFS= read -r -d '' dataset_dir; do
-  dataset_count=$((dataset_count + 1))
   dataset="$(basename "$dataset_dir")"
+  [[ "$dataset" == *_19 ]] && continue
+  dataset_count=$((dataset_count + 1))
 
   msa_count="$(find "$dataset_dir" -type f -name "$GLOB" -printf '.' | wc -c)"
   seed_count="$(find "$dataset_dir" -type f -name "$GLOB" -printf '%h\n' | sort -u | wc -l)"

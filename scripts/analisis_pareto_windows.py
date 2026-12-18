@@ -86,17 +86,11 @@ EPSILON = 0.05
 # normalización, baseline_comparison.csv y todos los cálculos estadísticos.
 PLOT_BASELINE_EXCLUSIONS = {
     "classA_001": {"tcoffee", "usalign_clean"},
-    "classA_001_19": {"tcoffee", "usalign_clean"},
-    "classA_002_19": {"tcoffee", "usalign_clean"},
-    "classA_003_19": {"tcoffee", "usalign_clean"},
     "classB1": {"tcoffee", "usalign_clean"},
     "classB2": {"tcoffee", "usalign_clean"},
-    "classB2_19": {"tcoffee", "usalign_clean"},
     "classC": {"tcoffee", "usalign_clean"},
-    "classC_19":{"tcoffee", "usalign_clean"},
     "classF": {"tcoffee", "usalign_clean"},
     "classT2": {"tcoffee", "usalign_clean"},
-    "classT2_19": {"tcoffee", "usalign_clean"},
 }
 
 
@@ -589,6 +583,8 @@ def discover_datasets() -> list[str]:
     datasets = []
     for directory in EXECUTIONS_ROOT.iterdir():
         if not directory.is_dir() or directory.name.lower() == "resultados":
+            continue
+        if directory.name.endswith("_19"):
             continue
         if any(directory.glob(f"*/{FUN_NAME}")):
             datasets.append(directory.name)

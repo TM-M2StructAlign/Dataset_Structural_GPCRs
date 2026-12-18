@@ -1,0 +1,805 @@
+id,historical_panel,order,aa,sha256,in_reduced,model_id,model_class,model_family,gene,listed_states,page_group,page_aa,page_sha256,sequence_equal,disposition
+5ht1a_human,classA_001,1,422,32d61aba7a823674fd552153a3ed08e864258b7720546b2ca65e7e29f6cc0a13,1,5ht1a_human,A,5-Hydroxytryptamine,HTR1A,Active+Inactive,,,,,baseline
+5ht1b_human,classA_001,2,390,0bc8c4af6f71c06551d42d9e55f83b97dcc2d26f51beb15e8c7e1cf1607d5db7,1,5ht1b_human,A,5-Hydroxytryptamine,HTR1B,Active+Inactive,,,,,baseline
+5ht1d_human,classA_001,3,377,53403167dff491de532d2046d11c67a6f45fd87f51a2cfd2781fca97f361deca,1,5ht1d_human,A,5-Hydroxytryptamine,HTR1D,Active+Inactive,,,,,baseline
+5ht1e_human,classA_001,4,365,c72476c90452dd73ad751ab8779adf16193d56f690021dd90646abf1fb9cb3e8,1,5ht1e_human,A,5-Hydroxytryptamine,HTR1E,Active+Inactive,,,,,baseline
+5ht1f_human,classA_001,5,366,77171773a772e53d5bd11535bd2b1b71a79247509a3a39a72064b4a153274dd3,1,5ht1f_human,A,5-Hydroxytryptamine,HTR1F,Active+Inactive,,,,,baseline
+5ht2a_human,classA_001,6,471,2b9b5928cca6ac49d4004d64fc2f2598fd08812dd42e720993169a86769075f5,1,5ht2a_human,A,5-Hydroxytryptamine,HTR2A,Active+Inactive,,,,,baseline
+5ht2b_human,classA_001,7,481,9b4d7f141ae58580813aa6b030f67b51efc5af3076f4df2cb5b0dbc27f0c7810,1,5ht2b_human,A,5-Hydroxytryptamine,HTR2B,Active+Inactive,,,,,baseline
+5ht2c_human,classA_001,8,458,8bb8e760c142b1a44ba1409375e34de5c0836b1b5e77ec6fac96a7a9d07d121f,1,5ht2c_human,A,5-Hydroxytryptamine,HTR2C,Active+Inactive,,,,,baseline
+5ht4r_human,classA_001,9,388,eaa5a3ef4622fb5fa4bba8d644b54c0d84564e76cc6702d0981df65670423866,1,5ht4r_human,A,5-Hydroxytryptamine,HTR4,Active+Inactive,,,,,baseline
+5ht5a_human,classA_001,10,357,d2f2f70ece4e15359b239d748893980caf60bf73406b2777723aee6e168d8371,1,5ht5a_human,A,5-Hydroxytryptamine,HTR5A,Active+Inactive,,,,,baseline
+5ht6r_human,classA_001,11,440,a9754aa0eed81bf0e9e2fd8ef8d35d6f3d58f467b794f3e3b2a3037373e0c7ad,1,5ht6r_human,A,5-Hydroxytryptamine,HTR6,Active+Inactive,,,,,baseline
+5ht7r_human,classA_001,12,479,987e15538f0f1ab2fdac22de66091cf0a704c2a7eae4e9af9419d590682c51d7,1,5ht7r_human,A,5-Hydroxytryptamine,HTR7,Active+Inactive,,,,,baseline
+aa1r_human,,,,,,aa1r_human,A,Adenosine,ADORA1,Active+Inactive,Nucleotide,326,1287bf4746a29da750f6c6b98f8c56e324160e07114ae16472b00598f130c4a1,,candidate
+aa2ar_human,,,,,,aa2ar_human,A,Adenosine,ADORA2A,Active+Inactive,Nucleotide,412,d1707e447ac7d7fcd10f6f1c1e61754460b8f5e206eedc0ba64747cd49b733f2,,candidate
+aa2br_human,,,,,,aa2br_human,A,Adenosine,ADORA2B,Active+Inactive,Nucleotide,332,9b0eb1971d60d339b3cd6fe79a7b096dc07ae2e03f87daad1da22e8ea2253416,,candidate
+aa3r_human,,,,,,aa3r_human,A,Adenosine,ADORA3,Active+Inactive,Nucleotide,318,d04b5492b6834b6082bda39d8e4d2fd37dd159a7c80a5855d173034fd05577e1,,candidate
+ackr1_human,classA_003,21,336,c0310061936a4039461bd12cf35a97f62c7d39e6b9b7264745a78a7b194d9ac8,0,ackr1_human,A,Chemokine,ACKR1,Active+Inactive,,,,,baseline
+ackr2_human,classA_003,22,384,0f5e4ca1568369b5d903556523c507d9bb3e1381fdf8a25b7af69d194b77513e,0,ackr2_human,A,Chemokine,ACKR2,Active+Inactive,,,,,baseline
+ackr3_human,classA_003,23,362,0bb1a694f5cda4e290f5c4720ccf895478b16f77bc201f7e3e331c5b5fbe4801,0,ackr3_human,A,Chemokine,ACKR3,Active+Inactive,,,,,baseline
+ackr4_human,classA_003,24,350,9dc9b944ccd27da98e89d5781b34f8de14d81c8a3e49489ee0844f59feeb2bfa,0,ackr4_human,A,Chemokine,ACKR4,Active+Inactive,,,,,baseline
+acm1_human,classA_001,13,460,a9d70e6dd79a9d6d5fef6772b08efb426eba56ffbc49737c550220e71c521746,1,acm1_human,A,Acetylcholine (muscarinic),CHRM1,Active+Inactive,,,,,baseline
+acm2_human,classA_001,14,466,18e4fe4189d4300e2c85dc966249934aacd3dc3e351a62364a698aa32cefc59a,1,acm2_human,A,Acetylcholine (muscarinic),CHRM2,Active+Inactive,,,,,baseline
+acm3_human,classA_001,16,590,f3a234965b33be052fd4748f042f809d2add6da3b3f556da4c51eca393e1fe9d,1,acm3_human,A,Acetylcholine (muscarinic),CHRM3,Active+Inactive,,,,,baseline
+acm4_human,classA_001,17,479,f70d1259f715e6623d47df37bf5b8b7588be8a29df97c3395ddcf28f3c3d0593,1,acm4_human,A,Acetylcholine (muscarinic),CHRM4,Active+Inactive,,,,,baseline
+acm5_human,classA_001,18,532,7f99a3866638d052e67847fd928f4271427440a3b7622ff21e0269fe5f0e1e03,1,acm5_human,A,Acetylcholine (muscarinic),CHRM5,Active+Inactive,,,,,baseline
+acthr_human,classA_002,28,297,50fc802bf9cb11dd342101fcf587cdba4bab18c52d29e1ebf461a954762200aa,0,acthr_human,A,Melanocortin,MC2R,Active+Inactive,,,,,baseline
+ada1a_human,classA_001,19,466,1e43c78d6315a3dc0ad9dc09a01362cc3af4e2b1d92c816a8b74702648515890,1,ada1a_human,A,Adrenoceptors,ADRA1A,Active+Inactive,,,,,baseline
+ada1b_human,classA_001,20,520,05d2b6ddc4b9d17b8873e7cb92ebf8e337ab9caba8e3bfb6a63d1c102f14c663,0,ada1b_human,A,Adrenoceptors,ADRA1B,Active+Inactive,,,,,baseline
+ada1d_human,classA_001,21,572,c1e8f6aca3c3b64ebe03e5c2dfff0f224679af93562c365d090a3da723be87e2,0,ada1d_human,A,Adrenoceptors,ADRA1D,Active+Inactive,,,,,baseline
+ada2a_human,classA_001,22,465,0153dbebb226a1e5b5f70a1ca9add9fc132e086045e02ee6797b928c3f08547d,0,ada2a_human,A,Adrenoceptors,ADRA2A,Active+Inactive,,,,,baseline
+ada2b_human,classA_001,23,450,f7c20e2753a4a7f6fb362698113591c1ba2953f2e75a23aff092d9cce5827b7a,0,ada2b_human,A,Adrenoceptors,ADRA2B,Active+Inactive,,,,,baseline
+ada2c_human,classA_001,24,462,6cafcb7b73cd4a888a56672f7918414880d65496ffaf95ec385ae03d299e5862,0,ada2c_human,A,Adrenoceptors,ADRA2C,Active+Inactive,,,,,baseline
+adrb1_human,classA_001,25,477,9494aee4b4207cd7b502161d2f9ca9a924de97871630ad7e189d2d8ed9a6a296,0,adrb1_human,A,Adrenoceptors,ADRB1,Active+Inactive,,,,,baseline
+adrb2_human,classA_001,26,413,9abd88979dbbdef02b63e021dea98ae14cb976caa27c39878da46f99f3182fe5,0,adrb2_human,A,Adrenoceptors,ADRB2,Active+Inactive,,,,,baseline
+adrb3_human,classA_001,27,408,fb8da08246dc330fe0eb723207d7b2cdeb217624326ca1b60f695572e8614ecb,0,adrb3_human,A,Adrenoceptors,ADRB3,Active+Inactive,,,,,baseline
+agra1_human,classB2,10,560,93fd1462223578dd028eacdcbaed05bd8c796a95db20a5d6bdc95f184c6ef33d,1,agra1_human,B2,ADGRA,ADGRA1,Active+Inactive,,,,,baseline
+agra2_human,classB2,11,1338,338edc9b847716c689b3f5748d3312a61b0441738fc258c043383a3022031314,1,agra2_human,B2,ADGRA,ADGRA2,Active+Inactive,,,,,baseline
+agra3_human,classB2,12,1321,6447a310ea6ff20d34f9cbeb9ac359c54031bda00ae03280b66f2ab267f3369d,1,agra3_human,B2,ADGRA,ADGRA3,Active+Inactive,,,,,baseline
+agrb1_human,classB2,23,1584,bb379d9387bbac9253d085d3a5404057ad4328ba603c90300480a72b04e84e7d,0,agrb1_human,B2,ADGRB,ADGRB1,Active+Inactive,,,,,baseline
+agrb2_human,classB2,24,1585,31b3a991fc9ef87b9794762fb84071c9f194838f987904155283d697dca2913c,0,agrb2_human,B2,ADGRB,ADGRB2,Active+Inactive,,,,,baseline
+agrb3_human,classB2,25,1522,d6fa31c44d596ecfd87db20a30423d40ca9e1aa8ce1276e250f30fd2868efd74,0,agrb3_human,B2,ADGRB,ADGRB3,Active+Inactive,,,,,baseline
+agrd1_human,classB2,16,874,a339096416efb1444aa053bbec0958a64184ce434a4559e255659f2b05789ec6,1,agrd1_human,B2,ADGRD,ADGRD1,Active+Inactive,,,,,baseline
+agrd2_human,classB2,17,963,61edebd86870fdd055fd6de2014db68cdc34009c29f3dacb782f21bbb930d19d,1,agrd2_human,B2,ADGRD,ADGRD2,Active+Inactive,,,,,baseline
+agre1_human,classB2,5,886,9598b7a1f41d8d0e0a459deb5baab5c77ac0ee5dae4d2e8a5533052249cdc76b,1,agre1_human,B2,ADGRE,ADGRE1,Active+Inactive,,,,,baseline
+agre2_human,classB2,6,823,2b91c34e19f20f2fcf5de286e2e04613ded4ddb2dc18cda11b68f7542ec4b475,1,agre2_human,B2,ADGRE,ADGRE2,Active+Inactive,,,,,baseline
+agre3_human,classB2,7,652,d433e253bfb3764f3d889aa3288201c1c410aef5e70e3886c03cdda83e97a53f,1,agre3_human,B2,ADGRE,ADGRE3,Active+Inactive,,,,,baseline
+agre4_human,classB2,8,457,2bae03097e9a1fbc4f4e25b0f308dcf22dc88fd2a6b434c683721b27cc43bc16,1,agre4_human,B2,ADGRE,ADGRE4P,Active+Inactive,,,,,baseline
+agre5_human,classB2,9,835,0136d98f553bd40c5dd5aee99f8c1d9e34e952fcfb31184123f977165783b0bc,1,agre5_human,B2,ADGRE,ADGRE5,Active+Inactive,,,,,baseline
+agrf1_human,classB2,18,910,09bf320352cd59a0c6e33bd956c4cf0426ce33ac17175fbc01afbf9148ae455b,1,agrf1_human,B2,ADGRF,ADGRF1,Active+Inactive,,,,,baseline
+agrf2_human,classB2,19,708,4e4b96b3deb5ff6462b3444246cf7659634c33ff439e0e3200b455576b8db78a,1,agrf2_human,B2,ADGRF,ADGRF2,Active+Inactive,,,,,baseline
+agrf3_human,classB2,20,1079,6a0fb3507ce3ac96c046fe9d507690b19145f16a6f0eee6441834e29b07b6051,1,agrf3_human,B2,ADGRF,ADGRF3,Active+Inactive,,,,,baseline
+agrf4_human,classB2,21,695,0b4bc10050969ff1764634718b5b410067da4e4ba9217e75b2afced8d24e999c,1,agrf4_human,B2,ADGRF,ADGRF4,Active+Inactive,,,,,baseline
+agrf5_human,classB2,22,1346,eb81afb142b69922fbe3e01cdd609a3719c3d32a55c842b687246b34f641f63d,1,agrf5_human,B2,ADGRF,ADGRF5,Active,,,,,baseline
+agrg1_human,classB2,26,693,cb53a89ac6edcaf76b41aefa597e519e4934cbfe4df648a190dfc6480526ed88,0,agrg1_human,B2,ADGRG,ADGRG1,Active+Inactive,,,,,baseline
+agrg2_human,classB2,27,1017,64727e26af2a52508ad296646479634dfc023bfc22b2050414fac6528456c1f8,0,agrg2_human,B2,ADGRG,ADGRG2,Active+Inactive,,,,,baseline
+agrg3_human,classB2,28,549,3b58c23fbe3b58df61e279b8708f18584f7168d2d5c65cdaf95f23209764988c,0,agrg3_human,B2,ADGRG,ADGRG3,Active+Inactive,,,,,baseline
+agrg4_human,classB2,29,3080,0a6926fa28b1d077bb2ce212f5440e3a41a45cd6676c6b617a4800e3ce730791,0,agrg4_human,B2,ADGRG,ADGRG4,Active+Inactive,,,,,baseline
+agrg5_human,classB2,30,528,2069e77b6483af338c0a9cdc9d1d1e69785ad2914c8dd29673a5a2679f525faf,0,agrg5_human,B2,ADGRG,ADGRG5,Active+Inactive,,,,,baseline
+agrg6_human,classB2,31,1221,c859a288f6bf9cfa0469fe7dab5d4b030c5ee27bff1ba941399e13fe4bff8fa8,0,agrg6_human,B2,ADGRG,ADGRG6,Active+Inactive,,,,,baseline
+agrg7_human,classB2,32,797,ad4af9dbdf723c4c8cbcd7d9c97a5a7cf3ee4300b9e7181684eddcfb40bf9461,0,agrg7_human,B2,ADGRG,ADGRG7,Active+Inactive,,,,,baseline
+agrl1_human,classB2,1,1474,7d208c83cbd2cc8c0f463c8cbc6016c4201539d407cf0d1c57695878fa319ce8,1,agrl1_human,B2,ADGRL,ADGRL1,Active+Inactive,,,,,baseline
+agrl2_human,classB2,2,1459,ea6d0e27905afded237308fd948ff3c8adec34616360fc61c68e73ce19ea39f5,1,agrl2_human,B2,ADGRL,ADGRL2,Active+Inactive,,,,,baseline
+agrl3_human,classB2,3,1447,6a1ac2102d90b8a3e253b9c60acc00501a00ea10a3f8ab7249ccbe1f52e0fc3a,1,agrl3_human,B2,ADGRL,ADGRL3,Active+Inactive,,,,,baseline
+agrl4_human,classB2,4,690,cc63c92b64f9733d669f8d22e880ecd0b980d2c6df03db5e1f564c23e8fe1d36,1,agrl4_human,B2,ADGRL,ADGRL4,Active+Inactive,,,,,baseline
+agrv1_human,classB2,33,6306,2c0521995ac4bf858f04a17d83d9d7f050b9046cb111876acfad2e8fdd6c0f7a,0,,,,,,,,,,check_identifier_or_model
+agtr1_human,classA_002,1,359,6dae55828357a7880be08083bf83f85b1cb3d994c509c40dafd65fab164cdd76,1,agtr1_human,A,Angiotensin,AGTR1,Active+Inactive,,,,,baseline
+agtr2_human,classA_002,2,363,725949d2b42e2d6a62d2d89ae38ef5b6dd2decc6088e10ff7911887b404545a6,1,agtr2_human,A,Angiotensin,AGTR2,Active+Inactive,,,,,baseline
+apj_human,classA_002,3,380,7c44a5c602ed3747f888e66d3e0d1e9f5f7ad40194536c4cf2fd76611124e520,1,apj_human,A,Apelin,APLNR,Active+Inactive,,,,,baseline
+bkrb1_human,classA_002,7,353,34437eb419523f9f9e052c5412d4e5ab53bdbd29ea6bf613626c1ef1aeed40ad,1,bkrb1_human,A,Bradykinin,BDKRB1,Active+Inactive,,,,,baseline
+bkrb2_human,classA_002,8,391,ea1c7b74a8883bff3b8ba016e4acbfe3ffc45f1941245b3b2183b52c85c897ea,1,bkrb2_human,A,Bradykinin,BDKRB2,Active+Inactive,,,,,baseline
+brs3_human,classA_002,6,399,78d72b66a7180a419a3590dc36b1bac068725d30a0676987b141fd931495814c,1,brs3_human,A,Bombesin,BRS3,Active+Inactive,,,,,baseline
+c3ar_human,classA_002,11,482,18970708361ef54ea67db455c8ae03a58dab07b4da84715aecded61cc0f8743d,1,c3ar_human,A,Complement peptide,C3AR1,Active+Inactive,,,,,baseline
+c5ar1_human,classA_002,12,350,dc48c194272465c04ae4727f3710ca1c75b6ca77006ea1730ed45ea75035d730,1,c5ar1_human,A,Complement peptide,C5AR1,Active+Inactive,,,,,baseline
+c5ar2_human,classA_002,13,337,e224ab058cffa6734301dfa38b5c5685e3df77dcbb9abce21b9830d02890de10,1,c5ar2_human,A,Complement peptide,C5AR2,Active+Inactive,,,,,baseline
+calcr_human,classB1,1,474,eef79041ae0d751bda4f74a04308af75cb869f73428f4c4b77215820f529fa06,0,calcr_human,B1,Calcitonin,CALCR,Active+Inactive,,,,,baseline
+calrl_human,classB1,2,461,0570c5d169e261bd58cef982a478372a4db9a32bab2b2e079eafc07bf05f0433,0,calrl_human,B1,Calcitonin,CALCRL,Active+Inactive,,,,,baseline
+casr_human,classC,1,1078,6c2adc8809792b84c0c5bc19ff04e45e74db85abcf49bcaf002a0c6627f2e06c,1,casr_human,C,Calcium-sensing,CASR,Active+Inactive,,,,,baseline
+cckar_human,classA_002,9,428,db51d7d7e7d75f30f42489829f22d751b64154d93bce190aaf7ae6f239a55695,1,cckar_human,A,Cholecystokinin,CCKAR,Active+Inactive,,,,,baseline
+ccr10_human,classA_003,12,362,0b7d5251593e336b1042b8717277b89dc7f2aa419104a3cb9b4e8f860929ac61,1,ccr10_human,A,Chemokine,CCR10,Active+Inactive,,,,,baseline
+ccr1_human,classA_003,3,355,420451b14360d287ee30cbef35f348be0ae8c0dab656127c92f4f7cac8429043,1,ccr1_human,A,Chemokine,CCR1,Active+Inactive,,,,,baseline
+ccr2_human,classA_003,4,374,7a8225f899d150aefb4994c9753cd58af00aca868a6f56174a715efaf972a04c,1,ccr2_human,A,Chemokine,CCR2,Active+Inactive,,,,,baseline
+ccr3_human,classA_003,5,355,e3086b374aa4bcf77f213e1ee9f92800030218ad584591cb87db562595f56b5a,1,ccr3_human,A,Chemokine,CCR3,Active+Inactive,,,,,baseline
+ccr4_human,classA_003,6,360,382beaef4182aa309b904efca62ac33f8554b3ed85ecaa3bc3c3fa250f563ea2,1,ccr4_human,A,Chemokine,CCR4,Active+Inactive,,,,,baseline
+ccr5_human,classA_003,7,352,7474668859b42bd1928b660b8e0f3588621456c10ad704453a6877db09d44e85,1,ccr5_human,A,Chemokine,CCR5,Active+Inactive,,,,,baseline
+ccr6_human,classA_003,8,374,b706a0519a8fe544c22e82de1ad7fb5c8582a584f0140b1080323299f16d727c,1,ccr6_human,A,Chemokine,CCR6,Active+Inactive,,,,,baseline
+ccr7_human,classA_003,9,378,06616fb01b8023488455bf63995d8c2ba41e3501b7f4c2df48c2bc0e74899434,1,ccr7_human,A,Chemokine,CCR7,Active+Inactive,,,,,baseline
+ccr8_human,classA_003,10,355,5cd8cb49bc5ec7071c501092cf8c0857d3ea53ce9bec9cb06c103a5d4c88e961,1,ccr8_human,A,Chemokine,CCR8,Active+Inactive,,,,,baseline
+ccr9_human,classA_003,11,369,8fd6cd6e21332287f6b23e7564a64a9a42480cfcdd689e963e17997b806d1660,1,ccr9_human,A,Chemokine,CCR9,Active+Inactive,,,,,baseline
+ccrl2_human,classA_003,25,344,d840712ed2c46605656a0e143ae4ba234dc75d5c8d26c6be3dfee5a07d8d443d,0,ccrl2_human,A,Chemokine,CCRL2,Active+Inactive,,,,,baseline
+celr1_human,classB2,13,3014,af6a6a5382c7c971fb57c978288ad8ac2bd1d37700fa8088f2752f21c0ed3458,0,celr1_human,B2,ADGRC,CELSR1,Active+Inactive,,,,,baseline
+celr2_human,classB2,14,2923,0d75abdc95b5846504afb193782aaa9c306ebe62e6c41b78fe3039a8ebee4f3a,0,celr2_human,B2,ADGRC,CELSR2,Active+Inactive,,,,,baseline
+celr3_human,classB2,15,3312,b14c48b88a7dfda6aafb32665237b37d7268171f745eea3473b29bea5f7d8d6f,0,celr3_human,B2,ADGRC,CELSR3,Active+Inactive,,,,,baseline
+cltr1_human,classA_004,8,337,beb226775d78746b62055a7d3bbac0a3adad8e2ab6bb1906a3662dc7c2093658,1,cltr1_human,A,Leukotriene,CYSLTR1,Active+Inactive,,,,,baseline
+cltr2_human,classA_004,9,346,4fe955b00326606161ad6c49caa6d0ed4a4d7f9ac67c655aa1585cef4253d547,1,cltr2_human,A,Leukotriene,CYSLTR2,Active+Inactive,,,,,baseline
+cml1_human,classA_003,1,373,d5cce27e9956e0b5b7e47193afbef062528bb393ea7aefbb149c18045d4878ae,1,cml1_human,A,Chemerin receptor,CMKLR1,Active+Inactive,,,,,baseline
+cml2_human,classA_003,2,355,d9e7cf6b4175eb00622d06718e441279883b76913e6e65793c5632f6d4c9eddc,0,cml2_human,A,Chemerin receptor,CMKLR2,Active+Inactive,,,,,baseline
+cnr1_human,classA_004,22,472,4cf523e4f20641bd9bbbe1036fb5a523dba1b2bf3127cd5b69b0a6d2e2cc6314,0,cnr1_human,A,Cannabinoid,CNR1,Active+Inactive,,,,,baseline
+cnr2_human,classA_004,23,360,c497f29417b886ff019812f69b1ed95fa872225c9180283496bec6d9ca65f664,0,cnr2_human,A,Cannabinoid,CNR2,Active+Inactive,,,,,baseline
+crfr1_human,classB1,3,415,d606ec68b032c7d9de2b6d7a8c68d6c696b43f51e8f915f992e129af271f0bcd,0,crhr1_human,B1,Corticotropin-releasing factor,CRHR1,Active+Inactive,Peptide,415,d606ec68b032c7d9de2b6d7a8c68d6c696b43f51e8f915f992e129af271f0bcd,True,check_identifier_or_model
+crfr2_human,classB1,4,411,bc83813559fe7be3fbffdd97c5ab785f90c895c9f254a7505a392fd6a3c1d231,0,crhr2_human,B1,Corticotropin-releasing factor,CRHR2,Active+Inactive,Peptide,411,bc83813559fe7be3fbffdd97c5ab785f90c895c9f254a7505a392fd6a3c1d231,True,check_identifier_or_model
+cx3c1_human,classA_003,19,355,b66b51e6868638567895b55980c0d91f94658062d4741f6d565bdd80755c3e55,1,cx3c1_human,A,Chemokine,CX3CR1,Active+Inactive,,,,,baseline
+cxcr1_human,classA_003,13,350,431e9618f768eb72e6776c8b0f528ffb4783f354da7321a7dd2f1c80e58c30e1,1,cxcr1_human,A,Chemokine,CXCR1,Active+Inactive,,,,,baseline
+cxcr2_human,classA_003,14,360,613b62553ee1c01672bb0d7d7977679aa6dc74e730c63cf4daba77360d79c435,1,cxcr2_human,A,Chemokine,CXCR2,Active+Inactive,,,,,baseline
+cxcr3_human,classA_003,15,368,82869dc8d22e9b15b07a70848b559bd2159ae74699560deece2b78c7089c132e,1,cxcr3_human,A,Chemokine,CXCR3,Active+Inactive,,,,,baseline
+cxcr4_human,classA_003,16,352,745dbb36c09682458fa172f0f7c03032517c82c090ad360605494be94709518b,1,cxcr4_human,A,Chemokine,CXCR4,Active+Inactive,,,,,baseline
+cxcr5_human,classA_003,17,372,d15489f2a503ff480764bfa7b9e3566a3f4695e70b94fb4ec4528b764d422f2b,1,cxcr5_human,A,Chemokine,CXCR5,Active+Inactive,,,,,baseline
+cxcr6_human,classA_003,18,342,c0d6d308e9b1922a23ba04241cffcf6e3baa852bf50939ab504e1fefb7eddeb0,1,cxcr6_human,A,Chemokine,CXCR6,Active+Inactive,,,,,baseline
+drd1_human,classA_001,28,446,d195ee4029e80e71159ac797fc03232c0ddf74d2f865f939179acd0fc14d81a6,0,drd1_human,A,Dopamine,DRD1,Active+Inactive,,,,,baseline
+drd2_human,classA_001,15,443,8c2b6e1477ff21093d6bdee1a4482a36b1024aaebbd4e968c54262742cefd3e0,1,drd2_human,A,Dopamine,DRD2,Active+Inactive,,,,,baseline
+drd3_human,classA_001,29,400,0c28b2bbcd26288e922995658ec906ad6b2d7c80ca8acd4f6764079f94edb811,0,drd3_human,A,Dopamine,DRD3,Active+Inactive,,,,,baseline
+drd4_human,classA_001,30,419,9a2657fa53c2073146e48e443489559cdbfc220b161c20897cb3ba8a6b9c2fd6,0,drd4_human,A,Dopamine,DRD4,Active+Inactive,,,,,baseline
+drd5_human,classA_001,31,477,84f03c7918b76c7e07d3b922a5793387567de20fd8792bd18d405d3f61dee66c,0,drd5_human,A,Dopamine,DRD5,Active+Inactive,,,,,baseline
+ednra_human,classA_002,14,427,0e420a3caffe9e2fed51346272f4f61da4238fe89ab9d3aac9b8c8852f50f20e,1,ednra_human,A,Endothelin,EDNRA,Active+Inactive,,,,,baseline
+ednrb_human,classA_002,15,442,f203a5007cc0cf30ec43027c8736358176c0552936baf0844f0941c060996961,1,ednrb_human,A,Endothelin,EDNRB,Active+Inactive,,,,,baseline
+ffar1_human,classA_004,1,300,de3c8c9ee981bcae4644a62f0dc0c4d048dfb1cd4070aa145425fce918531bb5,1,ffar1_human,A,Free fatty acid,FFAR1,Active+Inactive,,,,,baseline
+ffar2_human,classA_004,2,330,4a47759801962a00105488bd4785164fe2ad53487e93dbe2ac3159c150c0c536,1,ffar2_human,A,Free fatty acid,FFAR2,Active+Inactive,,,,,baseline
+ffar3_human,classA_004,3,346,2b20e0cb102e37306a128bb4b7f19b363220fc4176a6e073f74398fe01ebedf3,1,ffar3_human,A,Free fatty acid,FFAR3,Active+Inactive,,,,,baseline
+ffar4_human,classA_004,4,361,9c341cf1c8fc2fb6b0dc93ed99166f7c898924a8aa747b4dbbc777bc9c92736d,1,ffar4_human,A,Free fatty acid,FFAR4,Active+Inactive,,,,,baseline
+fpr1_human,classA_002,16,350,e3bd8aa167ddf1d17d7afa772041bd5a2d99e21f73db748152db640cfd3e257e,1,fpr1_human,A,Formylpeptide,FPR1,Active+Inactive,,,,,baseline
+fpr2_human,classA_002,17,351,3b25f9aedba54606c93877ff793b5b37c97b78346c675e22a1c1f0fa16ac3ef1,1,fpr2_human,A,Formylpeptide,FPR2,Active+Inactive,,,,,baseline
+fpr3_human,classA_002,18,353,7b91cc56436d597f2b192ac83f29cbf14b6ba4e2cca77853a94b6ab645b255ba,1,fpr3_human,A,Formylpeptide,FPR3,Active+Inactive,,,,,baseline
+fshr_human,classA_003,26,695,05787225fdee7cc0f8a95396df113dad552d066277b85a5225ab0a99d7949453,0,fshr_human,A,Glycoprotein hormone,FSHR,Active+Inactive,,,,,baseline
+fzd10_human,classF,10,581,3101cda401cbdad9cbd85d79e55d53c6206c1bfe36ccf015a87e530873442d85,0,fzd10_human,F,WNT,FZD10,Active+Inactive,,,,,baseline
+fzd1_human,classF,2,647,81f7d297ce1364bd4b82fadc6522557df102c79e214bdc0a0dd4fe8932ba65f6,0,fzd1_human,F,WNT,FZD1,Active+Inactive,,,,,baseline
+fzd2_human,classF,1,565,465ea04762c35ae9d57fdc88d15680dadf77eeb2d5ba7cc7505d875cdd486942,0,fzd2_human,F,WNT,FZD2,Active+Inactive,,,,,baseline
+fzd3_human,classF,3,666,7eb2377b4fb4fb54fad64a5891ae343a962eaba39eb3bc05dbc2d6b860a46f2a,0,fzd3_human,F,WNT,FZD3,Active+Inactive,,,,,baseline
+fzd4_human,classF,4,537,c997d9577170e24167d4847a141bf5975bef24849bc4a2ff43163a7860225748,0,fzd4_human,F,WNT,FZD4,Active+Inactive,,,,,baseline
+fzd5_human,classF,5,585,bbfa09b8787f15f286fca9419f0340ffef1c7ae56b0d3ecd70294bf8be5afaca,0,fzd5_human,F,WNT,FZD5,Active+Inactive,,,,,baseline
+fzd6_human,classF,6,706,319dcaff698908768eee5e3389ae1b5ee57c6fb213dc7deac28900f4ebf0d5ab,0,fzd6_human,F,WNT,FZD6,Active+Inactive,,,,,baseline
+fzd7_human,classF,7,574,8ecc09d746ea0a01c7d6990b41faecbfb0e1afee82c84b509dea60851eaecf1c,0,fzd7_human,F,WNT,FZD7,Active+Inactive,,,,,baseline
+fzd8_human,classF,8,694,c590d747d5d0857fb807c5ba7256e2370545dc1f2ce16fd5a05ba57940efe921,0,fzd8_human,F,WNT,FZD8,Active+Inactive,,,,,baseline
+fzd9_human,classF,9,591,503c9dc4c5de7953c864463fa70d8b94b1efe98728f6c88eeb08973ace8f6cb1,0,fzd9_human,F,WNT,FZD9,Active+Inactive,,,,,baseline
+g137a_human,,,,,,g137a_human,Unclassified,Orphan,GPR137,Active+Inactive,,,,,review_scope
+g37l1_human,,,,,,g37l1_human,A,Orphan,GPR37L1,Active+Inactive,,,,,review_orphan
+gabr1_human,classC,2,961,2a4ec7a5708d84e6639372fb8581d94ae438ed196574e79b5e0829bedba3b9d6,1,gabr1_human,C,GABA_{B},GABBR1,Active+Inactive,,,,,baseline
+gabr2_human,classC,3,941,83e80395cf5184401c95d4c8c601cd16dbd5f556707ffac24ac9aeb1be955b14,1,gabr2_human,C,GABA_{B},GABBR2,Active+Inactive,,,,,baseline
+galr1_human,classA_002,19,349,bc481b507d238cc91e7aa3d326fc02224ca34eec26c0dd162efe81af5e050aa4,1,galr1_human,A,Galanin,GALR1,Active+Inactive,,,,,baseline
+galr2_human,classA_002,20,387,f400e03ee734d3c7b2b584065ed69b90fc0464d0120dbfe7cfdb2b0c2980f93e,0,galr2_human,A,Galanin,GALR2,Active+Inactive,,,,,baseline
+galr3_human,classA_002,21,368,bdfdbe42840e6aa1bb4fe5797e1cc6ffc6a156b9c89541c0b81d6babc5c177fe,0,galr3_human,A,Galanin,GALR3,Active+Inactive,,,,,baseline
+gasr_human,classA_002,10,447,2c8914a1edf8f03f1b41a31b62559b7c92e1e9823aba7436ba3157b60801482e,1,gasr_human,A,Cholecystokinin,CCKBR,Active+Inactive,,,,,baseline
+ghrhr_human,classB1,5,423,9ce365cebb12bffd2a89d30da9a7bc1c4e3985d3b715250a78096963b5a60594,0,ghrhr_human,B1,Glucagon,GHRHR,Active+Inactive,,,,,baseline
+ghsr_human,classA_002,22,366,73fe68d1fe5d48b8452464bee663af0788bcce6806ae4c02155747ae82b57257,0,ghsr_human,A,Ghrelin,GHSR,Active+Inactive,,,,,baseline
+gipr_human,classB1,6,466,47ff709b021066635ee59bae11f6f99ff219402ae13bcfcf87c56609e861a3f1,0,gipr_human,B1,Glucagon,GIPR,Active+Inactive,,,,,baseline
+glp1r_human,classB1,7,463,8cd3cf61857825c3e48d5f35a6a560478cfecd2c63da46ea537ac8eeb5342796,0,glp1r_human,B1,Glucagon,GLP1R,Active+Inactive,,,,,baseline
+glp2r_human,classB1,8,553,71fe06b2bd24849dbacfbf2ded035fc28b44603234bcc4e090a08b4977c31162,0,glp2r_human,B1,Glucagon,GLP2R,Active+Inactive,,,,,baseline
+glr_human,classB1,9,477,b236d1c797f666e42b44dfc78e3cbe60c7481442160113a1c25bbf3ee3309d78,0,glr_human,B1,Glucagon,GCGR,Active+Inactive,,,,,baseline
+gnrhr_human,classA_002,23,328,e23934806b97ce11617612267a1b8b684da0c358bb910fb12ef053e95127cb48,0,gnrhr_human,A,Gonadotrophin-releasing hormone,GNRHR,Active+Inactive,,,,,baseline
+gp101_human,,,,,,gp101_human,A,Orphan,GPR101,Active+Inactive,,,,,review_orphan
+gp107_human,,,,,,gp107_human,Unclassified,Orphan,GPR107,Active+Inactive,,,,,review_scope
+gp119_human,classA_004,26,335,60643ab98c7c729a980338fb063499f4d12f72d8d8ad9ccf492511de062c7fa9,0,gp119_human,A,"GPR18, GPR55 and GPR119",GPR119,Active+Inactive,,,,,baseline
+gp132_human,,,,,,gp132_human,A,Proton,GPR132,Active+Inactive,Proton,380,6811eabd13c11ca59fc7f1b73b1b7a9d912845c0f1d04aa04c667556df72ea5b,,candidate
+gp135_human,,,,,,gp135_human,A,Orphan,GPR135,Active+Inactive,,,,,review_orphan
+gp139_human,,,,,,gp139_human,A,Orphan,GPR139,Active+Inactive,,,,,review_orphan
+gp141_human,,,,,,gp141_human,A,Orphan,GPR141,Active+Inactive,,,,,review_orphan
+gp142_human,,,,,,gp142_human,A,Orphan,GPR142,Active+Inactive,,,,,review_orphan
+gp143_human,,,,,,gp143_human,Unclassified,Orphan,GPR143,Active+Inactive,,,,,review_scope
+gp146_human,,,,,,gp146_human,A,Orphan,GPR146,Active+Inactive,,,,,review_orphan
+gp148_human,,,,,,gp148_human,A,Orphan,GPR148,Active+Inactive,,,,,review_orphan
+gp149_human,,,,,,gp149_human,A,Orphan,GPR149,Active+Inactive,,,,,review_orphan
+gp150_human,,,,,,gp150_human,A,Orphan,GPR150,Active+Inactive,,,,,review_orphan
+gp151_human,,,,,,gp151_human,A,Orphan,GPR151,Active+Inactive,,,,,review_orphan
+gp152_human,,,,,,gp152_human,A,Orphan,GPR152,Active+Inactive,,,,,review_orphan
+gp153_human,,,,,,gp153_human,A,Orphan,GPR153,Active+Inactive,,,,,review_orphan
+gp156_human,classC,15,814,91586551ea4d27f8818f8e5c1f6b4f63236d2a213b0a60b25e6801339d8e112b,1,gp156_human,C,Orphan,GPR156,Active+Inactive,,,,,baseline
+gp157_human,,,,,,gp157_human,Unclassified,Orphan,GPR157,Active+Inactive,,,,,review_scope
+gp158_human,classC,16,1215,d2c04732c71ad1d652cf8a6982c5cb330c1701dbfe16b5be071ee72b7b0980b8,1,mglyr_human,C,Metabotropic glycine,GPR158,Active+Inactive,,,,,check_identifier_or_model
+gp160_human,,,,,,gp160_human,A,Orphan,GPR160,Active+Inactive,,,,,review_orphan
+gp161_human,,,,,,gp161_human,A,Orphan,GPR161,Active+Inactive,,,,,review_orphan
+gp162_human,,,,,,gp162_human,A,Orphan,GPR162,Active+Inactive,,,,,review_orphan
+gp171_human,,,,,,gp171_human,A,Orphan,GPR171,Active+Inactive,,,,,review_orphan
+gp173_human,,,,,,gp173_human,A,Orphan,GPR173,Active+Inactive,,,,,review_orphan
+gp174_human,,,,,,gp174_human,A,Orphan,GPR174,Active+Inactive,,,,,review_orphan
+gp176_human,,,,,,gp176_human,A,Orphan,GPR176,Active+Inactive,,,,,review_orphan
+gp179_human,classC,17,2367,e8b828e039e459dace7009056df788a1b408b66aca82387ca3ca9231a99bf5cb,1,gp179_human,C,Orphan,GPR179,Inactive,,,,,baseline
+gp182_human,,,,,,gp182_human,A,Orphan,GPR182,Active+Inactive,,,,,review_orphan
+gp183_human,,,,,,gp183_human,A,Orphan,GPR183,Active+Inactive,,,,,review_orphan
+gpbar_human,,,,,,gpbar_human,A,Bile acid,GPBAR1,Active+Inactive,Steroid,330,b5df8718f493236dc82636a12931ef23773d50ef66bde06bc25f591a4181d274,,candidate
+gpc5b_human,classC,19,403,b2c871efa1ad9452dd2a7af10e54fd5f0b40a7062535e0886cd300eebb50e842,1,gpc5b_human,C,Orphan,GPRC5B,Active+Inactive,,,,,baseline
+gpc5c_human,classC,20,441,60370ed61ad13d04fbfc4864bf4c31b688e8bbb5cc59cfa0b8ed2d3d5699c059,0,gpc5c_human,C,Orphan,GPRC5C,Active+Inactive,,,,,baseline
+gpc5d_human,classC,21,345,5388eae978da40105ac1ae2f621abbc49cdbba8bba32ead2694a2fa34fb32c65,0,gpc5d_human,C,Orphan,GPRC5D,Active+Inactive,,,,,baseline
+gpc6a_human,classC,22,926,52a9fa8ba5aff75868737a68b5d8721d3216f3991aa7958c1ab37801596ad2bd,0,gpc6a_human,C,Orphan,GPRC6A,Active+Inactive,,,,,baseline
+gper1_human,,,,,,gper1_human,A,Estrogen (G protein-coupled),GPER1,Active+Inactive,Steroid,375,5e99a0fa68e32001c51058e911d823bca3daec4d518d720b65ecd89e44fd7f96,,candidate
+gpr12_human,,,,,,gpr12_human,A,Orphan,GPR12,Active+Inactive,,,,,review_orphan
+gpr15_human,,,,,,gpr15_human,A,Orphan,GPR15,Active+Inactive,,,,,review_orphan
+gpr17_human,,,,,,gpr17_human,A,Orphan,GPR17,Active+Inactive,,,,,review_orphan
+gpr18_human,classA_004,24,331,dda6e47e1642bfc2c56d35462fd5d57a488997f61c3aa559b024f70463e9c93a,0,gpr18_human,A,"GPR18, GPR55 and GPR119",GPR18,Active+Inactive,,,,,baseline
+gpr19_human,,,,,,gpr19_human,A,Orphan,GPR19,Active+Inactive,,,,,review_orphan
+gpr20_human,,,,,,gpr20_human,A,Orphan,GPR20,Active+Inactive,,,,,review_orphan
+gpr21_human,,,,,,gpr21_human,A,Orphan,GPR21,Active+Inactive,,,,,review_orphan
+gpr22_human,,,,,,gpr22_human,A,Orphan,GPR22,Active+Inactive,,,,,review_orphan
+gpr25_human,,,,,,gpr25_human,A,Orphan,GPR25,Active+Inactive,,,,,review_orphan
+gpr26_human,,,,,,gpr26_human,A,Orphan,GPR26,Active,,,,,review_orphan
+gpr27_human,,,,,,gpr27_human,A,Orphan,GPR27,Active+Inactive,,,,,review_orphan
+gpr31_human,,,,,,gpr31_human,A,Orphan,GPR31,Active+Inactive,,,,,review_orphan
+gpr32_human,,,,,,gpr32_human,A,Orphan,GPR32,Active+Inactive,,,,,review_orphan
+gpr33_human,,,,,,gpr33_human,A,Orphan,GPR33,Active+Inactive,,,,,review_orphan
+gpr34_human,,,,,,gpr34_human,A,Orphan,GPR34,Active+Inactive,,,,,review_orphan
+gpr35_human,,,,,,gpr35_human,A,Orphan,GPR35,Active+Inactive,,,,,review_orphan
+gpr37_human,,,,,,gpr37_human,A,Orphan,GPR37,Active+Inactive,,,,,review_orphan
+gpr39_human,,,,,,gpr39_human,A,Orphan,GPR39,Active+Inactive,,,,,review_orphan
+gpr3_human,,,,,,gpr3_human,A,Orphan,GPR3,Active+Inactive,,,,,review_orphan
+gpr42_human,classA_004,5,346,d7752f2d0bd4046543e0edcbdbeb7bef14f7387dc0f4b07d9c3aaf0ba51ffeee,1,gpr42_human,A,Free fatty acid,GPR42,Active+Inactive,,,,,baseline
+gpr45_human,,,,,,gpr45_human,A,Orphan,GPR45,Active+Inactive,,,,,review_orphan
+gpr4_human,,,,,,gpr4_human,A,Proton,GPR4,Active+Inactive,Proton,362,0a42cca351eefb6a23499c5c8aac20697a669b6107600f258928c4143af05355,,candidate
+gpr52_human,,,,,,gpr52_human,A,Orphan,GPR52,Active+Inactive,,,,,review_orphan
+gpr55_human,classA_004,25,319,6b08229612dbd4b34504446bd64df4c729693a87ea9e981bfa0a00f03d2a6ab8,0,gpr55_human,A,"GPR18, GPR55 and GPR119",GPR55,Active+Inactive,,,,,baseline
+gpr61_human,,,,,,gpr61_human,A,Orphan,GPR61,Active+Inactive,,,,,review_orphan
+gpr62_human,,,,,,gpr62_human,A,Orphan,GPR62,Active+Inactive,,,,,review_orphan
+gpr63_human,,,,,,gpr63_human,A,Orphan,GPR63,Active+Inactive,,,,,review_orphan
+gpr65_human,,,,,,gpr65_human,A,Proton,GPR65,Active+Inactive,Proton,337,2f1a6bef16dc3ea741b53b3adadc76887a8078314240caf874357cdee14a6c3c,,candidate
+gpr68_human,,,,,,gpr68_human,A,Proton,GPR68,Active+Inactive,Proton,365,e22052f4286e7726d10d040d625d51d800d1aa5f43b41c67e52311290aa761c5,,candidate
+gpr6_human,,,,,,gpr6_human,A,Orphan,GPR6,Active+Inactive,,,,,review_orphan
+gpr75_human,,,,,,gpr75_human,A,Orphan,GPR75,Active+Inactive,,,,,review_orphan
+gpr78_human,,,,,,gpr78_human,A,Orphan,GPR78,Active+Inactive,,,,,review_orphan
+gpr82_human,,,,,,gpr82_human,A,Orphan,GPR82,Active+Inactive,,,,,review_orphan
+gpr83_human,,,,,,gpr83_human,A,Orphan,GPR83,Active+Inactive,,,,,review_orphan
+gpr84_human,,,,,,gpr84_human,A,Orphan,GPR84,Active+Inactive,,,,,review_orphan
+gpr85_human,,,,,,gpr85_human,A,Orphan,GPR85,Active+Inactive,,,,,review_orphan
+gpr87_human,,,,,,gpr87_human,A,Orphan,GPR87,Active+Inactive,,,,,review_orphan
+gpr88_human,,,,,,gpr88_human,A,Orphan,GPR88,Active+Inactive,,,,,review_orphan
+grm1_human,classC,4,1194,aa0a09ffec0f850c7074a05cac96326c7a7ff9d855e2b81ea7b3048f0edc876f,1,grm1_human,C,Metabotropic glutamate,GRM1,Active+Inactive,,,,,baseline
+grm2_human,classC,5,872,95d418e293225bfd6e882a972d6a593a5c0dbe96e87443c51c8ac3caa25ec555,1,grm2_human,C,Metabotropic glutamate,GRM2,Active+Inactive,,,,,baseline
+grm3_human,classC,6,879,38b515dbc64dee38ab700cc67587fe21631e7ce5fcfd947e3dc7afee0bbad2fa,1,grm3_human,C,Metabotropic glutamate,GRM3,Active+Inactive,,,,,baseline
+grm4_human,classC,7,912,1ccc436b642bb606f0ce4b493b8ed45fb64d15f17f79dc2c984766e6f61bcb2d,1,grm4_human,C,Metabotropic glutamate,GRM4,Active+Inactive,,,,,baseline
+grm5_human,classC,8,1212,d490de2ba2e67deb14f4897332180b775ed815aab47993463f5ff4aff2f464cd,1,grm5_human,C,Metabotropic glutamate,GRM5,Active+Inactive,,,,,baseline
+grm6_human,classC,9,877,da7040c9c76f4e6f43b95344a2fce1b4f84b83992fc0431df01beee2559b58bc,1,grm6_human,C,Metabotropic glutamate,GRM6,Active+Inactive,,,,,baseline
+grm7_human,classC,10,915,9a4010875370ca8ef26b715e2729fd4e8fd985b24c8affef14e68ed5fd4ad441,1,grm7_human,C,Metabotropic glutamate,GRM7,Active+Inactive,,,,,baseline
+grm8_human,classC,11,908,f952ad97f88609c9508f4c7cf7bf1b5519fce9547d79df4008fe829bf647730f,1,grm8_human,C,Metabotropic glutamate,GRM8,Active+Inactive,,,,,baseline
+grpr_human,classA_002,5,384,65221c4df869b7962744a9424e56af2329253da769121e160384ea87f7d59624,1,grpr_human,A,Bombesin,GRPR,Active+Inactive,,,,,baseline
+hcar1_human,,,,,,hcar1_human,A,Hydroxycarboxylic acid,HCAR1,Active+Inactive,Alicarboxylic acid,346,c32755f7cf88545d4870f6e97465dd635accb79c823f0af7137a9cc06d190015,,candidate
+hcar2_human,,,,,,hcar2_human,A,Hydroxycarboxylic acid,HCAR2,Active+Inactive,Alicarboxylic acid,363,82d815907e654032db5a853430a18716ecaad41625954360dc51356352555fd7,,candidate
+hcar3_human,,,,,,hcar3_human,A,Hydroxycarboxylic acid,HCAR3,Active+Inactive,Alicarboxylic acid,387,0176c827199dd0c3578186e27853eb5a3befae2b2bff7944a3886e3061ab4462,,candidate
+hrh1_human,classA_001,32,487,9112bbed27c42f31d518060045f8f075e25408811ec7af9d1b9bb91c91cbd1d2,0,hrh1_human,A,Histamine,HRH1,Active+Inactive,,,,,baseline
+hrh2_human,classA_001,33,359,4388134c63cdaa3d7a98d979102b2054c4fd38d0e8342ea901a0460720c70fa1,0,hrh2_human,A,Histamine,HRH2,Active+Inactive,,,,,baseline
+hrh3_human,classA_001,34,445,d9bd4f76c847dbfb30349bd8e54ce8b6d7ca09d13b5792037019772c050843f8,0,hrh3_human,A,Histamine,HRH3,Active+Inactive,,,,,baseline
+hrh4_human,classA_001,35,390,f9e4438a973a786f57d02eedc556f473ed5c6c4884d83dba60819418c48036d5,0,hrh4_human,A,Histamine,HRH4,Active+Inactive,,,,,baseline
+kissr_human,classA_002,24,398,8a2983b0b4fb6c42ed1595daaf8abb5ffae024b71e575cffaae25542a95b5606,0,kissr_human,A,Kisspeptin,KISS1R,Active+Inactive,,,,,baseline
+lgr4_human,,,,,,lgr4_human,A,Orphan,LGR4,Active+Inactive,,,,,review_orphan
+lgr5_human,,,,,,lgr5_human,A,Orphan,LGR5,Inactive,,,,,review_orphan
+lgr6_human,,,,,,lgr6_human,A,Orphan,LGR6,Active+Inactive,,,,,review_orphan
+lpar1_human,classA_004,11,364,932606a6305d90f0ab806da715e889c5dae639689bec63ae1834dd29302474d8,1,lpar1_human,A,Lysophospholipid (LPA),LPAR1,Active+Inactive,,,,,baseline
+lpar2_human,classA_004,12,348,6401978c7129c234713e9a2c858a7fd7722fe0f28e7d0b5fda8c7011cb62e98a,1,lpar2_human,A,Lysophospholipid (LPA),LPAR2,Active+Inactive,,,,,baseline
+lpar3_human,classA_004,13,353,9f9ef98bc0b8004addaa83abf0e75c47c14e8a65550330ba091ba07f5bf1d7f7,1,lpar3_human,A,Lysophospholipid (LPA),LPAR3,Active+Inactive,,,,,baseline
+lpar4_human,classA_004,14,370,264eeebf4608fe7702db8719c0d03a6cf47fd3be054ee22649d55b595a31b215,1,lpar4_human,A,Lysophospholipid (LPA),LPAR4,Active+Inactive,,,,,baseline
+lpar5_human,classA_004,15,372,2fff11c4b185022ab1999b4b9619369440eebd4d8efd1ce394a71e0b416e9f27,1,lpar5_human,A,Lysophospholipid (LPA),LPAR5,Active+Inactive,,,,,baseline
+lpar6_human,classA_004,16,344,4ae30283a4f540c02505ba030ca39decd0e0be4299fc7690252116120de0be20,1,lpar6_human,A,Lysophospholipid (LPA),LPAR6,Active+Inactive,,,,,baseline
+lshr_human,classA_003,27,699,8ab4a7858bf09b303831af5ec18c26247c63143b56cd5172827bec24d6a2d261,0,lshr_human,A,Glycoprotein hormone,LHCGR,Active+Inactive,,,,,baseline
+lt4r1_human,classA_004,6,352,44b3d3a6c920fab6d3eee78b5cfcf9fdb22acf721f4e45f7aafbb44646e3df5b,1,lt4r1_human,A,Leukotriene,LTB4R,Active+Inactive,,,,,baseline
+lt4r2_human,classA_004,7,358,7d55643c1ef1779311a0c4cd7b242f9a8cc1100eb90bc0b1d8d8c35e93bb91aa,1,lt4r2_human,A,Leukotriene,LTB4R2,Active+Inactive,,,,,baseline
+mas1l_human,,,,,,mas1l_human,A,Orphan,MAS1L,Active+Inactive,,,,,review_orphan
+mas_human,,,,,,mas_human,A,Orphan,MAS1,Active+Inactive,,,,,review_orphan
+mc3r_human,classA_002,29,323,d95e69e1dbec47903f88b3851bcdf2b1092472139737f37f919f24932ad54dba,0,mc3r_human,A,Melanocortin,MC3R,Active+Inactive,,,,,baseline
+mc4r_human,classA_002,30,332,1da0d0189f8d63b52b620b69d639a2b818fbefd6ae4647a60930937d1a73f1e4,0,mc4r_human,A,Melanocortin,MC4R,Active+Inactive,,,,,baseline
+mc5r_human,classA_002,31,325,91082450fdd6c22035f2d7fa453321b61cb92b0b4b2c28b8eb63f4cc67fa56e4,0,mc5r_human,A,Melanocortin,MC5R,Active+Inactive,,,,,baseline
+mchr1_human,classA_002,25,422,9f06c998975de895718d7b3db606d23abf959a30f9b834aa06210d2d864e3e1d,0,,,,,,Peptide,353,9f42fc1aa2a3da7995836475cdd401e9911a26c7aba9aab1672188740a0ff14e,False,check_identifier_or_model
+mchr2_human,classA_002,26,340,7da19cfa4375a1246d316e0fca4ed43ae8785676a5ad3b6b07704278bfbc63bf,0,mchr2_human,A,Melanin-concentrating hormone,MCHR2,Active+Inactive,,,,,baseline
+mrgrd_human,,,,,,mrgrd_human,A,Orphan,MRGPRD,Active+Inactive,,,,,review_orphan
+mrgre_human,,,,,,mrgre_human,A,Orphan,MRGPRE,Active+Inactive,,,,,review_orphan
+mrgrf_human,,,,,,mrgrf_human,A,Orphan,MRGPRF,Active+Inactive,,,,,review_orphan
+mrgrg_human,,,,,,mrgrg_human,A,Orphan,MRGPRG,Active+Inactive,,,,,review_orphan
+mrgx1_human,,,,,,mrgx1_human,A,Orphan,MRGPRX1,Active+Inactive,,,,,review_orphan
+mrgx2_human,,,,,,mrgx2_human,A,Orphan,MRGPRX2,Active+Inactive,,,,,review_orphan
+mrgx3_human,,,,,,mrgx3_human,A,Orphan,MRGPRX3,Active+Inactive,,,,,review_orphan
+mrgx4_human,,,,,,mrgx4_human,A,Orphan,MRGPRX4,Active+Inactive,,,,,review_orphan
+mshr_human,classA_002,27,317,c48e7174ffe180f6896ac337a52f433858b4bfdfd4d5a74c8a4e74cf7972009f,0,mshr_human,A,Melanocortin,MC1R,Active+Inactive,,,,,baseline
+mtlr_human,classA_002,32,412,3f97e71c0d737042a63108b2fcc019f60970335505c92df97a50cdc4b2743503,0,mtlr_human,A,Motilin,MLNR,Active+Inactive,,,,,baseline
+mtr1a_human,,,,,,mtr1a_human,A,Melatonin,MTNR1A,Active+Inactive,Melatonin,350,61065c51ec32c120c2ab71ea269842512d87fb046f8f9376002eb00fd30f4b61,,candidate
+mtr1b_human,,,,,,mtr1b_human,A,Melatonin,MTNR1B,Active+Inactive,Melatonin,362,994582d1d50e1dfe7147a138b488aab397e57ece95746f0ad9692acbdbbe63f6,,candidate
+mtr1l_human,,,,,,mtr1l_human,A,Orphan,GPR50,Active+Inactive,,,,,review_orphan
+nk1r_human,classA_002,68,407,c1c101b738eca478ffaa196b2d78ff3e3f458a1c435f855b3daeee103e85eedb,0,nk1r_human,A,Tachykinin,TACR1,Active+Inactive,,,,,baseline
+nk2r_human,classA_002,69,398,6ef9ea928a94c95109f9ee0990e69a5d6979cbb3282d463670891ebb95516433,0,nk2r_human,A,Tachykinin,TACR2,Active+Inactive,,,,,baseline
+nk3r_human,classA_002,70,465,96c20248410c00a2e2effa4c4fb5f008c5cbd1f86f186a371dea80a29eddab48,0,nk3r_human,A,Tachykinin,TACR3,Active+Inactive,,,,,baseline
+nmbr_human,classA_002,4,390,2e1640f47e00faaea5a0277171957780f626160a7ae591f2e88a1c502879d52a,1,nmbr_human,A,Bombesin,NMBR,Active+Inactive,,,,,baseline
+nmur1_human,classA_002,33,426,92d922829fe861387d84235acbc8d22778d64bd77c21e53b39a30ccceeb56b74,0,nmur1_human,A,Neuromedin U,NMUR1,Active+Inactive,,,,,baseline
+nmur2_human,classA_002,34,415,91ba1ba4d4c106b3f4637cdae75ef840c00c268986b36e5112c6010b3720ee01,0,nmur2_human,A,Neuromedin U,NMUR2,Active+Inactive,,,,,baseline
+npbw1_human,classA_002,38,328,ae4816792128be469930aca941b1bdee69b455193aaa45a5c799803a8bc0382e,0,npbw1_human,A,Neuropeptide W/neuropeptide B,NPBWR1,Active+Inactive,,,,,baseline
+npbw2_human,classA_002,39,333,581683602f606ecbc3d06ddb1beea5fbc00a522eb6e4438cff49cbcc98a59a65,0,npbw2_human,A,Neuropeptide W/neuropeptide B,NPBWR2,Active+Inactive,,,,,baseline
+npff1_human,classA_002,35,430,5283fdaa4b98602fc7785745c5b2716a51439e191ece23faad6a2f1482cb1aeb,0,npff1_human,A,Neuropeptide FF/neuropeptide AF,NPFFR1,Active+Inactive,,,,,baseline
+npff2_human,classA_002,36,522,31b7680527e9f98f28e0dff2a0923c52bf6c51c847f84ff762d72daadf604c96,0,npff2_human,A,Neuropeptide FF/neuropeptide AF,NPFFR2,Active+Inactive,,,,,baseline
+npsr1_human,classA_002,37,371,226d68e88fa35258c330efca383724ad9e5e631b5c836e136a55c57a02a78b91,0,npsr1_human,A,Neuropeptide S,NPSR1,Active+Inactive,,,,,baseline
+npy1r_human,classA_002,40,384,b988033ce3865dd511193da531f612e7bfe6b7f6c3b4a73a4e14af316c587916,0,npy1r_human,A,Neuropeptide Y,NPY1R,Active+Inactive,,,,,baseline
+npy2r_human,classA_002,41,381,5405ec4c579e685932a3fbc61764f6be9b73e9cb76180d6825433fe3346bc52b,0,npy2r_human,A,Neuropeptide Y,NPY2R,Active+Inactive,,,,,baseline
+npy4r_human,classA_002,42,375,8a3369e0476e7fb598317de9cb06217b31e2f88044444cb0c890d093ccb40d1d,0,npy4r_human,A,Neuropeptide Y,NPY4R,Active+Inactive,,,,,baseline
+npy5r_human,classA_002,43,445,50df758ddafa7eed8c0c5e6b5d7cf8ab1a3a8b3fc6eef504fa86411872da4e92,0,npy5r_human,A,Neuropeptide Y,NPY5R,Active+Inactive,,,,,baseline
+npy6r_human,classA_002,44,290,214eb7d37e8c87250b2ceda072ff4c8c6b3835bedc2f4db100f3844028655c1e,0,npy6r_human,A,Neuropeptide Y,NPY6R,Active+Inactive,,,,,baseline
+ntr1_human,classA_002,45,418,0b4854a718c538409ae00cdd8962cf9bebc9b4163bef123304539b3b14f435b4,0,ntr1_human,A,Neurotensin,NTSR1,Active+Inactive,,,,,baseline
+ntr2_human,classA_002,46,410,fb9849d39b6ae2d7695dd83b4a69726154b87cd0eb88af0f84219fd932fda66c,0,ntr2_human,A,Neurotensin,NTSR2,Active+Inactive,,,,,baseline
+o10a2_human,,,,,,o10a2_human,O2,Olfactory family 10,OR10A2,Active+Inactive,,,,,review_scope
+o10a3_human,,,,,,o10a3_human,O2,Olfactory family 10,OR10A3,Active+Inactive,,,,,review_scope
+o10a4_human,,,,,,o10a4_human,O2,Olfactory family 10,OR10A4,Active+Inactive,,,,,review_scope
+o10a5_human,,,,,,o10a5_human,O2,Olfactory family 10,OR10A5,Active+Inactive,,,,,review_scope
+o10a6_human,,,,,,o10a6_human,O2,Olfactory family 10,OR10A6,Active+Inactive,,,,,review_scope
+o10a7_human,,,,,,o10a7_human,O2,Olfactory family 10,OR10A7,Active+Inactive,,,,,review_scope
+o10ac_human,,,,,,o10ac_human,O2,Olfactory family 10,OR10AC1,Active+Inactive,,,,,review_scope
+o10ad_human,,,,,,o10ad_human,O2,Olfactory family 10,OR10AD1,Active+Inactive,,,,,review_scope
+o10ag_human,,,,,,o10ag_human,O2,Olfactory family 10,OR10AG1,Active+Inactive,,,,,review_scope
+o10c1_human,,,,,,o10c1_human,O2,Olfactory family 10,OR10C1,Active+Inactive,,,,,review_scope
+o10d3_human,,,,,,o10d3_human,O2,Olfactory family 10,OR10D3,Active+Inactive,,,,,review_scope
+o10g2_human,,,,,,o10g2_human,O2,Olfactory family 10,OR10G2,Active+Inactive,,,,,review_scope
+o10g3_human,,,,,,o10g3_human,O2,Olfactory family 10,OR10G3,Active+Inactive,,,,,review_scope
+o10g4_human,,,,,,o10g4_human,O2,Olfactory family 10,OR10G4,Active+Inactive,,,,,review_scope
+o10g6_human,,,,,,o10g6_human,O2,Olfactory family 10,OR10G6,Active+Inactive,,,,,review_scope
+o10g7_human,,,,,,o10g7_human,O2,Olfactory family 10,OR10G7,Active+Inactive,,,,,review_scope
+o10g8_human,,,,,,o10g8_human,O2,Olfactory family 10,OR10G8,Active+Inactive,,,,,review_scope
+o10g9_human,,,,,,o10g9_human,O2,Olfactory family 10,OR10G9,Active+Inactive,,,,,review_scope
+o10h1_human,,,,,,o10h1_human,O2,Olfactory family 10,OR10H1,Active+Inactive,,,,,review_scope
+o10h2_human,,,,,,o10h2_human,O2,Olfactory family 10,OR10H2,Active+Inactive,,,,,review_scope
+o10h3_human,,,,,,o10h3_human,O2,Olfactory family 10,OR10H3,Active+Inactive,,,,,review_scope
+o10h4_human,,,,,,o10h4_human,O2,Olfactory family 10,OR10H4,Active+Inactive,,,,,review_scope
+o10h5_human,,,,,,o10h5_human,O2,Olfactory family 10,OR10H5,Active+Inactive,,,,,review_scope
+o10j1_human,,,,,,o10j1_human,O2,Olfactory family 10,OR10J1,Active+Inactive,,,,,review_scope
+o10j3_human,,,,,,o10j3_human,O2,Olfactory family 10,OR10J3,Active+Inactive,,,,,review_scope
+o10j4_human,,,,,,o10j4_human,O2,Olfactory family 10,OR10J4,Active+Inactive,,,,,review_scope
+o10j5_human,,,,,,o10j5_human,O2,Olfactory family 10,OR10J5,Active+Inactive,,,,,review_scope
+o10k1_human,,,,,,o10k1_human,O2,Olfactory family 10,OR10K1,Active+Inactive,,,,,review_scope
+o10k2_human,,,,,,o10k2_human,O2,Olfactory family 10,OR10K2,Active+Inactive,,,,,review_scope
+o10p1_human,,,,,,o10p1_human,O2,Olfactory family 10,OR10P1,Active+Inactive,,,,,review_scope
+o10q1_human,,,,,,o10q1_human,O2,Olfactory family 10,OR10Q1,Active+Inactive,,,,,review_scope
+o10r2_human,,,,,,o10r2_human,O2,Olfactory family 10,OR10R2,Active+Inactive,,,,,review_scope
+o10s1_human,,,,,,o10s1_human,O2,Olfactory family 10,OR10S1,Active+Inactive,,,,,review_scope
+o10t2_human,,,,,,o10t2_human,O2,Olfactory family 10,OR10T2,Active+Inactive,,,,,review_scope
+o10v1_human,,,,,,o10v1_human,O2,Olfactory family 10,OR10V1,Active+Inactive,,,,,review_scope
+o10w1_human,,,,,,o10w1_human,O2,Olfactory family 10,OR10W1,Active+Inactive,,,,,review_scope
+o10x1_human,,,,,,o10x1_human,O2,Olfactory family 10,OR10X1,Active+Inactive,,,,,review_scope
+o10z1_human,,,,,,o10z1_human,O2,Olfactory family 10,OR10Z1,Active+Inactive,,,,,review_scope
+o11a1_human,,,,,,o11a1_human,O2,Olfactory family 11,OR11A1,Active+Inactive,,,,,review_scope
+o11g2_human,,,,,,o11g2_human,O2,Olfactory family 11,OR11G2,Active+Inactive,,,,,review_scope
+o11h1_human,,,,,,o11h1_human,O2,Olfactory family 11,OR11H1,Active+Inactive,,,,,review_scope
+o11h2_human,,,,,,o11h2_human,O2,Olfactory family 11,OR11H2,Active+Inactive,,,,,review_scope
+o11h4_human,,,,,,o11h4_human,O2,Olfactory family 11,OR11H4,Active+Inactive,,,,,review_scope
+o11h6_human,,,,,,o11h6_human,O2,Olfactory family 11,OR11H6,Active+Inactive,,,,,review_scope
+o11h7_human,,,,,,o11h7_human,O2,Olfactory family 11,OR11H7,Active+Inactive,,,,,review_scope
+o11hc_human,,,,,,o11hc_human,O2,Olfactory family 11,OR11H12,Active+Inactive,,,,,review_scope
+o11l1_human,,,,,,o11l1_human,O2,Olfactory family 11,OR11L1,Active+Inactive,,,,,review_scope
+o12d1_human,,,,,,o12d1_human,O2,Olfactory family 12,OR12D1,Active+Inactive,,,,,review_scope
+o12d2_human,,,,,,o12d2_human,O2,Olfactory family 12,OR12D2,Active+Inactive,,,,,review_scope
+o12d3_human,,,,,,o12d3_human,O2,Olfactory family 12,OR12D3,Active+Inactive,,,,,review_scope
+o13a1_human,,,,,,o13a1_human,O2,Olfactory family 13,OR13A1,Active+Inactive,,,,,review_scope
+o13c2_human,,,,,,o13c2_human,O2,Olfactory family 13,OR13C2,Active+Inactive,,,,,review_scope
+o13c3_human,,,,,,o13c3_human,O2,Olfactory family 13,OR13C3,Active+Inactive,,,,,review_scope
+o13c4_human,,,,,,o13c4_human,O2,Olfactory family 13,OR13C4,Active+Inactive,,,,,review_scope
+o13c5_human,,,,,,o13c5_human,O2,Olfactory family 13,OR13C5,Active+Inactive,,,,,review_scope
+o13c7_human,,,,,,o13c7_human,O2,Olfactory family 13,OR13C7,Active+Inactive,,,,,review_scope
+o13c8_human,,,,,,o13c8_human,O2,Olfactory family 13,OR13C8,Active+Inactive,,,,,review_scope
+o13c9_human,,,,,,o13c9_human,O2,Olfactory family 13,OR13C9,Active+Inactive,,,,,review_scope
+o13d1_human,,,,,,o13d1_human,O2,Olfactory family 13,OR13D1,Active+Inactive,,,,,review_scope
+o13f1_human,,,,,,o13f1_human,O2,Olfactory family 13,OR13F1,Active+Inactive,,,,,review_scope
+o13g1_human,,,,,,o13g1_human,O2,Olfactory family 13,OR13G1,Active+Inactive,,,,,review_scope
+o13h1_human,,,,,,o13h1_human,O2,Olfactory family 13,OR13H1,Active+Inactive,,,,,review_scope
+o13j1_human,,,,,,o13j1_human,O2,Olfactory family 13,OR13J1,Active+Inactive,,,,,review_scope
+o14a2_human,,,,,,o14a2_human,O2,Olfactory family 14,OR14A2,Active+Inactive,,,,,review_scope
+o14ag_human,,,,,,o14ag_human,O2,Olfactory family 14,OR14A16,Active+Inactive,,,,,review_scope
+o14cz_human,,,,,,o14cz_human,O2,Olfactory family 14,OR14C36,Active+Inactive,,,,,review_scope
+o14i1_human,,,,,,o14i1_human,O2,Olfactory family 14,OR14I1,Active+Inactive,,,,,review_scope
+o14j1_human,,,,,,o14j1_human,O2,Olfactory family 14,OR14J1,Active+Inactive,,,,,review_scope
+o14k1_human,,,,,,o14k1_human,O2,Olfactory family 14,OR14K1,Active+Inactive,,,,,review_scope
+o14l1_human,,,,,,o14l1_human,O2,Olfactory family 14,OR14L1,Active+Inactive,,,,,review_scope
+o2a12_human,,,,,,o2a12_human,O2,Olfactory family 2,OR2A12,Active+Inactive,,,,,review_scope
+o2a14_human,,,,,,o2a14_human,O2,Olfactory family 2,OR2A14,Active+Inactive,,,,,review_scope
+o2a25_human,,,,,,o2a25_human,O2,Olfactory family 2,OR2A25,Active+Inactive,,,,,review_scope
+o2ae1_human,,,,,,o2ae1_human,O2,Olfactory family 2,OR2AE1,Active+Inactive,,,,,review_scope
+o2ag1_human,,,,,,o2ag1_human,O2,Olfactory family 2,OR2AG1,Active+Inactive,,,,,review_scope
+o2ag2_human,,,,,,o2ag2_human,O2,Olfactory family 2,OR2AG2,Active+Inactive,,,,,review_scope
+o2aj1_human,,,,,,o2aj1_human,O2,Olfactory family 2,OR2AJ1,Active+Inactive,,,,,review_scope
+o2ak2_human,,,,,,o2ak2_human,O2,Olfactory family 2,OR2AK2,Active+Inactive,,,,,review_scope
+o2ap1_human,,,,,,o2ap1_human,O2,Olfactory family 2,OR2AP1,Active+Inactive,,,,,review_scope
+o2at4_human,,,,,,o2at4_human,O2,Olfactory family 2,OR2AT4,Active+Inactive,,,,,review_scope
+o2t10_human,,,,,,o2t10_human,O2,Olfactory family 2,OR2T10,Active+Inactive,,,,,review_scope
+o2t11_human,,,,,,o2t11_human,O2,Olfactory family 2,OR2T11,Active+Inactive,,,,,review_scope
+o2t12_human,,,,,,o2t12_human,O2,Olfactory family 2,OR2T12,Active+Inactive,,,,,review_scope
+o2t27_human,,,,,,o2t27_human,O2,Olfactory family 2,OR2T27,Active+Inactive,,,,,review_scope
+o2t29_human,,,,,,o2t29_human,O2,Olfactory family 2,OR2T29,Active+Inactive,,,,,review_scope
+o2t33_human,,,,,,o2t33_human,O2,Olfactory family 2,OR2T33,Active+Inactive,,,,,review_scope
+o2t34_human,,,,,,o2t34_human,O2,Olfactory family 2,OR2T34,Active+Inactive,,,,,review_scope
+o2t35_human,,,,,,o2t35_human,O2,Olfactory family 2,OR2T35,Active+Inactive,,,,,review_scope
+o4a15_human,,,,,,o4a15_human,O2,Olfactory family 4,OR4A15,Active+Inactive,,,,,review_scope
+o4a16_human,,,,,,o4a16_human,O2,Olfactory family 4,OR4A16,Active+Inactive,,,,,review_scope
+o4a47_human,,,,,,o4a47_human,O2,Olfactory family 4,OR4A47,Active+Inactive,,,,,review_scope
+o4c45_human,,,,,,o4c45_human,O2,Olfactory family 4,OR4C45,Active+Inactive,,,,,review_scope
+o4c46_human,,,,,,o4c46_human,O2,Olfactory family 4,OR4C46,Active+Inactive,,,,,review_scope
+o4f15_human,,,,,,o4f15_human,O2,Olfactory family 4,OR4F15,Active+Inactive,,,,,review_scope
+o4f17_human,,,,,,o4f17_human,O2,Olfactory family 4,OR4F17,Active+Inactive,,,,,review_scope
+o4f21_human,,,,,,o4f21_human,O2,Olfactory family 4,OR4F21,Active+Inactive,,,,,review_scope
+o51a2_human,,,,,,o51a2_human,O1,Olfactory family 51,OR51A2,Active+Inactive,,,,,review_scope
+o51a4_human,,,,,,o51a4_human,O1,Olfactory family 51,OR51A4,Active+Inactive,,,,,review_scope
+o51a7_human,,,,,,o51a7_human,O1,Olfactory family 51,OR51A7,Active+Inactive,,,,,review_scope
+o51b2_human,,,,,,o51b2_human,O1,Olfactory family 51,OR51B2,Active+Inactive,,,,,review_scope
+o51b4_human,,,,,,o51b4_human,O1,Olfactory family 51,OR51B4,Active+Inactive,,,,,review_scope
+o51b5_human,,,,,,o51b5_human,O1,Olfactory family 51,OR51B5,Active+Inactive,,,,,review_scope
+o51b6_human,,,,,,o51b6_human,O1,Olfactory family 51,OR51B6,Active+Inactive,,,,,review_scope
+o51d1_human,,,,,,o51d1_human,O1,Olfactory family 51,OR51D1,Active+Inactive,,,,,review_scope
+o51e1_human,,,,,,o51e1_human,O1,Olfactory family 51,OR51E1,Active+Inactive,,,,,review_scope
+o51e2_human,,,,,,o51e2_human,O1,Olfactory family 51,OR51E2,Active+Inactive,,,,,review_scope
+o51f1_human,,,,,,o51f1_human,O1,Olfactory family 51,OR51F1,Active+Inactive,,,,,review_scope
+o51f2_human,,,,,,o51f2_human,O1,Olfactory family 51,OR51F2,Active+Inactive,,,,,review_scope
+o51g1_human,,,,,,o51g1_human,O1,Olfactory family 51,OR51G1,Active+Inactive,,,,,review_scope
+o51g2_human,,,,,,o51g2_human,O1,Olfactory family 51,OR51G2,Active+Inactive,,,,,review_scope
+o51h1_human,,,,,,o51h1_human,O1,Olfactory family 51,OR51H1,Active+Inactive,,,,,review_scope
+o51i1_human,,,,,,o51i1_human,O1,Olfactory family 51,OR51I1,Active+Inactive,,,,,review_scope
+o51i2_human,,,,,,o51i2_human,O1,Olfactory family 51,OR51I2,Active+Inactive,,,,,review_scope
+o51j1_human,,,,,,o51j1_human,O1,Olfactory family 51,OR51J1,Active+Inactive,,,,,review_scope
+o51l1_human,,,,,,o51l1_human,O1,Olfactory family 51,OR51L1,Active+Inactive,,,,,review_scope
+o51m1_human,,,,,,o51m1_human,O1,Olfactory family 51,OR51M1,Active+Inactive,,,,,review_scope
+o51q1_human,,,,,,o51q1_human,O1,Olfactory family 51,OR51Q1,Active+Inactive,,,,,review_scope
+o51s1_human,,,,,,o51s1_human,O1,Olfactory family 51,OR51S1,Active+Inactive,,,,,review_scope
+o51t1_human,,,,,,o51t1_human,O1,Olfactory family 51,OR51T1,Active+Inactive,,,,,review_scope
+o51v1_human,,,,,,o51v1_human,O1,Olfactory family 51,OR51V1,Active+Inactive,,,,,review_scope
+o52a1_human,,,,,,o52a1_human,O1,Olfactory family 52,OR52A1,Active+Inactive,,,,,review_scope
+o52a5_human,,,,,,o52a5_human,O1,Olfactory family 52,OR52A5,Active+Inactive,,,,,review_scope
+o52b2_human,,,,,,o52b2_human,O1,Olfactory family 52,OR52B2,Active+Inactive,,,,,review_scope
+o52b4_human,,,,,,o52b4_human,O1,Olfactory family 52,OR52B4,Active+Inactive,,,,,review_scope
+o52b6_human,,,,,,o52b6_human,O1,Olfactory family 52,OR52B6,Active+Inactive,,,,,review_scope
+o52d1_human,,,,,,o52d1_human,O1,Olfactory family 52,OR52D1,Active+Inactive,,,,,review_scope
+o52e1_human,,,,,,o52e1_human,O1,Olfactory family 52,OR52E1,Active+Inactive,,,,,review_scope
+o52e2_human,,,,,,o52e2_human,O1,Olfactory family 52,OR52E2,Active+Inactive,,,,,review_scope
+o52e4_human,,,,,,o52e4_human,O1,Olfactory family 52,OR52E4,Active+Inactive,,,,,review_scope
+o52e5_human,,,,,,o52e5_human,O1,Olfactory family 52,OR52E5,Active+Inactive,,,,,review_scope
+o52e6_human,,,,,,o52e6_human,O1,Olfactory family 52,OR52E6,Active+Inactive,,,,,review_scope
+o52e8_human,,,,,,o52e8_human,O1,Olfactory family 52,OR52E8,Active+Inactive,,,,,review_scope
+o52h1_human,,,,,,o52h1_human,O1,Olfactory family 52,OR52H1,Active+Inactive,,,,,review_scope
+o52i1_human,,,,,,o52i1_human,O1,Olfactory family 52,OR52I1,Active+Inactive,,,,,review_scope
+o52i2_human,,,,,,o52i2_human,O1,Olfactory family 52,OR52I2,Active+Inactive,,,,,review_scope
+o52j3_human,,,,,,o52j3_human,O1,Olfactory family 52,OR52J3,Active+Inactive,,,,,review_scope
+o52k1_human,,,,,,o52k1_human,O1,Olfactory family 52,OR52K1,Active+Inactive,,,,,review_scope
+o52k2_human,,,,,,o52k2_human,O1,Olfactory family 52,OR52K2,Active+Inactive,,,,,review_scope
+o52l1_human,,,,,,o52l1_human,O1,Olfactory family 52,OR52L1,Active+Inactive,,,,,review_scope
+o52m1_human,,,,,,o52m1_human,O1,Olfactory family 52,OR52M1,Active+Inactive,,,,,review_scope
+o52n1_human,,,,,,o52n1_human,O1,Olfactory family 52,OR52N1,Active+Inactive,,,,,review_scope
+o52n2_human,,,,,,o52n2_human,O1,Olfactory family 52,OR52N2,Active+Inactive,,,,,review_scope
+o52n4_human,,,,,,o52n4_human,O1,Olfactory family 52,OR52N4,Active+Inactive,,,,,review_scope
+o52n5_human,,,,,,o52n5_human,O1,Olfactory family 52,OR52N5,Active+Inactive,,,,,review_scope
+o52p1_human,,,,,,o52p1_human,O1,Olfactory family 52,OR52P1,Active+Inactive,,,,,review_scope
+o52r1_human,,,,,,o52r1_human,O1,Olfactory family 52,OR52R1,Active+Inactive,,,,,review_scope
+o52w1_human,,,,,,o52w1_human,O1,Olfactory family 52,OR52W1,Active+Inactive,,,,,review_scope
+o56a1_human,,,,,,o56a1_human,O1,Olfactory family 56,OR56A1,Active+Inactive,,,,,review_scope
+o56a3_human,,,,,,o56a3_human,O1,Olfactory family 56,OR56A3,Active+Inactive,,,,,review_scope
+o56a4_human,,,,,,o56a4_human,O1,Olfactory family 56,OR56A4,Active+Inactive,,,,,review_scope
+o56a5_human,,,,,,o56a5_human,O1,Olfactory family 56,OR56A5,Active+Inactive,,,,,review_scope
+o56b1_human,,,,,,o56b1_human,O1,Olfactory family 56,OR56B1,Active+Inactive,,,,,review_scope
+o56b4_human,,,,,,o56b4_human,O1,Olfactory family 56,OR56B4,Active+Inactive,,,,,review_scope
+o5ac1_human,,,,,,o5ac1_human,O2,Olfactory family 5,OR5AC1,Active+Inactive,,,,,review_scope
+o5ac2_human,,,,,,o5ac2_human,O2,Olfactory family 5,OR5AC2,Active+Inactive,,,,,review_scope
+o5ak2_human,,,,,,o5ak2_human,O2,Olfactory family 5,OR5AK2,Active+Inactive,,,,,review_scope
+o5al1_human,,,,,,o5al1_human,O2,Olfactory family 5,OR5AL1,Active+Inactive,,,,,review_scope
+o5an1_human,,,,,,o5an1_human,O2,Olfactory family 5,OR5AN1,Active+Inactive,,,,,review_scope
+o5ap2_human,,,,,,o5ap2_human,O2,Olfactory family 5,OR5AP2,Active+Inactive,,,,,review_scope
+o5ar1_human,,,,,,o5ar1_human,O2,Olfactory family 5,OR5AR1,Active+Inactive,,,,,review_scope
+o5as1_human,,,,,,o5as1_human,O2,Olfactory family 5,OR5AS1,Active+Inactive,,,,,review_scope
+o5au1_human,,,,,,o5au1_human,O2,Olfactory family 5,OR5AU1,Active+Inactive,,,,,review_scope
+o5b21_human,,,,,,o5b21_human,O2,Olfactory family 5,OR5B21,Active+Inactive,,,,,review_scope
+o5h14_human,,,,,,o5h14_human,O2,Olfactory family 5,OR5H14,Active+Inactive,,,,,review_scope
+o5h15_human,,,,,,o5h15_human,O2,Olfactory family 5,OR5H15,Active+Inactive,,,,,review_scope
+o6c65_human,,,,,,o6c65_human,O2,Olfactory family 6,OR6C65,Active+Inactive,,,,,review_scope
+o6c68_human,,,,,,o6c68_human,O2,Olfactory family 6,OR6C68,Active+Inactive,,,,,review_scope
+o6c70_human,,,,,,o6c70_human,O2,Olfactory family 6,OR6C70,Active+Inactive,,,,,review_scope
+o6c74_human,,,,,,o6c74_human,O2,Olfactory family 6,OR6C74,Active+Inactive,,,,,review_scope
+o6c75_human,,,,,,o6c75_human,O2,Olfactory family 6,OR6C75,Active+Inactive,,,,,review_scope
+o6c76_human,,,,,,o6c76_human,O2,Olfactory family 6,OR6C76,Active+Inactive,,,,,review_scope
+o7e24_human,,,,,,o7e24_human,O2,Olfactory family 7,OR7E24,Active+Inactive,,,,,review_scope
+opn3_human,,,,,,opn3_human,A,Opsin (sight),OPN3,Active+Inactive,Retinal,402,c1d657315e0042afef768ecccf537b91cada504d30cd089c5602b508aeeb75b0,,candidate
+opn4_human,,,,,,opn4_human,A,Opsin (sight),OPN4,Active+Inactive,Retinal,478,ae959571e0522c4f0e01f367f828015ac0eeee87641f448610afc524f6dc5579,,candidate
+opn5_human,,,,,,opn5_human,A,Opsin (sight),OPN5,Active+Inactive,Retinal,354,8bac6f9a3b9231f88ff09cf53702a5f8c8bda5c13a70a36acbecfe6528deccce,,candidate
+oprd_human,classA_002,47,372,b75060695513d21ac502da540921882c3e99fd716a491e99f6757d7b78b3c62b,0,oprd_human,A,Opioid,OPRD1,Active+Inactive,,,,,baseline
+oprk_human,classA_002,48,380,945340616bafd8d32b4cdb5a4f6a1f13ee9de829fd7daccf5f63fc94149d6b34,0,oprk_human,A,Opioid,OPRK1,Active+Inactive,,,,,baseline
+oprm_human,classA_002,49,400,4d0c1ae8d9c6ecf5ffef01bd5a16f859dac3ae273225407783296131c695c1fd,0,oprm_human,A,Opioid,OPRM1,Active+Inactive,,,,,baseline
+oprx_human,classA_002,50,370,34c69b7a4be8168c8acba2ed65e2efe153b9ea6487d2fc9bed8b34e4d9fbe7cf,0,oprx_human,A,Opioid,OPRL1,Active+Inactive,,,,,baseline
+opsb_human,,,,,,opsb_human,A,Opsin (sight),OPN1SW,Active+Inactive,Retinal,345,d2716b772a2603c52901f48609dd45d816fb9062d15e2022902f2272dcb112e4,,candidate
+opsd_human,,,,,,opsd_human,A,Opsin (sight),RHO,Active+Inactive,Retinal,348,b59611b13c3509dcbb28613b8c35f400f97e67788dcf416dce0511a576c347c1,,candidate
+opsg_human,,,,,,opsg_human,A,Opsin (sight),OPN1MW,Active+Inactive,Retinal,364,7576f92601d921c403111b610ff8a3df4336015b714879cceb459d0d8e2e5b1b,,candidate
+opsr_human,,,,,,opsr_human,A,Opsin (sight),OPN1LW,Active+Inactive,Retinal,364,9cd7d06792428ea0fbfc2297215790d5f0790cfa6561bcc6f15c5628580da32b,,candidate
+or1a1_human,,,,,,or1a1_human,O2,Olfactory family 1,OR1A1,Active+Inactive,,,,,review_scope
+or1a2_human,,,,,,or1a2_human,O2,Olfactory family 1,OR1A2,Active+Inactive,,,,,review_scope
+or1b1_human,,,,,,or1b1_human,O2,Olfactory family 1,OR1B1,Active+Inactive,,,,,review_scope
+or1c1_human,,,,,,or1c1_human,O2,Olfactory family 1,OR1C1,Active+Inactive,,,,,review_scope
+or1d2_human,,,,,,or1d2_human,O2,Olfactory family 1,OR1D2,Active+Inactive,,,,,review_scope
+or1d4_human,,,,,,or1d4_human,O2,Olfactory family 1,OR1D4,Active+Inactive,,,,,review_scope
+or1d5_human,,,,,,or1d5_human,O2,Olfactory family 1,OR1D5,Active+Inactive,,,,,review_scope
+or1e1_human,,,,,,or1e1_human,O2,Olfactory family 1,OR1E1,Active+Inactive,,,,,review_scope
+or1e2_human,,,,,,or1e2_human,O2,Olfactory family 1,OR1E2,Active+Inactive,,,,,review_scope
+or1e3_human,,,,,,or1e3_human,O2,Olfactory family 1,OR1E3,Active+Inactive,,,,,review_scope
+or1f1_human,,,,,,or1f1_human,O2,Olfactory family 1,OR1F1,Active+Inactive,,,,,review_scope
+or1g1_human,,,,,,or1g1_human,O2,Olfactory family 1,OR1G1,Active+Inactive,,,,,review_scope
+or1i1_human,,,,,,or1i1_human,O2,Olfactory family 1,OR1I1,Active+Inactive,,,,,review_scope
+or1j1_human,,,,,,or1j1_human,O2,Olfactory family 1,OR1J1,Active+Inactive,,,,,review_scope
+or1j2_human,,,,,,or1j2_human,O2,Olfactory family 1,OR1J2,Active+Inactive,,,,,review_scope
+or1j4_human,,,,,,or1j4_human,O2,Olfactory family 1,OR1J4,Active+Inactive,,,,,review_scope
+or1k1_human,,,,,,or1k1_human,O2,Olfactory family 1,OR1K1,Active+Inactive,,,,,review_scope
+or1l1_human,,,,,,or1l1_human,O2,Olfactory family 1,OR1L1,Active+Inactive,,,,,review_scope
+or1l3_human,,,,,,or1l3_human,O2,Olfactory family 1,OR1L3,Active+Inactive,,,,,review_scope
+or1l4_human,,,,,,or1l4_human,O2,Olfactory family 1,OR1L4,Active+Inactive,,,,,review_scope
+or1l6_human,,,,,,or1l6_human,O2,Olfactory family 1,OR1L6,Active+Inactive,,,,,review_scope
+or1l8_human,,,,,,or1l8_human,O2,Olfactory family 1,OR1L8,Active+Inactive,,,,,review_scope
+or1m1_human,,,,,,or1m1_human,O2,Olfactory family 1,OR1M1,Active+Inactive,,,,,review_scope
+or1n1_human,,,,,,or1n1_human,O2,Olfactory family 1,OR1N1,Active+Inactive,,,,,review_scope
+or1n2_human,,,,,,or1n2_human,O2,Olfactory family 1,OR1N2,Active+Inactive,,,,,review_scope
+or1p1_human,,,,,,or1p1_human,O2,Olfactory family 1,OR1P1,Active+Inactive,,,,,review_scope
+or1q1_human,,,,,,or1q1_human,O2,Olfactory family 1,OR1Q1,Active+Inactive,,,,,review_scope
+or1s1_human,,,,,,or1s1_human,O2,Olfactory family 1,OR1S1,Active+Inactive,,,,,review_scope
+or1s2_human,,,,,,or1s2_human,O2,Olfactory family 1,OR1S2,Active+Inactive,,,,,review_scope
+or2a1_human,,,,,,or2a1_human,O2,Olfactory family 2,OR2A1,Active+Inactive,,,,,review_scope
+or2a2_human,,,,,,or2a2_human,O2,Olfactory family 2,OR2A2,Active+Inactive,,,,,review_scope
+or2a4_human,,,,,,or2a4_human,O2,Olfactory family 2,OR2A4,Active+Inactive,,,,,review_scope
+or2a5_human,,,,,,or2a5_human,O2,Olfactory family 2,OR2A5,Active+Inactive,,,,,review_scope
+or2a7_human,,,,,,or2a7_human,O2,Olfactory family 2,OR2A7,Active+Inactive,,,,,review_scope
+or2b2_human,,,,,,or2b2_human,O2,Olfactory family 2,OR2B2,Active+Inactive,,,,,review_scope
+or2b3_human,,,,,,or2b3_human,O2,Olfactory family 2,OR2B3,Active+Inactive,,,,,review_scope
+or2b6_human,,,,,,or2b6_human,O2,Olfactory family 2,OR2B6,Active+Inactive,,,,,review_scope
+or2bb_human,,,,,,or2bb_human,O2,Olfactory family 2,OR2B11,Active+Inactive,,,,,review_scope
+or2c1_human,,,,,,or2c1_human,O2,Olfactory family 2,OR2C1,Active+Inactive,,,,,review_scope
+or2c3_human,,,,,,or2c3_human,O2,Olfactory family 2,OR2C3,Active+Inactive,,,,,review_scope
+or2d2_human,,,,,,or2d2_human,O2,Olfactory family 2,OR2D2,Active+Inactive,,,,,review_scope
+or2d3_human,,,,,,or2d3_human,O2,Olfactory family 2,OR2D3,Active+Inactive,,,,,review_scope
+or2f1_human,,,,,,or2f1_human,O2,Olfactory family 2,OR2F1,Active+Inactive,,,,,review_scope
+or2f2_human,,,,,,or2f2_human,O2,Olfactory family 2,OR2F2,Active+Inactive,,,,,review_scope
+or2g2_human,,,,,,or2g2_human,O2,Olfactory family 2,OR2G2,Active+Inactive,,,,,review_scope
+or2g3_human,,,,,,or2g3_human,O2,Olfactory family 2,OR2G3,Active+Inactive,,,,,review_scope
+or2g6_human,,,,,,or2g6_human,O2,Olfactory family 2,OR2G6,Active+Inactive,,,,,review_scope
+or2h1_human,,,,,,or2h1_human,O2,Olfactory family 2,OR2H1,Active+Inactive,,,,,review_scope
+or2h2_human,,,,,,or2h2_human,O2,Olfactory family 2,OR2H2,Active+Inactive,,,,,review_scope
+or2j1_human,,,,,,or2j1_human,O2,Olfactory family 2,OR2J1,Active+Inactive,,,,,review_scope
+or2j2_human,,,,,,or2j2_human,O2,Olfactory family 2,OR2J2,Active+Inactive,,,,,review_scope
+or2j3_human,,,,,,or2j3_human,O2,Olfactory family 2,OR2J3,Active+Inactive,,,,,review_scope
+or2k2_human,,,,,,or2k2_human,O2,Olfactory family 2,OR2K2,Active+Inactive,,,,,review_scope
+or2l2_human,,,,,,or2l2_human,O2,Olfactory family 2,OR2L2,Active+Inactive,,,,,review_scope
+or2l3_human,,,,,,or2l3_human,O2,Olfactory family 2,OR2L3,Active+Inactive,,,,,review_scope
+or2l5_human,,,,,,or2l5_human,O2,Olfactory family 2,OR2L5,Active+Inactive,,,,,review_scope
+or2l8_human,,,,,,or2l8_human,O2,Olfactory family 2,OR2L8,Active+Inactive,,,,,review_scope
+or2ld_human,,,,,,or2ld_human,O2,Olfactory family 2,OR2L13,Active+Inactive,,,,,review_scope
+or2m2_human,,,,,,or2m2_human,O2,Olfactory family 2,OR2M2,Active+Inactive,,,,,review_scope
+or2m3_human,,,,,,or2m3_human,O2,Olfactory family 2,OR2M3,Active+Inactive,,,,,review_scope
+or2m4_human,,,,,,or2m4_human,O2,Olfactory family 2,OR2M4,Active+Inactive,,,,,review_scope
+or2m5_human,,,,,,or2m5_human,O2,Olfactory family 2,OR2M5,Active+Inactive,,,,,review_scope
+or2m7_human,,,,,,or2m7_human,O2,Olfactory family 2,OR2M7,Active+Inactive,,,,,review_scope
+or2s1_human,,,,,,or2s1_human,O2,Olfactory family 2,OR2S2,Active+Inactive,,,,,review_scope
+or2t1_human,,,,,,or2t1_human,O2,Olfactory family 2,OR2T1,Active+Inactive,,,,,review_scope
+or2t2_human,,,,,,or2t2_human,O2,Olfactory family 2,OR2T2,Active+Inactive,,,,,review_scope
+or2t3_human,,,,,,or2t3_human,O2,Olfactory family 2,OR2T3,Active+Inactive,,,,,review_scope
+or2t4_human,,,,,,or2t4_human,O2,Olfactory family 2,OR2T4,Active+Inactive,,,,,review_scope
+or2t5_human,,,,,,or2t5_human,O2,Olfactory family 2,OR2T5,Active+Inactive,,,,,review_scope
+or2t6_human,,,,,,or2t6_human,O2,Olfactory family 2,OR2T6,Active+Inactive,,,,,review_scope
+or2t7_human,,,,,,or2t7_human,O2,Olfactory family 2,OR2T7,Active+Inactive,,,,,review_scope
+or2t8_human,,,,,,or2t8_human,O2,Olfactory family 2,OR2T8,Active+Inactive,,,,,review_scope
+or2v1_human,,,,,,or2v1_human,O2,Olfactory family 2,OR2V1,Active+Inactive,,,,,review_scope
+or2v2_human,,,,,,or2v2_human,O2,Olfactory family 2,OR2V2,Active+Inactive,,,,,review_scope
+or2w1_human,,,,,,or2w1_human,O2,Olfactory family 2,OR2W1,Active+Inactive,,,,,review_scope
+or2w3_human,,,,,,or2w3_human,O2,Olfactory family 2,OR2W3,Active+Inactive,,,,,review_scope
+or2y1_human,,,,,,or2y1_human,O2,Olfactory family 2,OR2Y1,Active+Inactive,,,,,review_scope
+or2z1_human,,,,,,or2z1_human,O2,Olfactory family 2,OR2Z1,Active+Inactive,,,,,review_scope
+or3a1_human,,,,,,or3a1_human,O2,Olfactory family 3,OR3A1,Active+Inactive,,,,,review_scope
+or3a2_human,,,,,,or3a2_human,O2,Olfactory family 3,OR3A2,Active+Inactive,,,,,review_scope
+or3a3_human,,,,,,or3a3_human,O2,Olfactory family 3,OR3A3,Active+Inactive,,,,,review_scope
+or4a5_human,,,,,,or4a5_human,O2,Olfactory family 4,OR4A5,Active+Inactive,,,,,review_scope
+or4a8_human,,,,,,or4a8_human,O2,Olfactory family 4,OR4A8,Active+Inactive,,,,,review_scope
+or4b1_human,,,,,,or4b1_human,O2,Olfactory family 4,OR4B1,Active+Inactive,,,,,review_scope
+or4c3_human,,,,,,or4c3_human,O2,Olfactory family 4,OR4C3,Active+Inactive,,,,,review_scope
+or4c5_human,,,,,,or4c5_human,O2,Olfactory family 4,OR4C5,Active+Inactive,,,,,review_scope
+or4c6_human,,,,,,or4c6_human,O2,Olfactory family 4,OR4C6,Active+Inactive,,,,,review_scope
+or4cb_human,,,,,,or4cb_human,O2,Olfactory family 4,OR4C11,Active+Inactive,,,,,review_scope
+or4cc_human,,,,,,or4cc_human,O2,Olfactory family 4,OR4C12,Active+Inactive,,,,,review_scope
+or4cd_human,,,,,,or4cd_human,O2,Olfactory family 4,OR4C13,Active+Inactive,,,,,review_scope
+or4cf_human,,,,,,or4cf_human,O2,Olfactory family 4,OR4C15,Active+Inactive,,,,,review_scope
+or4cg_human,,,,,,or4cg_human,O2,Olfactory family 4,OR4C16,Active+Inactive,,,,,review_scope
+or4d1_human,,,,,,or4d1_human,O2,Olfactory family 4,OR4D1,Active+Inactive,,,,,review_scope
+or4d2_human,,,,,,or4d2_human,O2,Olfactory family 4,OR4D2,Active+Inactive,,,,,review_scope
+or4d5_human,,,,,,or4d5_human,O2,Olfactory family 4,OR4D5,Active+Inactive,,,,,review_scope
+or4d6_human,,,,,,or4d6_human,O2,Olfactory family 4,OR4D6,Active+Inactive,,,,,review_scope
+or4d9_human,,,,,,or4d9_human,O2,Olfactory family 4,OR4D9,Active+Inactive,,,,,review_scope
+or4da_human,,,,,,or4da_human,O2,Olfactory family 4,OR4D10,Active+Inactive,,,,,review_scope
+or4db_human,,,,,,or4db_human,O2,Olfactory family 4,OR4D11,Active+Inactive,,,,,review_scope
+or4e1_human,,,,,,or4e1_human,O2,Olfactory family 4,OR4E1,Active+Inactive,,,,,review_scope
+or4e2_human,,,,,,or4e2_human,O2,Olfactory family 4,OR4E2,Active+Inactive,,,,,review_scope
+or4f3_human,,,,,,or4f3_human,O2,Olfactory family 4,OR4F3,Active+Inactive,,,,,review_scope
+or4f4_human,,,,,,or4f4_human,O2,Olfactory family 4,OR4F4,Active+Inactive,,,,,review_scope
+or4f5_human,,,,,,or4f5_human,O2,Olfactory family 4,OR4F5,Active+Inactive,,,,,review_scope
+or4f6_human,,,,,,or4f6_human,O2,Olfactory family 4,OR4F6,Active+Inactive,,,,,review_scope
+or4k1_human,,,,,,or4k1_human,O2,Olfactory family 4,OR4K1,Active+Inactive,,,,,review_scope
+or4k2_human,,,,,,or4k2_human,O2,Olfactory family 4,OR4K2,Active+Inactive,,,,,review_scope
+or4k3_human,,,,,,or4k3_human,O2,Olfactory family 4,OR4K3,Active+Inactive,,,,,review_scope
+or4k5_human,,,,,,or4k5_human,O2,Olfactory family 4,OR4K5,Active+Inactive,,,,,review_scope
+or4kd_human,,,,,,or4kd_human,O2,Olfactory family 4,OR4K13,Active+Inactive,,,,,review_scope
+or4ke_human,,,,,,or4ke_human,O2,Olfactory family 4,OR4K14,Active+Inactive,,,,,review_scope
+or4kf_human,,,,,,or4kf_human,O2,Olfactory family 4,OR4K15,Active+Inactive,,,,,review_scope
+or4kh_human,,,,,,or4kh_human,O2,Olfactory family 4,OR4K17,Active+Inactive,,,,,review_scope
+or4l1_human,,,,,,or4l1_human,O2,Olfactory family 4,OR4L1,Active+Inactive,,,,,review_scope
+or4m1_human,,,,,,or4m1_human,O2,Olfactory family 4,OR4M1,Active+Inactive,,,,,review_scope
+or4m2_human,,,,,,or4m2_human,O2,Olfactory family 4,OR4M2,Active+Inactive,,,,,review_scope
+or4n2_human,,,,,,or4n2_human,O2,Olfactory family 4,OR4N2,Active+Inactive,,,,,review_scope
+or4n4_human,,,,,,or4n4_human,O2,Olfactory family 4,OR4N4,Active+Inactive,,,,,review_scope
+or4n5_human,,,,,,or4n5_human,O2,Olfactory family 4,OR4N5,Active+Inactive,,,,,review_scope
+or4p4_human,,,,,,or4p4_human,O2,Olfactory family 4,OR4P4,Active+Inactive,,,,,review_scope
+or4q2_human,,,,,,or4q2_human,O2,Olfactory family 4,OR4Q2,Active+Inactive,,,,,review_scope
+or4q3_human,,,,,,or4q3_human,O2,Olfactory family 4,OR4Q3,Active+Inactive,,,,,review_scope
+or4s1_human,,,,,,or4s1_human,O2,Olfactory family 4,OR4S1,Active+Inactive,,,,,review_scope
+or4s2_human,,,,,,or4s2_human,O2,Olfactory family 4,OR4S2,Active+Inactive,,,,,review_scope
+or4x1_human,,,,,,or4x1_human,O2,Olfactory family 4,OR4X1,Active+Inactive,,,,,review_scope
+or4x2_human,,,,,,or4x2_human,O2,Olfactory family 4,OR4X2,Active+Inactive,,,,,review_scope
+or5a1_human,,,,,,or5a1_human,O2,Olfactory family 5,OR5A1,Active+Inactive,,,,,review_scope
+or5a2_human,,,,,,or5a2_human,O2,Olfactory family 5,OR5A2,Active+Inactive,,,,,review_scope
+or5b2_human,,,,,,or5b2_human,O2,Olfactory family 5,OR5B2,Active+Inactive,,,,,review_scope
+or5b3_human,,,,,,or5b3_human,O2,Olfactory family 5,OR5B3,Active+Inactive,,,,,review_scope
+or5bc_human,,,,,,or5bc_human,O2,Olfactory family 5,OR5B12,Active+Inactive,,,,,review_scope
+or5bh_human,,,,,,or5bh_human,O2,Olfactory family 5,OR5B17,Active+Inactive,,,,,review_scope
+or5c1_human,,,,,,or5c1_human,O2,Olfactory family 5,OR5C1,Active+Inactive,,,,,review_scope
+or5dd_human,,,,,,or5dd_human,O2,Olfactory family 5,OR5D13,Active+Inactive,,,,,review_scope
+or5de_human,,,,,,or5de_human,O2,Olfactory family 5,OR5D14,Active+Inactive,,,,,review_scope
+or5dg_human,,,,,,or5dg_human,O2,Olfactory family 5,OR5D16,Active+Inactive,,,,,review_scope
+or5di_human,,,,,,or5di_human,O2,Olfactory family 5,OR5D18,Active+Inactive,,,,,review_scope
+or5f1_human,,,,,,or5f1_human,O2,Olfactory family 5,OR5F1,Active+Inactive,,,,,review_scope
+or5g3_human,,,,,,or5g3_human,O2,Olfactory family 5,OR5G3,Active+Inactive,,,,,review_scope
+or5h1_human,,,,,,or5h1_human,O2,Olfactory family 5,OR5H1,Active+Inactive,,,,,review_scope
+or5h2_human,,,,,,or5h2_human,O2,Olfactory family 5,OR5H2,Active+Inactive,,,,,review_scope
+or5h6_human,,,,,,or5h6_human,O2,Olfactory family 5,OR5H6,Active+Inactive,,,,,review_scope
+or5h8_human,,,,,,or5h8_human,O2,Olfactory family 5,OR5H8,Active+Inactive,,,,,review_scope
+or5i1_human,,,,,,or5i1_human,O2,Olfactory family 5,OR5I1,Active+Inactive,,,,,review_scope
+or5j2_human,,,,,,or5j2_human,O2,Olfactory family 5,OR5J2,Active+Inactive,,,,,review_scope
+or5k1_human,,,,,,or5k1_human,O2,Olfactory family 5,OR5K1,Active+Inactive,,,,,review_scope
+or5k2_human,,,,,,or5k2_human,O2,Olfactory family 5,OR5K2,Active+Inactive,,,,,review_scope
+or5k3_human,,,,,,or5k3_human,O2,Olfactory family 5,OR5K3,Active+Inactive,,,,,review_scope
+or5k4_human,,,,,,or5k4_human,O2,Olfactory family 5,OR5K4,Active+Inactive,,,,,review_scope
+or5l1_human,,,,,,or5l1_human,O2,Olfactory family 5,OR5L1,Active+Inactive,,,,,review_scope
+or5l2_human,,,,,,or5l2_human,O2,Olfactory family 5,OR5L2,Active+Inactive,,,,,review_scope
+or5m1_human,,,,,,or5m1_human,O2,Olfactory family 5,OR5M1,Active+Inactive,,,,,review_scope
+or5m3_human,,,,,,or5m3_human,O2,Olfactory family 5,OR5M3,Active+Inactive,,,,,review_scope
+or5m8_human,,,,,,or5m8_human,O2,Olfactory family 5,OR5M8,Active+Inactive,,,,,review_scope
+or5m9_human,,,,,,or5m9_human,O2,Olfactory family 5,OR5M9,Active+Inactive,,,,,review_scope
+or5ma_human,,,,,,or5ma_human,O2,Olfactory family 5,OR5M10,Active+Inactive,,,,,review_scope
+or5mb_human,,,,,,or5mb_human,O2,Olfactory family 5,OR5M11,Active+Inactive,,,,,review_scope
+or5p2_human,,,,,,or5p2_human,O2,Olfactory family 5,OR5P2,Active+Inactive,,,,,review_scope
+or5p3_human,,,,,,or5p3_human,O2,Olfactory family 5,OR5P3,Active+Inactive,,,,,review_scope
+or5r1_human,,,,,,or5r1_human,O2,Olfactory family 8,OR8U3,Active+Inactive,,,,,review_scope
+or5t1_human,,,,,,or5t1_human,O2,Olfactory family 5,OR5T1,Active+Inactive,,,,,review_scope
+or5t2_human,,,,,,or5t2_human,O2,Olfactory family 5,OR5T2,Active+Inactive,,,,,review_scope
+or5t3_human,,,,,,or5t3_human,O2,Olfactory family 5,OR5T3,Active+Inactive,,,,,review_scope
+or5v1_human,,,,,,or5v1_human,O2,Olfactory family 5,OR5V1,Active+Inactive,,,,,review_scope
+or5w2_human,,,,,,or5w2_human,O2,Olfactory family 5,OR5W2,Active+Inactive,,,,,review_scope
+or6a2_human,,,,,,or6a2_human,O2,Olfactory family 6,OR6A2,Active+Inactive,,,,,review_scope
+or6b1_human,,,,,,or6b1_human,O2,Olfactory family 6,OR6B1,Active+Inactive,,,,,review_scope
+or6b2_human,,,,,,or6b2_human,O2,Olfactory family 6,OR6B2,Active+Inactive,,,,,review_scope
+or6b3_human,,,,,,or6b3_human,O2,Olfactory family 6,OR6B3,Active+Inactive,,,,,review_scope
+or6c1_human,,,,,,or6c1_human,O2,Olfactory family 6,OR6C1,Active+Inactive,,,,,review_scope
+or6c2_human,,,,,,or6c2_human,O2,Olfactory family 6,OR6C2,Active+Inactive,,,,,review_scope
+or6c3_human,,,,,,or6c3_human,O2,Olfactory family 6,OR6C3,Active+Inactive,,,,,review_scope
+or6c4_human,,,,,,or6c4_human,O2,Olfactory family 6,OR6C4,Active+Inactive,,,,,review_scope
+or6c6_human,,,,,,or6c6_human,O2,Olfactory family 6,OR6C6,Active+Inactive,,,,,review_scope
+or6f1_human,,,,,,or6f1_human,O2,Olfactory family 6,OR6F1,Active+Inactive,,,,,review_scope
+or6j1_human,,,,,,or6j1_human,O2,Olfactory family 6,OR6J1,Active+Inactive,,,,,review_scope
+or6k2_human,,,,,,or6k2_human,O2,Olfactory family 6,OR6K2,Active+Inactive,,,,,review_scope
+or6k3_human,,,,,,or6k3_human,O2,Olfactory family 6,OR6K3,Active+Inactive,,,,,review_scope
+or6k6_human,,,,,,or6k6_human,O2,Olfactory family 6,OR6K6,Active+Inactive,,,,,review_scope
+or6m1_human,,,,,,or6m1_human,O2,Olfactory family 6,OR6M1,Active+Inactive,,,,,review_scope
+or6n1_human,,,,,,or6n1_human,O2,Olfactory family 6,OR6N1,Active+Inactive,,,,,review_scope
+or6n2_human,,,,,,or6n2_human,O2,Olfactory family 6,OR6N2,Active+Inactive,,,,,review_scope
+or6p1_human,,,,,,or6p1_human,O2,Olfactory family 6,OR6P1,Active+Inactive,,,,,review_scope
+or6q1_human,,,,,,or6q1_human,O2,Olfactory family 6,OR6Q1,Active+Inactive,,,,,review_scope
+or6s1_human,,,,,,or6s1_human,O2,Olfactory family 6,OR6S1,Active+Inactive,,,,,review_scope
+or6t1_human,,,,,,or6t1_human,O2,Olfactory family 6,OR6T1,Active+Inactive,,,,,review_scope
+or6v1_human,,,,,,or6v1_human,O2,Olfactory family 6,OR6V1,Active+Inactive,,,,,review_scope
+or6x1_human,,,,,,or6x1_human,O2,Olfactory family 6,OR6X1,Active+Inactive,,,,,review_scope
+or6y1_human,,,,,,or6y1_human,O2,Olfactory family 6,OR6Y1,Active+Inactive,,,,,review_scope
+or7a5_human,,,,,,or7a5_human,O2,Olfactory family 7,OR7A5,Active+Inactive,,,,,review_scope
+or7aa_human,,,,,,or7aa_human,O2,Olfactory family 7,OR7A10,Active+Inactive,,,,,review_scope
+or7ah_human,,,,,,or7ah_human,O2,Olfactory family 7,OR7A17,Active+Inactive,,,,,review_scope
+or7c1_human,,,,,,or7c1_human,O2,Olfactory family 7,OR7C1,Active+Inactive,,,,,review_scope
+or7c2_human,,,,,,or7c2_human,O2,Olfactory family 7,OR7C2,Active+Inactive,,,,,review_scope
+or7d2_human,,,,,,or7d2_human,O2,Olfactory family 7,OR7D2,Active+Inactive,,,,,review_scope
+or7d4_human,,,,,,or7d4_human,O2,Olfactory family 7,OR7D4,Active+Inactive,,,,,review_scope
+or7g1_human,,,,,,or7g1_human,O2,Olfactory family 7,OR7G1,Active+Inactive,,,,,review_scope
+or7g2_human,,,,,,or7g2_human,O2,Olfactory family 7,OR7G2,Active+Inactive,,,,,review_scope
+or7g3_human,,,,,,or7g3_human,O2,Olfactory family 7,OR7G3,Active+Inactive,,,,,review_scope
+or8a1_human,,,,,,or8a1_human,O2,Olfactory family 8,OR8A1,Active+Inactive,,,,,review_scope
+or8b2_human,,,,,,or8b2_human,O2,Olfactory family 8,OR8B2,Active+Inactive,,,,,review_scope
+or8b3_human,,,,,,or8b3_human,O2,Olfactory family 8,OR8B3,Active+Inactive,,,,,review_scope
+or8b4_human,,,,,,or8b4_human,O2,Olfactory family 8,OR8B4,Active+Inactive,,,,,review_scope
+or8b8_human,,,,,,or8b8_human,O2,Olfactory family 8,OR8B8,Active+Inactive,,,,,review_scope
+or8bc_human,,,,,,or8bc_human,O2,Olfactory family 8,OR8B12,Active+Inactive,,,,,review_scope
+or8d1_human,,,,,,or8d1_human,O2,Olfactory family 8,OR8D1,Active+Inactive,,,,,review_scope
+or8d2_human,,,,,,or8d2_human,O2,Olfactory family 8,OR8D2,Active+Inactive,,,,,review_scope
+or8d4_human,,,,,,or8d4_human,O2,Olfactory family 8,OR8D4,Active+Inactive,,,,,review_scope
+or8g1_human,,,,,,or8g1_human,O2,Olfactory family 8,OR8G1,Active+Inactive,,,,,review_scope
+or8g5_human,,,,,,or8g5_human,O2,Olfactory family 8,OR8G5,Active+Inactive,,,,,review_scope
+or8h1_human,,,,,,or8h1_human,O2,Olfactory family 8,OR8H1,Active+Inactive,,,,,review_scope
+or8h2_human,,,,,,or8h2_human,O2,Olfactory family 8,OR8H2,Active+Inactive,,,,,review_scope
+or8h3_human,,,,,,or8h3_human,O2,Olfactory family 8,OR8H3,Active+Inactive,,,,,review_scope
+or8i2_human,,,,,,or8i2_human,O2,Olfactory family 8,OR8I2,Active+Inactive,,,,,review_scope
+or8j1_human,,,,,,or8j1_human,O2,Olfactory family 8,OR8J1,Active+Inactive,,,,,review_scope
+or8j2_human,,,,,,or8j2_human,O2,Olfactory family 8,OR8J2,Active+Inactive,,,,,review_scope
+or8j3_human,,,,,,or8j3_human,O2,Olfactory family 8,OR8J3,Active+Inactive,,,,,review_scope
+or8k1_human,,,,,,or8k1_human,O2,Olfactory family 8,OR8K1,Active+Inactive,,,,,review_scope
+or8k3_human,,,,,,or8k3_human,O2,Olfactory family 8,OR8K3,Active+Inactive,,,,,review_scope
+or8k5_human,,,,,,or8k5_human,O2,Olfactory family 8,OR8K5,Active+Inactive,,,,,review_scope
+or8s1_human,,,,,,or8s1_human,O2,Olfactory family 8,OR8S1,Active+Inactive,,,,,review_scope
+or8u1_human,,,,,,or8u1_human,O2,Olfactory family 8,OR8U1,Active+Inactive,,,,,review_scope
+or8u8_human,,,,,,or8u8_human,O2,Olfactory family 8,OR8U8,Active+Inactive,,,,,review_scope
+or8u9_human,,,,,,or8u9_human,O2,Olfactory family 8,OR8U9,Active+Inactive,,,,,review_scope
+or9a2_human,,,,,,or9a2_human,O2,Olfactory family 9,OR9A2,Active+Inactive,,,,,review_scope
+or9a4_human,,,,,,or9a4_human,O2,Olfactory family 9,OR9A4,Active+Inactive,,,,,review_scope
+or9g1_human,,,,,,or9g1_human,O2,Olfactory family 9,OR9G1,Active+Inactive,,,,,review_scope
+or9g4_human,,,,,,or9g4_human,O2,Olfactory family 9,OR9G4,Active+Inactive,,,,,review_scope
+or9g9_human,,,,,,or9g9_human,O2,Olfactory family 9,OR9G9,Active+Inactive,,,,,review_scope
+or9i1_human,,,,,,or9i1_human,O2,Olfactory family 9,OR9I1,Active+Inactive,,,,,review_scope
+or9k2_human,,,,,,or9k2_human,O2,Olfactory family 9,OR9K2,Active+Inactive,,,,,review_scope
+or9q1_human,,,,,,or9q1_human,O2,Olfactory family 9,OR9Q1,Active+Inactive,,,,,review_scope
+or9q2_human,,,,,,or9q2_human,O2,Olfactory family 9,OR9Q2,Active+Inactive,,,,,review_scope
+orm2b_human,,,,,,orm2b_human,O2,Olfactory family 4,OR4M2B,Active+Inactive,,,,,review_scope
+orn4c_human,,,,,,orn4c_human,O2,Olfactory family 4,OR4N4C,Active+Inactive,,,,,review_scope
+ox1r_human,classA_002,51,425,4fa99a96e770e04d266b6fbcea85aaa1ec455c0ca9e8601a4cbd726322cd25aa,0,ox1r_human,A,Orexin,HCRTR1,Active+Inactive,,,,,baseline
+ox2r_human,classA_002,52,444,e6a80905b838e43a89b0ad4e131b00b60220ad862701cd82a95e3ce4070fa1db,0,ox2r_human,A,Orexin,HCRTR2,Active+Inactive,,,,,baseline
+oxer1_human,classA_004,10,423,90d5a1c0ecb7e5cae271583844bdead4fe78df6dd471b56c50ae0737d5ffe5c1,1,oxer1_human,A,Leukotriene,OXER1,Active+Inactive,,,,,baseline
+oxgr1_human,,,,,,oxgr1_human,A,Oxoglutarate,OXGR1,Active+Inactive,Alicarboxylic acid,337,1a6cccd85e7672cdecb7b9f2b53792fed42d2d972c32681366ee52cc6ab87ac8,,candidate
+oxyr_human,classA_002,76,389,944327688ddc36d8b989373bb6a0330e71536f5f04ee5c813d3ea54643da9293,0,oxyr_human,A,Vasopressin and oxytocin,OXTR,Active+Inactive,,,,,baseline
+p2ry1_human,,,,,,p2ry1_human,A,P2Y,P2RY1,Active+Inactive,Nucleotide,373,5dbfb306761c6e6d5c1308409611d2d21029578ad33ffea491610d95814d9128,,candidate
+p2ry2_human,,,,,,p2ry2_human,A,P2Y,P2RY2,Active+Inactive,Nucleotide,377,50141384eba3411f2fe54dbe12031ea027a1f9858b8ee87a9bc816e8d8928708,,candidate
+p2ry4_human,,,,,,p2ry4_human,A,P2Y,P2RY4,Active+Inactive,Nucleotide,365,2cac4aa3e7a2f1bdf506a32b4285028aae8efffd0d8e643903da93d8797a5b52,,candidate
+p2ry6_human,,,,,,p2ry6_human,A,P2Y,P2RY6,Active+Inactive,Nucleotide,328,721f70787d67eb8c962c90aa3f69d71ad5d953c011470843fd3f7590a72f0c92,,candidate
+p2ry8_human,,,,,,p2ry8_human,A,Orphan,P2RY8,Active+Inactive,,,,,review_orphan
+p2y10_human,,,,,,p2y10_human,A,Orphan,P2RY10,Active+Inactive,,,,,review_orphan
+p2y11_human,,,,,,p2y11_human,A,P2Y,P2RY11,Active+Inactive,Nucleotide,374,1457cc37fe90125e3eb5fb1673cd0881ebb57ab5c80dcbeadd95da0d567fb66f,,candidate
+p2y12_human,,,,,,p2y12_human,A,P2Y,P2RY12,Active+Inactive,Nucleotide,342,8b858a0c09ffd4bb0f2b21d49eeed9f2271f787199ce6c5896d8aca87d3d3325,,candidate
+p2y13_human,,,,,,p2y13_human,A,P2Y,P2RY13,Active+Inactive,Nucleotide,354,563419e44b9794d972ab6a7111bb11ca2b0e857b2572076438e5a46349294a88,,candidate
+p2y14_human,,,,,,p2y14_human,A,P2Y,P2RY14,Active+Inactive,Nucleotide,338,011b29df0ce28bf5ed25ab922e3b490924ed2bb990c8e2c6cfbbb7ae893b21db,,candidate
+pacr_human,classB1,13,468,d7ce3209042f6997d430de93eccfd810d0729f7811cc22b4db6eb7be70b35afe,0,pacr_human,B1,VIP and PACAP,ADCYAP1R1,Active+Inactive,,,,,baseline
+par1_human,classA_002,55,425,9a65515effc758706ec8fcd697bce5e4a7a33bc8395b985ec934cb11bacf06a1,0,par1_human,A,Proteinase-activated,F2R,Active+Inactive,,,,,baseline
+par2_human,classA_002,56,397,8550c6f57259222690a536109af51f2d223ecfe3e8e5f5fe9c0ed4df2f127386,0,par2_human,A,Proteinase-activated,F2RL1,Active+Inactive,,,,,baseline
+par3_human,classA_002,57,374,3f96c0a9ce3f403ad320d036fcd0db97b86ddc9d859e5bdec1ef18f5333f0a78,0,par3_human,A,Proteinase-activated,F2RL2,Active+Inactive,,,,,baseline
+par4_human,classA_002,58,385,328754f3383a524162cc24314c3b889ba1c937b92acf3da883abecad9c0cb134,0,par4_human,A,Proteinase-activated,F2RL3,Active+Inactive,,,,,baseline
+pd2r2_human,classA_004,29,395,9800e73d5db87c78c7b5350307ddf15012927fada0dd1e50787a7b179a0908ce,0,pd2r2_human,A,Prostanoid,PTGDR2,Active+Inactive,,,,,baseline
+pd2r_human,classA_004,28,359,4066262321e2a058a56a3ada9e594f943ab35ae2200824535230ca6ff9d3cc8a,0,pd2r_human,A,Prostanoid,PTGDR,Active+Inactive,,,,,baseline
+pe2r1_human,classA_004,30,402,c023f2020521997be8fb42b34e324939a1a257be4409046970b282871a5aab88,0,pe2r1_human,A,Prostanoid,PTGER1,Active+Inactive,,,,,baseline
+pe2r2_human,classA_004,31,358,45183e6a553ea831b8ebd33161ff52536b787b31f7f577f9b5d2e6506d8b9598,0,pe2r2_human,A,Prostanoid,PTGER2,Active+Inactive,,,,,baseline
+pe2r3_human,classA_004,32,390,eecded17e2f0be53c988bc4768a5ea8f505418bcd31d1f500e10b71a8d4d1afc,0,pe2r3_human,A,Prostanoid,PTGER3,Active+Inactive,,,,,baseline
+pe2r4_human,classA_004,33,488,0c3feb9a2e6d6c63770c9e9d3f4b6664da11f74a182678e68fabb7586f538a97,0,pe2r4_human,A,Prostanoid,PTGER4,Active+Inactive,,,,,baseline
+pf2r_human,classA_004,34,359,016dedc48fb624f3e8268e06db1eb26813422f4212d70c0a44ccc9e2310ae4b4,0,pf2r_human,A,Prostanoid,PTGFR,Active+Inactive,,,,,baseline
+pi2r_human,classA_004,35,386,da6cc608fe79e6562618573c2f4fe0ea1c428faa8b7d2e2c70688f04fd9b4cf0,0,pi2r_human,A,Prostanoid,PTGIR,Active+Inactive,,,,,baseline
+pkr1_human,classA_003,29,393,302fcc72df9dd5455e9b010c62396e2c9a248380f30652dbfe371e7187399626,0,pkr1_human,A,Prokineticin,PROKR1,Active+Inactive,,,,,baseline
+pkr2_human,classA_003,30,384,0b1aaf1fdaee0ee16ebbd100c366dd44a3abaf0e0960c2d7c399ac704332f156,0,pkr2_human,A,Prokineticin,PROKR2,Active+Inactive,,,,,baseline
+prlhr_human,classA_002,54,370,3b517c5524ab01e2d68fe192ea4ef0883d9f122def56d5d6640942822c02be6b,0,prlhr_human,A,Prolactin-releasing peptide,PRLHR,Active+Inactive,,,,,baseline
+ptafr_human,classA_004,27,342,9a6aec10723eb8d18fbf5e98ae430254d61f290fc084e5c7c2368fb3185d0d69,0,ptafr_human,A,Platelet-activating factor,PTAFR,Active+Inactive,,,,,baseline
+pth1r_human,classB1,11,593,db20616a415dae80fe8a0a66e0a519dbd38fe6443f1fdd61d804d03d78354f04,0,pth1r_human,B1,Parathyroid hormone,PTH1R,Active+Inactive,,,,,baseline
+pth2r_human,classB1,12,550,81c5465a151b092390a60ae0a62904a747f33ba1cac910688d2147c4df398a3a,0,pth2r_human,B1,Parathyroid hormone,PTH2R,Active+Inactive,,,,,baseline
+qrfpr_human,classA_002,53,431,4b446830b1bae30fdb22adf37a191bbf63d51bb5938485f6cdede8ce3eda85fd,0,qrfpr_human,A,QRFP,QRFPR,Active+Inactive,,,,,baseline
+rai3_human,classC,18,357,86a875b88f5f0dca803d400b3084a488385e48ea6abc3d57ee701be99d778a9e,1,rai3_human,C,Orphan,GPRC5A,Active+Inactive,,,,,baseline
+rl3r1_human,classA_002,61,469,0b255bee17a4b81c93472174a05d48ab8ae3b1b23937c7fbe3c411617195b016,0,rl3r1_human,A,Relaxin family peptide,RXFP3,Active+Inactive,,,,,baseline
+rl3r2_human,classA_002,62,374,c82657d55c8f43d798bf9c496c4d76e78c0ed5e60f6ee8e15e06df99bcfb8c31,0,rl3r2_human,A,Relaxin family peptide,RXFP4,Active+Inactive,,,,,baseline
+rxfp1_human,classA_002,59,757,d3060ee7b5361dbee05d79c89e76d2d066bb7b2b4373489589506f267e5706b8,0,rxfp1_human,A,Relaxin family peptide,RXFP1,Active,,,,,baseline
+rxfp2_human,classA_002,60,754,70b58630ee42fec483ddebf0f49db21ae93b1f5e8380f97f005eae3020ec6be7,0,rxfp2_human,A,Relaxin family peptide,RXFP2,Active+Inactive,,,,,baseline
+s1pr1_human,classA_004,17,382,db9ec94c53b2528bce535764268b67bb99f9c6f0c4d1e45d09c64b7d2913b66e,1,s1pr1_human,A,Lysophospholipid (S1P),S1PR1,Active+Inactive,,,,,baseline
+s1pr2_human,classA_004,18,353,c3a6a518836c96f983730fd24863b6177db82ec1af9f7886b356666f3c30beff,1,s1pr2_human,A,Lysophospholipid (S1P),S1PR2,Active+Inactive,,,,,baseline
+s1pr3_human,classA_004,19,378,a5c8e2a3be78c994aed6c278622a5bd6d0d94bf6a3c0adb00fe81444684c2d69,1,s1pr3_human,A,Lysophospholipid (S1P),S1PR3,Active+Inactive,,,,,baseline
+s1pr4_human,classA_004,20,384,029f8580eefc0e726eb5b51ca651638e2c6a0d294560ae22521c3333fea68d11,0,s1pr4_human,A,Lysophospholipid (S1P),S1PR4,Active+Inactive,,,,,baseline
+s1pr5_human,classA_004,21,398,955064a6b00ad109bd1ed7e526edbfa9a8cd46814d4d6ba4aa8bea47fa43923e,0,s1pr5_human,A,Lysophospholipid (S1P),S1PR5,Active+Inactive,,,,,baseline
+sctr_human,classB1,10,440,d698fd7b3035a41f45b064bac13ae8a51209175e16110e6e9111ef37b5a3e054,0,sctr_human,B1,Glucagon,SCTR,Active+Inactive,,,,,baseline
+smo_human,classF,11,787,2174c461817c35101eddf5c5ded44c7993684802e2ae40eb8566d574eccf79c1,0,smo_human,F,Oxysterol,SMO,Active+Inactive,,,,,baseline
+ssr1_human,classA_002,63,391,8ffdbec24ecb1b23c467159169d8c701d3eeed0a8ff60bc4f506aff018a4440a,0,ssr1_human,A,Somatostatin,SSTR1,Active+Inactive,,,,,baseline
+ssr2_human,classA_002,64,369,6001055d0866d9ee2c225eb36b22f1f56726909686411070689b585515e38d7b,0,ssr2_human,A,Somatostatin,SSTR2,Active+Inactive,,,,,baseline
+ssr3_human,classA_002,65,418,cc3c2b385a13fc7a084e1bbae9c2ed56c9b102644bb34d4d8dd8d26e3dd1485a,0,ssr3_human,A,Somatostatin,SSTR3,Active+Inactive,,,,,baseline
+ssr4_human,classA_002,66,388,6324db6032479e3f69dec2ea4f333de7f2d484d6a2fe8d10704ed8dfa152b75f,0,ssr4_human,A,Somatostatin,SSTR4,Active+Inactive,,,,,baseline
+ssr5_human,classA_002,67,364,32c6abb77ea111acb620b24aa0c95e553bf6d20bd3106a6b8754b0271269ba80,0,ssr5_human,A,Somatostatin,SSTR5,Active+Inactive,,,,,baseline
+sucr1_human,,,,,,sucr1_human,A,Succinate,SUCNR1,Active+Inactive,Alicarboxylic acid,334,83c9c71a980e422dd20e8abfb80968c41b764866d90b60926a79c9fd97aed7d1,,candidate
+t2r10_human,classT2,8,307,959dbb73d72cac54eb946367121c8a17d54581aff60bbe6bebd15870329f3d90,1,t2r10_human,T2,Taste 2,TAS2R10,Active+Inactive,,,,,baseline
+t2r13_human,classT2,9,303,0752888ca64c34a4a86ea58b915dce94fe40bdd439d73d30ba7e924ae7ae0234,1,t2r13_human,T2,Taste 2,TAS2R13,Active+Inactive,,,,,baseline
+t2r14_human,classT2,10,317,a50b0f3ae5d9486d212547469465f5ba7721c1afe2935ea4c5433952963b72f2,1,t2r14_human,T2,Taste 2,TAS2R14,Active+Inactive,,,,,baseline
+t2r16_human,classT2,11,291,9314a8de8de4b40fc2fa2b3cfb533f534368b2f7c1c4cf984f15fa850418f223,1,t2r16_human,T2,Taste 2,TAS2R16,Active+Inactive,,,,,baseline
+t2r19_human,classT2,12,299,dbdda69a7ce026ce18c242d13ebfc45f5f90c03c64344f701872e37e00209e8c,1,t2r19_human,T2,Taste 2,TAS2R19,Active+Inactive,,,,,baseline
+t2r20_human,classT2,13,309,cc3018208612883bb2774bf498d7e13535af7b2be40d85beb11fdc4049e7e65d,1,t2r20_human,T2,Taste 2,TAS2R20,Active+Inactive,,,,,baseline
+t2r30_human,classT2,14,319,a311b6bd32a330414e89beffb9e2fa04b31333ea45a65f6329defb53a8a22fc8,1,t2r30_human,T2,Taste 2,TAS2R30,Active+Inactive,,,,,baseline
+t2r31_human,classT2,15,309,0dcb28bd1c8f2d908b80f2a987c0d887e448f8814e072e42dc55e26e7adacb3a,1,t2r31_human,T2,Taste 2,TAS2R31,Active+Inactive,,,,,baseline
+t2r38_human,classT2,16,333,c05e776e3a83c86c3ca729e2cc91f66bd211f27728aaf70112bc53b1522174e9,1,t2r38_human,T2,Taste 2,TAS2R38,Active+Inactive,,,,,baseline
+t2r39_human,classT2,17,338,32586fa53e35f5ba2d4ec062b0e9ce2d8dddda6fe4bffab0be4143462019b2d0,1,t2r39_human,T2,Taste 2,TAS2R39,Active+Inactive,,,,,baseline
+t2r40_human,classT2,18,323,b951471e075b99b997610c67a0fbdb34eb339da9366e0b4b7997f24ebb8afe1c,1,t2r40_human,T2,Taste 2,TAS2R40,Active+Inactive,,,,,baseline
+t2r41_human,classT2,19,307,a8896bedc375d6524f8a45492502b150b57193bad0718f6cbf3e33d95563772e,1,t2r41_human,T2,Taste 2,TAS2R41,Active+Inactive,,,,,baseline
+t2r42_human,classT2,20,314,5e03ea4af73eb3fa821b91e6b407895e96164cf1e3088a24fc79a43528747bfd,0,t2r42_human,T2,Taste 2,TAS2R42,Active+Inactive,,,,,baseline
+t2r43_human,classT2,21,309,8edfd5200f6c171a1cc361c1547d24f8888427913fc5cf805925261ddc646c39,0,t2r43_human,T2,Taste 2,TAS2R43,Active+Inactive,,,,,baseline
+t2r45_human,classT2,22,299,a3deebdd29b61453dfde8088476ef727315bebf51a007f2500ec446fe7072fd9,0,t2r45_human,T2,Taste 2,TAS2R45,Active+Inactive,,,,,baseline
+t2r46_human,classT2,23,309,30c263ccb5042bb7c6ecdf23daf9583f38fec5a2629a5d253e557e053f5289bf,0,t2r46_human,T2,Taste 2,TAS2R46,Active+Inactive,,,,,baseline
+t2r50_human,classT2,24,299,5e12f881e860be26066b395c209ba44d3b96ca851a5b70aa873896c09c850447,0,t2r50_human,T2,Taste 2,TAS2R50,Active+Inactive,,,,,baseline
+t2r60_human,classT2,25,318,b65446e2627584c057b4bde39c5e2db968178bc6be0270ac24d9a4f7a91288e7,0,t2r60_human,T2,Taste 2,TAS2R60,Active+Inactive,,,,,baseline
+ta2r1_human,classT2,1,299,6ef0c4152dce39dcd9ab47e002f78caf473b163c3873465dbcc0b4c2aa93b4eb,1,ta2r1_human,T2,Taste 2,TAS2R1,Active+Inactive,,,,,baseline
+ta2r3_human,classT2,2,316,eea10b99e65f61cc42ef7f40782b6adb78d09257310fcb81181a98aee7b131b6,1,ta2r3_human,T2,Taste 2,TAS2R3,Active+Inactive,,,,,baseline
+ta2r4_human,classT2,3,299,1de89ed04973db3f16673bb9a62598a19ba51153c09b73f3de5c061259486f3b,1,ta2r4_human,T2,Taste 2,TAS2R4,Active+Inactive,,,,,baseline
+ta2r5_human,classT2,4,299,3d31e3b60b3498f6e9509120279437b4ef45929204629ae5ee63871f4519c5fb,1,ta2r5_human,T2,Taste 2,TAS2R5,Active+Inactive,,,,,baseline
+ta2r7_human,classT2,5,318,3460ad389bb28f9be860f022797620c93199ac307b2c6e563f314c0a051db56e,1,ta2r7_human,T2,Taste 2,TAS2R7,Active+Inactive,,,,,baseline
+ta2r8_human,classT2,6,309,62d4526575810ddabe8cb03a25c11e8531ce7e9b12dcbb9eee7cf755cbaac153,1,ta2r8_human,T2,Taste 2,TAS2R8,Active+Inactive,,,,,baseline
+ta2r9_human,classT2,7,312,d8fd24b5740bcae5b7305867ada18a28ef94b0c380fb4ec4b18675b03bd658c4,1,ta2r9_human,T2,Taste 2,TAS2R9,Active+Inactive,,,,,baseline
+ta2r_human,classA_004,36,343,b21f1f7568d77ddb23a172b8a3bb4da575c8edeb865254dd2e0a84618bf90080,0,ta2r_human,A,Prostanoid,TBXA2R,Active+Inactive,,,,,baseline
+taar1_human,classA_001,36,339,35a1e025e9505e55a85a2426e204659755e97eff7ffd0ee9882b72a90c5c54ba,0,taar1_human,A,Trace amine,TAAR1,Active+Inactive,,,,,baseline
+taar2_human,,,,,,taar2_human,A,Orphan,TAAR2,Active+Inactive,,,,,review_orphan
+taar3_human,,,,,,taar3_human,A,Orphan,TAAR3P,Active+Inactive,,,,,review_orphan
+taar5_human,,,,,,taar5_human,A,Orphan,TAAR5,Active+Inactive,,,,,review_orphan
+taar6_human,,,,,,taar6_human,A,Orphan,TAAR6,Active+Inactive,,,,,review_orphan
+taar8_human,,,,,,taar8_human,A,Orphan,TAAR8,Active+Inactive,,,,,review_orphan
+taar9_human,,,,,,taar9_human,A,Orphan,TAAR9,Active+Inactive,,,,,review_orphan
+tpra1_human,,,,,,tpra1_human,Unclassified,Orphan,TPRA1,Active+Inactive,,,,,review_scope
+trfr_human,classA_002,71,398,42b191ec434758bea3a9b51bd0f09a12a08c703efe8c8bfee85cb129c721f3d8,0,trfr_human,A,Thyrotropin-releasing hormone,TRHR,Active+Inactive,,,,,baseline
+ts1r1_human,classC,12,841,d654f1e14d1aa5ec5448a815f32b6bbaf4c58ff8f58d69425a06013a0224fb11,1,ts1r1_human,C,Taste 1,TAS1R1,Active+Inactive,,,,,baseline
+ts1r2_human,classC,13,839,689ef1e39b6c1add6962586d850c17d5d35c0222aada12eb47206f84c41a137b,1,ts1r2_human,C,Taste 1,TAS1R2,Active+Inactive,,,,,baseline
+ts1r3_human,classC,14,852,741467c18af0e8951c62bdbdf8585af1aba65c51755887a5e76b59d8c50ed96e,1,ts1r3_human,C,Taste 1,TAS1R3,Active+Inactive,,,,,baseline
+tshr_human,classA_003,28,764,377efff7861ae209d13042c2ef7c2cc5a1203064478de21765fc7f915c715d8a,0,tshr_human,A,Glycoprotein hormone,TSHR,Active+Inactive,,,,,baseline
+ur2r_human,classA_002,72,389,d087ceef1b9278da30c4e4aa15657f94a18bc54ec5dd93f52a9a349a2ce314a6,0,ur2r_human,A,Urotensin,UTS2R,Active+Inactive,,,,,baseline
+v1ar_human,classA_002,73,418,9413c76d3d6f9cfc34a43bc74828513c034ad5064f7dd447b8b2b6ab48e234f6,0,v1ar_human,A,Vasopressin and oxytocin,AVPR1A,Active+Inactive,,,,,baseline
+v1br_human,classA_002,74,424,60136b71ec5806c03c0447c4f4bfdfb5903ecb6405087e3fdccd1a8e1e54e880,0,v1br_human,A,Vasopressin and oxytocin,AVPR1B,Active+Inactive,,,,,baseline
+v2r_human,classA_002,75,371,74850ff3a746768b63892fb357a9655aaf2e7ed5cd149ccbc0728915128a35ba,0,v2r_human,A,Vasopressin and oxytocin,AVPR2,Active+Inactive,,,,,baseline
+vipr1_human,classB1,14,457,95ca8f99a19d5f99a12de32cffc1ade5c6a9f12a6dfbc69880f0274abb0c4e19,0,vipr1_human,B1,VIP and PACAP,VIPR1,Active+Inactive,,,,,baseline
+vipr2_human,classB1,15,438,0fba48e413a10b67938ee506f12c365a5475d77c480219e7cc3dc0c1d2fac835,0,vipr2_human,B1,VIP and PACAP,VIPR2,Active+Inactive,,,,,baseline
+xcr1_human,classA_003,20,333,12ea8b6a5b6e0fb793f4a4e688ffccae88a24c063e43e9409bd320b24e692e10,1,xcr1_human,A,Chemokine,XCR1,Active+Inactive,,,,,baseline

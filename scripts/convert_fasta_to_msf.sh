@@ -60,7 +60,7 @@ while IFS= read -r -d '' fasta; do
 
 done < <(
     find "$BASE_DIR" \
-        -type f \
+        -type f ! -path "$BASE_DIR/*_19/*" \
         \( -iname "*.fasta" -o -iname "*.fa" -o -iname "*.fas" \) \
         -print0
 )

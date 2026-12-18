@@ -15,6 +15,7 @@ for dir in "$BASE"/*; do
     [ -d "$dir" ] || continue
 
     dataset=$(basename "$dir")
+    [[ "$dataset" == *_19 ]] && continue
     ref="$REF_BASE/${dataset}.msf"
 
     echo "$dataset"
