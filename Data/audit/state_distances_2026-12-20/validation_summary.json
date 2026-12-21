@@ -1,0 +1,31 @@
+{
+  "dataset_commit": "d0338e08f5ee8ff35850c1f28897c67b3971375c",
+  "transept_core_commit": "50ce3074a76941154fd268ef1f875d2ad65f6ff5",
+  "receptors": 220,
+  "panels": 14,
+  "state_panel_combinations": 28,
+  "states": [
+    "active",
+    "inactive"
+  ],
+  "model_count": 440,
+  "matrices": 440,
+  "index_files": 440,
+  "matrix_values": 180933216,
+  "index_values": 228432,
+  "matrix_bytes": 1443956152,
+  "index_bytes": 885750,
+  "largest_matrix_bytes": 75858078,
+  "max_abs_rounding_error_angstrom": 5e-05,
+  "validated_numbered_mappings": 440,
+  "identity_and_coverage": 1.0,
+  "previous_exact_model_hashes": 50,
+  "previous_exact_records": 75,
+  "python_version": "3.12.16",
+  "numpy_version": "2.3.5",
+  "java_version": "21.0.13.1",
+  "index_and_sequence_archive_files": 496,
+  "archive_bytes": 317891,
+  "state_evidence": "source labels plus descriptive geometry screen; not independently confirmed activation states",
+  "distribution": "Matrices generated locally; reproducible script + checksum manifest published, raw matrix CSVs not committed."
+}
