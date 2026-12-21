@@ -311,3 +311,7 @@ La inspección de las 43 topologías de tres líneas contrastó cada ID con las 
 - **12/28 completos en el nivel de archivos:** los seis paneles adicionales × active/inactive tienen topología, FASTA, PDB, matriz `_D.csv` e índice `_idx.csv` para todos los receptores.
 - **16/28 incompletos:** `classA_001`, `classA_002`, `classA_003`, `classA_004`, `classB1`, `classB2`, `classC` y `classF`, cada uno en active e inactive, tienen receptores sin PDB y/o matrices de distancia. Los índices presentes no sustituyen las matrices.
 - Esta comprobación es estática de archivos y rutas. No se ejecutó el JAR de Transept-core ni se generaron `metadata.json`; por tanto, no se declara una prueba end-to-end completada. La campaña de Transept y la congelación de v2.0.0 deben esperar a la regeneración de los derivados faltantes y la prueba real de carga.
+
+### 21/12/2026 — Revisión posterior a v2.0.0 en desarrollo
+
+Base 323fef66b2ed3e33d30196074b21cbf292fcf446. La comprobación actual sustituye el recuento anterior de paneles incompletos. Se validaron 28 paneles, 226 pares con secuencias idénticas y PDB distintos por estado. Transept-core 50ce3074a76941154fd268ef1f875d2ad65f6ff5, Java 21 y política VERIFIED cargaron y puntuaron 115/140 alineamientos estructurales y 140/140 de secuencia. Se conservaron las proyecciones previas. Los nombres, hashes, estados y valores individuales constan en scripts/state_msa/inventory.csv y scores.csv. Quedan 25 combinaciones estructurales pendientes. Esta rama no modifica el depósito v2.0.0 ni su DOI.
