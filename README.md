@@ -101,7 +101,7 @@ For transparency, the [GPCRdb model inventory collected on 18 December 2026](Dat
 | `Data/sequences/` | Panel FASTA, active inventory and receptor manifest, historical CSV, GFF3 and topology files |
 | `Data/alphafold_pdb/` and `Data/alphafold_json/` | Coordinate models and available PAE records |
 | `Data/distances/` and `Data/weights/` | Cα distances, residue indices and available confidence weights |
-| `Data/GPCRdb_reference_alignments/` | Historical full-length alignments and numbered GPCRdb reference views |
+| `Data/GPCRdb_reference_alignments/` | Full-sequence source alignments (15 panels; one partial row) and numbered GPCRdb reference views |
 | `Data/precomputed/` | Historical full-panel alignments and sequence-only controls for the six additions |
 | `Data/conditions/active/` and `Data/conditions/inactive/` | Transept data roots for the matched prediction sets of the six added panels |
 | `Data/audit/phase1/` | Input snapshots, audit records, checksums and archive inventory |
@@ -127,7 +127,9 @@ For transparency, the [GPCRdb model inventory collected on 18 December 2026](Dat
 - **Weights** (`weights/`): Auxiliary PAE-derived confidence-weight matrices retained for reproducible confidence-aware analyses and alternative scoring workflows. These matrices are not consumed by the current TM-M2StructAlign structural objective.
 
 ### Reference Alignments (`GPCRdb_reference_alignments/`)
-The full-length references at this directory level correspond to the nine historical panels. The `tm1_tm7/` and `tm1_tm7_h8/` views and their column maps cover all 15 panels. `numbered_residue_map.csv` maps their reference positions to the complete FASTA sequences. Use the views for masked evaluation of numbered residues. Full-length references for the six additional panels are pending.
+The full-sequence source FASTA alignments at this directory level cover all 15 panels: nine historical references and six new alignments retrieved from the GPCRdb REST service on 21 December 2026 (UTC). All 32 added receptor rows and 315 of 316 rows overall recover the exact benchmark amino-acid sequence when gaps are removed. The historical Class B2 alignment contains one partial row (`agrv1_human`, Q8WXG9): the current GPCRdb protein record has all 6,306 benchmark residues, whereas both the old and fresh GPCRdb alignment return exactly residues 1,246–6,306 (5,061 residues). The missing 1,245 N-terminal residues have no generic numbers. The partial row is retained for provenance but excluded from evaluation requiring exact full-sequence reference recovery; its numbered reference mapping is retained. No missing correspondences are imputed.
+
+The `tm1_tm7/` and `tm1_tm7_h8/` views and their column maps cover all 15 panels and all 316 receptors. `numbered_residue_map.csv` maps reference positions to the complete FASTA sequences. Use these numbered views for primary, masked structural-reference evaluation; full-sequence source alignments are supplementary descriptive references and are not a structural gold standard in unnumbered regions. See the [full-length acquisition and validation audit](Data/audit/phase3/full_length_2026-12-21/README.md) for source snapshots, checksums, coverage and reproducible validation.
 
 ---
 
