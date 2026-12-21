@@ -205,3 +205,8 @@ Upstream sequence, annotation, and structure resources retain their respective l
 - Precomputed outputs and execution artifacts for sequence- and structure-based aligners
 - Workflow and utility scripts for reproducible data preparation and structural-alignment experiments
 - Exact archived source snapshot: commit `75287f1da907248aa29b8fb5adf17a4c63891797`
+
+
+### Precomputed alignments for the six additional original Class A panels
+
+The [new alignment-generation audit](Data/audit/class_a_precomputed_2026-12-20/README.md) records 60/66 verified new MSAs using locally executed programs for the six added original panels (32 receptors). The historical control alignments are preserved. All accepted FASTA recover the exact input sequences; the six TM-Aligner combinations remain unexecuted due to no local runnable distribution. All ten locally available methods succeeded in the six panels. No historical objective scores or state-specific alignments are changed.

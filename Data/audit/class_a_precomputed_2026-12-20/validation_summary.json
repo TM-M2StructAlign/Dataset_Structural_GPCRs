@@ -1,0 +1,32 @@
+{
+  "verified": 60,
+  "planned": 66,
+  "per_panel": {
+    "Melatonin": 10,
+    "Nucleotide": 10,
+    "Steroid": 10,
+    "Alicarboxylic_acid": 10,
+    "Retinal": 10,
+    "Proton": 10
+  },
+  "per_method": {
+    "clustalw": 6,
+    "kalign": 6,
+    "mafft": 6,
+    "muscle5": 6,
+    "tcoffee": 6,
+    "caretta": 6,
+    "foldmason": 6,
+    "mtmalign": 6,
+    "mustang": 6,
+    "usalign": 6
+  },
+  "status": {
+    "verified": 60,
+    "not_executed": 6
+  },
+  "input_receptors": 32,
+  "input_pdbs": 32,
+  "raw_evidence_sha256": "ae4d0c69a266e2b6e2d8bd24afcac7250ea2761a8dc38f01a950dea0457d41b4",
+  "state_datasets_changed": 0
+}

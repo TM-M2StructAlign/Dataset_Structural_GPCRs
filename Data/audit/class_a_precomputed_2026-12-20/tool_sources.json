@@ -1,0 +1,116 @@
+[
+  {
+    "tool": "clustalw",
+    "url": "https://deb.debian.org/debian/pool/main/c/clustalw/clustalw_2.1+lgpl-7_amd64.deb",
+    "package": "clustalw_2.1+lgpl-7_amd64.deb",
+    "sha256": "5b8bbe8ab8372b38b9a68c3468552fa81cf562c5e76892a922a180566824cdea",
+    "bytes": 281716,
+    "status": "used",
+    "version": "2.1"
+  },
+  {
+    "tool": "kalign",
+    "url": "https://deb.debian.org/debian/pool/main/k/kalign/kalign_3.6.0-1_amd64.deb",
+    "package": "kalign_3.6.0-1_amd64.deb",
+    "sha256": "6f04f5d880237ee0ee81752bc5ec4f7e034af1183849c072d89b81715c3b4104",
+    "bytes": 233236,
+    "status": "not_used_glibc_incompatible",
+    "error": "GLIBC_2.43 not available on Debian 13",
+    "version": "3.6.0 (not used)"
+  },
+  {
+    "tool": "mafft",
+    "url": "https://deb.debian.org/debian/pool/main/m/mafft/mafft_7.525-2_amd64.deb",
+    "package": "mafft_7.525-2_amd64.deb",
+    "sha256": "f04839e60fbf8b653b1440d451a4cec0cde615b3c02d339e584568122a677b6b",
+    "bytes": 1120300,
+    "status": "used",
+    "version": "7.525"
+  },
+  {
+    "tool": "muscle",
+    "url": "https://deb.debian.org/debian/pool/main/m/muscle/muscle_5.3-2_amd64.deb",
+    "package": "muscle_5.3-2_amd64.deb",
+    "sha256": "b631e6ba8b0bb715db2a4c10c6d3fa5ec601e85eaf8732c078b8cead1fbd525d",
+    "bytes": 662876,
+    "status": "used",
+    "version": "5.3"
+  },
+  {
+    "tool": "t-coffee",
+    "url": "https://deb.debian.org/debian/pool/main/t/t-coffee/t-coffee_13.41.0.28bdc39+dfsg-4_amd64.deb",
+    "package": "t-coffee_13.41.0.28bdc39+dfsg-4_amd64.deb",
+    "sha256": "7270f510be5c524cc3170433a6d585076484a03f7fdb57023ba8269ab44f16db",
+    "bytes": 1003152,
+    "status": "used",
+    "version": "13.41.0.28bdc39"
+  },
+  {
+    "tool": "mustang",
+    "url": "https://deb.debian.org/debian/pool/main/m/mustang/mustang_3.2.4-1_amd64.deb",
+    "package": "mustang_3.2.4-1_amd64.deb",
+    "sha256": "8108cf9b708ee2487d071ea2bf2e2faecef4ac27d853f27b18ea437c2baeb7fc",
+    "bytes": 105256,
+    "status": "used",
+    "version": "3.2.4"
+  },
+  {
+    "tool": "usalign",
+    "url": "https://codeload.github.com/pylelab/USalign/tar.gz/23f14ffcf8647f2dc1c0e01043db3a7f3a661c28",
+    "package": "USalign-23f14ff.tar.gz",
+    "sha256": "2d485ac1e10ce04ce78372d4c7ea9b59567cffe3fa0463882b17bd71e9f79765",
+    "bytes": 285771,
+    "status": "used",
+    "version": "20261019 / 23f14ffcf8647f2dc1c0e01043db3a7f3a661c28"
+  },
+  {
+    "tool": "foldmason",
+    "url": "https://github.com/steineggerlab/foldmason/releases/download/4-dd3c235/foldmason-linux-avx2.tar.gz",
+    "package": "foldmason-linux-avx2.tar.gz",
+    "sha256": "7e6f6bd264defda742882ec167eedaad1185c0a83a32646b1ec83fa6c5b86f05",
+    "bytes": 53805347,
+    "status": "used",
+    "version": "4-dd3c235"
+  },
+  {
+    "tool": "mtmalign",
+    "url": "https://conda.anaconda.org/bioconda/linux-64/mtm-align-20220104-h9948957_3.tar.bz2",
+    "package": "mtm-align-20220104-h9948957_3.tar.bz2",
+    "sha256": "ab05285b5148e3c4efc4d2100731f2256f2cbcdf3bc3e2bd884dba87bcb822ed",
+    "bytes": 145707,
+    "status": "used",
+    "version": "20220104"
+  },
+  {
+    "tool": "kalign34",
+    "url": "https://deb.debian.org/debian/pool/main/k/kalign/kalign_3.4.0-1+b3_amd64.deb",
+    "package": "kalign_3.4.0-1+b3_amd64.deb",
+    "sha256": "0cd5f024f1bc310fa2cf0bbee3f63a7af26ccf458209e63d02c5f9a07aeeef43",
+    "bytes": 137788,
+    "status": "used",
+    "version": "3.4.0"
+  },
+  {
+    "tool": "caretta",
+    "url": "https://pypi.org/project/caretta/0.1.2/",
+    "package": "caretta==0.1.2",
+    "status": "used_IO_compatibility_patch",
+    "error": "ProDy 2.6.1 expects str filenames; cast Path to str for parsePDB/writePDB only",
+    "version": "0.1.2, ProDy 2.6.1; IO cast only"
+  },
+  {
+    "tool": "caretta_git",
+    "url": "https://codeload.github.com/TurtleTools/caretta/tar.gz/998125b5e0fdd5d5a85d17038ad6d8ed2c5efcbf",
+    "package": "caretta-0.2.0 source",
+    "sha256": "5266b41ff64fe88094a0ac4982376859fe88b7dd3ca2c90f7d3bbada8d8b503a",
+    "status": "not_used_incompatible_geometricus",
+    "version": "0.2.0 (not used)"
+  },
+  {
+    "tool": "tmaligner",
+    "url": "http://lms.snu.edu.in/TM-Aligner/",
+    "package": "TM-Aligner Bhat et al. 2017",
+    "status": "not_executed_no_local_distribution",
+    "version": "web server from Bhat et al. 2017"
+  }
+]
