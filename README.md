@@ -1,12 +1,12 @@
 # Human GPCR Structural Alignment Benchmark Dataset
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23243974.svg)](https://doi.org/10.5281/zenodo.23243974)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25472224.svg)](https://doi.org/10.5281/zenodo.25472224)
 
 A curated benchmark of human G protein-coupled receptor (GPCR) sequences and structural inputs for evaluating multiple sequence alignment methods, with emphasis on transmembrane-aware and structure-guided alignment.
 
 ## Dataset scope
 
-The current development dataset contains **316 human GPCR sequences across 15 panels**: nine historical panels and six additional Class A panels. The active panel inventory does not use the former artificial 19-receptor subsets.
+Version **2.0.0** contains **316 full-length human GPCR sequences across 15 panels**. Each primary panel uses its full receptor membership.
 
 | Panel | Receptors |
 |---|---:|
@@ -70,27 +70,27 @@ java -jar transept-core-<version>-jar-with-dependencies.jar run \
 
 The topology file is the authoritative source of protein identifiers, sequences and order. Its third line must contain one topology character per amino acid. Each structural distance matrix must be square and symmetric, and its index file must contain one positive residue number per matrix row. PDB files are recommended so Transept can verify sequence-to-structure mapping. Missing or malformed structural inputs cause the affected protein to be reported without usable structure; sequence/topology errors or invalid seeds can stop a run.
 
-## State-specific data readiness
+## State-specific structural data
 
-The six additional Class A panels have matched active/inactive input sets. During consolidation, missing PDBs, distance matrices, residue indices and sequence-only control alignments were installed into their Transept-standard locations. FASTA and topology files were reconciled by receptor identifier and exact sequence/topology-length checks. The active and inactive sequence/topology inputs are identical where the biological sequence set is the same; the structural coordinates and their derived distances remain state-specific.
+The 28 state-specific datasets cover 14 panels and 226 receptors with paired active- and inactive-labelled models. Each state uses its own coordinates, distance matrices and residue indices. The two states represent the same receptors and do not increase the total of 316.
 
-**Important — structural readiness is partial across the 28 state-specific datasets.** The 12 state datasets for the six additional panels (Alicarboxylic acid, Melatonin, Nucleotide, Proton, Retinal and Steroid; active and inactive) have matching topology, FASTA, PDB, distance matrix and residue-index files for every receptor. The other 16 state datasets — `classA_001`, `classA_002`, `classA_003`, `classA_004`, `classB1`, `classB2`, `classC` and `classF`, each active and inactive — still contain missing PDBs and/or distance matrices for receptors listed in their topology files. They must not be treated as structurally ready for lDDT until those files are supplied and checked. A topology file or index file alone does not establish that the lDDT structural objective can use that receptor.
+The repository contains 452 state-specific PDB files, 452 distance matrices and 452 residue-index files. The geometry-screened subset comprises 220 receptor pairs (440 models). For this subset, exclude HCAR3 and SUCR1 (Alicarboxylic acid), P2RY2 and P2RY4 (Nucleotide), and GP132 and GPR68 (Proton) in both states. Model labels and geometric screening do not independently establish experimental activation states.
 
 ## References and citation
 
 The full-sequence and numbered GPCRdb reference alignments are provided under `Data/GPCRdb_reference_alignments/`. The numbered TM1–TM7 views are intended for comparisons that require generic-numbered transmembrane positions. Reference alignments are not used as Transept optimization objectives.
 
-The previous archival release remains available:
+### Zenodo release
 
-- **Archived version:** 1.0.0
-- **Version DOI:** [10.5281/zenodo.23243974](https://doi.org/10.5281/zenodo.23243974)
-- **Concept DOI:** [10.5281/zenodo.23243973](https://doi.org/10.5281/zenodo.23243973)
+- **Version 2.0.0** · Published 21 December 2026 · [Zenodo record](https://zenodo.org/records/25472224)
+- **Version DOI** [10.5281/zenodo.25472224](https://doi.org/10.5281/zenodo.25472224)
+- **Archive** [Dataset_Structural_GPCRs_v2.0.0.zip](https://zenodo.org/records/25472224/files/Dataset_Structural_GPCRs_v2.0.0.zip?download=1) (621.0 MB)
+- **MD5** `189af7eacf07c15fca5fe3facc6f4ab0`
+- **All versions** [10.5281/zenodo.23243973](https://doi.org/10.5281/zenodo.23243973)
 
-Version 2.0.0 has not yet been deposited in Zenodo. Do not cite the candidate tree as a released v2.0.0 until a versioned GitHub release and its Zenodo record have been published and verified.
+### Recommended citation
 
-**Citation for the archived v1.0.0 dataset**
-
-Zambrano-Vega, C., Cedeño-Muñoz, J., & Nebro, A. J. (2026). *A Curated Dataset of Human GPCR Sequences, AlphaFold-Predicted Structures, Transmembrane Topologies, and Reference Alignments for Structural Bioinformatics* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.23243974
+Cedeño-Muñoz, J., Zambrano-Vega, C., & Nebro, A. J. (2026). *A Curated Dataset of Human GPCR Sequences, AlphaFold-Predicted Structures, Transmembrane Topologies, and Reference Alignments for Structural Bioinformatics* (Version 2.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25472224
 
 **Methodological predecessor**
 
@@ -98,4 +98,4 @@ Cedeño-Muñoz, J., Zambrano-Vega, C., & Nebro, A. J. (2025). TMP-M2Align: A Top
 
 ## License
 
-The archived v1.0.0 record is distributed under CC BY 4.0. Upstream sequence, annotation and structure resources retain their own terms and attribution requirements. Users must comply with the applicable upstream conditions when reusing those records.
+Version 2.0.0 is distributed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Upstream sequence, annotation and structure resources retain their own terms and attribution requirements. Users must comply with the applicable upstream conditions when reusing those records.
