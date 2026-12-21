@@ -197,7 +197,13 @@ El usuario indicó que habilitó `C:\GDrive2026\TM-MSA\Datasets` como espacio de
 - **Estado editorial de los comentarios.** R1-M2 y R1-M5 quedan incorporados en datos y manuscrito, con la ejecución Bash de los flujos migrados pendiente. R1-m1, R1-m2 y R1-m8 se documentan con los alcances de sus auditorías. R1-m3 y R1-m4 corrigen los identificadores y la afirmación de sustitución experimental. R1-m5 y R1-m6 incorporan el criterio de cobertura y correspondencia para seleccionar modelos y cadenas. R1-M1, R1-M3 y R1-M4 quedan respondidos con límites explícitos de representación, referencias completas y estados conformacionales.
 - **Antes de reenviar.** Confirmar la aprobación de autores y el alcance de publicación, congelar y depositar la versión revisada con un acceso citable, verificar estados y resolver los 11 casos estructurales, las dos topologías DeepTMHMM de Retinal, las referencias completas nuevas y los baselines del protocolo según el alcance acordado. Los borradores y la normalización se prepararon sin cambios públicos ni envío editorial.
 
-### 20/12/2026 — Verificación remota de ambas ramas master
-- Dataset_Structural_GPCRs 34e1d23a09cccc871faaae7f7605fa1e8c263a0b y TM-M2StructAlign_Dataset_paper a4fcefed09fb94e3c1cce0949f410d267822bead. El TeX incorpora 316 receptores y 15 paneles. Se cotejaron los 13 comentarios con el seguimiento y los borradores.
-- En Linux, normalize_precomputed_fasta.py --check y verify_release_candidate.py fallan por orden de rutas. Al comparar las tuplas de componentes de ruta en minúsculas en memoria ambos pasan (15 paneles, 316 secuencias, 30 referencias numeradas, 102 rutas de baselines, 94 entradas estructurales, 2477 archivos). 21 scripts pasan bash -n, sin ejecución integral. 128 alineamientos, 4078 registros, cero cambios de formato necesarios, 51 conjuntos de IDs diferentes y 9 archivos con discrepancias de secuencia entre IDs comunes.
-- Pendiente definir orden portable, resolver o delimitar discrepancias, estados, topologías y referencias según fase 7 antes de congelar versión. Sin cambios remotos.
+
+### Actualización — Topologías Retinal OPSB/OPSR — 20/12/2026
+
+- Se recibió el resultado batch de DeepTMHMM del panel Retinal (predicted_topologies.3line, aportado por el autor).
+- Se sustituyeron las entradas provisionales GPCRdb_TM1_TM7_mask de opsb_human y opsr_human por registros etiquetados DeepTMHMM_exact_sequence en Data/sequences/tmregions/Retinal_predicted_topologies.3line.
+- Se actualizaron ambas filas en Data/sequences/tmregions/topology_sources.csv. Las secuencias OPSB/OPSR conservaron sus SHA-256 originales; las longitudes secuencia/topología son 345/345 y 364/364, respectivamente, y cada topología contiene siete segmentos M.
+- Verificación posterior del archivo completo: siete registros Retinal; las siete parejas secuencia/topología tienen longitudes idénticas y siete segmentos M. Las otras cinco entradas se conservaron.
+- Evidencia de procedencia: Data/audit/phase3/sources/retinal_deeptmhmm_2026-12-20_README.md.
+- Commits en master: topologías e26dd14c9b7b86378932febfeda6e36fce50a02e; metadatos 5809d360914339a2a95a84e0366c2cc90154d84e.
+- Estado: las dos topologías provisionales quedan sustituidas. No implica por sí solo el cierre de las restantes validaciones estructurales ni la aprobación editorial.
