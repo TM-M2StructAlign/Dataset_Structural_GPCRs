@@ -1,2 +1,0 @@
-id,pdb_id,receptor_chain,model_accession,pdb_sha256,state,evidence
-agrg4_human,7WUJ,E,Q8IZF6,308a4b72c438fcdb924684e223a9c72a1b94ae9d8307a7f5c5eced849cc69bc9,active,ADGRG4 beta fragment coupled to Gs (cryo-EM 3.30 A); RCSB https://www.rcsb.org/structure/7WUJ and GPCRdb https://gpcrdb.org/structure/7WUJ

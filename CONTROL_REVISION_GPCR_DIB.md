@@ -272,3 +272,34 @@ El usuario indicó que habilitó `C:\GDrive2026\TM-MSA\Datasets` como espacio de
 - **Resultado.** 60/66 combinaciones método/panel verificadas: clustalw 6/6, kalign 6/6, mafft 6/6, muscle5 6/6, tcoffee 6/6, caretta 6/6, foldmason 6/6, mtmalign 6/6, mustang 6/6, usalign 6/6, tmaligner 0/6. Se usaron binarios/paquetes reales, versiones y comandos registrados; Caretta 0.1.2 requirió una adaptación de tipos Path→str solamente para entradas/salidas ProDy, sin cambiar la lógica del alineamiento. El reintento de MUSTANG para Nucleotide completó correctamente. TM-Aligner sigue pendiente por ausencia de ejecutable local verificado; no se enviaron secuencias a un servicio externo.
 - **Validación.** Cada FASTA aceptado tiene el conjunto exacto de IDs, secuencias sin gaps idénticas, longitud de filas uniforme y formato normalizado. Se distribuyen como `Data/precomputed/<panel>/<method>_<panel>.fasta`; no se inventaron resultados, no se reutilizó una proyección y no se calcularon objetivos ni se alteró la tabla histórica de puntuaciones.
 - **Evidencia.** `Data/audit/class_a_precomputed_2026-12-20/`: manifiesto de cada combinación, insumos y herramientas con SHA-256, logs y alineamientos brutos comprimidos, scripts de instalación/ejecución/validación, resumen y checksums. Por instrucción del autor se pospone la proyección a los conjuntos activo/inactivo; la limitación de estados en R1-M4 permanece. No se modifica Word ni LaTeX ni se publica Zenodo.
+
+---
+
+## Consolidación de estructura funcional y preparación del paquete científico — 20/12/2026
+
+**Autorización del autor:** reorganizar la estructura funcional en `master`, retirar `Data/conditions/` tras migrar sus datos definitivos y eliminar `Data/audit/` del repositorio de datos.
+
+### Reconciliación de `Data/conditions/`
+
+- Se compararon los 222 archivos de `Data/conditions/active/` e `inactive/` con las rutas funcionales de Transept.
+- 164 archivos ya tenían una copia idéntica en su ruta funcional.
+- 44 archivos no estaban en la ruta funcional y se incorporaron: PDB, matrices `_D.csv`, índices `_idx.csv` y controles precomputed.
+- 14 archivos funcionales se actualizaron con la versión de `conditions` después de verificar cobertura de receptores, igualdad de secuencia entre FASTA y topología, y longitud de anotación por residuo. Corresponden a FASTA de Alicarboxylic acid, Nucleotide y Proton, y topologías de Alicarboxylic acid, Nucleotide, Proton y Retinal, en ambos estados.
+- Las FASTA y topologías active/inactive de estos paneles fueron comprobadas como idénticas entre estados cuando la composición secuencial es la misma. No se modificaron las estructuras ni las matrices que ya estaban presentes.
+- Tras la migración se retiró `Data/conditions/`; sus datos definitivos permanecen en las carpetas funcionales de `Data/`.
+
+### Retirada de `Data/audit/`
+
+- Se comprobó que los PDB y matrices de OPSR de la zona `unassigned` ya tienen copias idénticas en `Data/alphafold_pdb/Retinal/` y `Data/distances/Retinal/`; su secuencia también está en el FASTA funcional de Retinal.
+- Los datos finales de los seis paneles nuevos se reconciliaron desde `conditions`; las demás entradas de audit corresponden a snapshots, candidatos históricos, manifiestos, scripts, logs, validaciones o pilotos no incorporados al benchmark activo.
+- Se eliminó `Data/audit/` de la rama `master` conforme a la autorización del autor. La carpeta no forma parte del paquete de datos de Zenodo.
+
+### Verificación de compatibilidad Transept
+
+Se contrastó el árbol con las convenciones de Transept-core: `sequences/tmregions/<dataset>_predicted_topologies.3line`, `alphafold_pdb/<dataset>/<id>.pdb`, `distances/<dataset>/<id>_D.csv`, `distances/<dataset>/<id>_idx.csv` y `precomputed/<dataset>/*.fasta`. Los 12 conjuntos state-specific de los seis paneles añadidos tienen cobertura de PDB, matriz e índice para los IDs de sus topologías tras la migración.
+
+**Pendiente y no debe declararse cerrado:** la inspección de otras topologías state-specific y de algunos paneles históricos muestra receptores sin matrices de distancia y/o PDB. La verificación realizada aquí es estática de rutas y cobertura de archivos; no equivale a una ejecución end-to-end del JAR de Transept-core. Se requiere completar esos derivados y ejecutar pruebas reales con `metadata.json` antes de congelar v2.0.0.
+
+### Decisión editorial
+
+No se ha modificado el manuscrito Word ni LaTeX en esta actividad. No se ha creado un GitHub Release ni un depósito Zenodo nuevo. La versión v2.0.0 permanece como candidata hasta completar las pruebas pendientes y la revisión científica final.

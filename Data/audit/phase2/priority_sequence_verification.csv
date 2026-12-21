@@ -1,4 +1,0 @@
-id,uniprot,gpcrdb_length,benchmark_length,benchmark_start,benchmark_end,pdb_seqres_equal,gpcrdb_sequence_sha256,source_url
-cml2_human,P46091,355,355,1,355,true,d9e7cf6b4175eb00622d06718e441279883b76913e6e65793c5632f6d4c9eddc,https://gpcrdb.org/protein/cml2_human/
-mchr1_human,Q99705,353,422,70,422,true,9f42fc1aa2a3da7995836475cdd401e9911a26c7aba9aab1672188740a0ff14e,https://gpcrdb.org/protein/mchr1_human/
-npy6r_human,Q99463,290,290,1,290,true,214eb7d37e8c87250b2ceda072ff4c8c6b3835bedc2f4db100f3844028655c1e,https://gpcrdb.org/protein/npy6r_human/

@@ -1,8 +1,0 @@
-panel,cohort,receptors,center,method,relative_file
-Alicarboxylic_acid,full,5,hcar1_human,center_star_BLOSUM62_gap8,sequence_controls/full/control_center_star_Alicarboxylic_acid.fasta
-Melatonin,full,2,mtr1a_human,center_star_BLOSUM62_gap8,sequence_controls/full/control_center_star_Melatonin.fasta
-Nucleotide,full,12,aa1r_human,center_star_BLOSUM62_gap8,sequence_controls/full/control_center_star_Nucleotide.fasta
-Proton,full,4,gp132_human,center_star_BLOSUM62_gap8,sequence_controls/full/control_center_star_Proton.fasta
-Retinal,full,7,opn3_human,center_star_BLOSUM62_gap8,sequence_controls/full/control_center_star_Retinal.fasta
-Retinal,paired,6,opn3_human,center_star_BLOSUM62_gap8,sequence_controls/paired/control_center_star_Retinal.fasta
-Steroid,full,2,gpbar_human,center_star_BLOSUM62_gap8,sequence_controls/full/control_center_star_Steroid.fasta

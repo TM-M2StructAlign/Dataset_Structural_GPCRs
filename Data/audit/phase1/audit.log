@@ -1,6 +1,0 @@
-agrv1_human agrv1_human 6306 0 False
-crfr1_human crhr1_human 415 415 True
-crfr2_human crhr2_human 411 411 True
-gp158_human mglyr_human 1215 0 False
-mchr1_human mchr1_human 422 353 False
-[['classA_001', '001_001', 36, 339, 590, 19, True, True, True], ['classA_002', '001_002', 76, 290, 757, 19, True, True, True], ['classA_003', '001_003', 30, 333, 764, 19, False, True, True], ['classA_004', '001_004', 36, 300, 488, 19, True, True, True], ['classB1', '002', 15, 411, 593, 0, 'NA', 'NA', 'NA'], ['classB2', '003', 33, 457, 6306, 19, False, True, True], ['classC', '004', 22, 345, 2367, 19, True, True, True], ['classF', '006', 11, 537, 787, 0, 'NA', 'NA', 'NA'], ['classT2', '009', 25, 291, 338, 19, True, True, True]] Counter({'Nucleotide': 12, 'Retinal': 7, 'Alicarboxylic acid': 5, 'Proton': 4, 'Steroid': 2, 'Melatonin': 2}) Counter({'review_scope': 412, 'baseline': 279, 'review_orphan': 76, 'candidate': 32, 'check_identifier_or_model': 5})
