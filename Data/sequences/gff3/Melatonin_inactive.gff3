@@ -1,0 +1,34 @@
+##gff-version 3
+# Derived from the exact matched-state DeepTMHMM 3line; 1-based inclusive coordinates.
+##sequence-region mtr1a_human 1 350
+mtr1a_human	DeepTMHMM	outside	1	24	.	.	.	ID=mtr1a_human.region1;Topology=O
+mtr1a_human	DeepTMHMM	transmembrane_polypeptide_region	25	54	.	.	.	ID=mtr1a_human.region2;Topology=M
+mtr1a_human	DeepTMHMM	inside	55	60	.	.	.	ID=mtr1a_human.region3;Topology=I
+mtr1a_human	DeepTMHMM	transmembrane_polypeptide_region	61	89	.	.	.	ID=mtr1a_human.region4;Topology=M
+mtr1a_human	DeepTMHMM	outside	90	96	.	.	.	ID=mtr1a_human.region5;Topology=O
+mtr1a_human	DeepTMHMM	transmembrane_polypeptide_region	97	130	.	.	.	ID=mtr1a_human.region6;Topology=M
+mtr1a_human	DeepTMHMM	inside	131	140	.	.	.	ID=mtr1a_human.region7;Topology=I
+mtr1a_human	DeepTMHMM	transmembrane_polypeptide_region	141	165	.	.	.	ID=mtr1a_human.region8;Topology=M
+mtr1a_human	DeepTMHMM	outside	166	182	.	.	.	ID=mtr1a_human.region9;Topology=O
+mtr1a_human	DeepTMHMM	transmembrane_polypeptide_region	183	216	.	.	.	ID=mtr1a_human.region10;Topology=M
+mtr1a_human	DeepTMHMM	inside	217	230	.	.	.	ID=mtr1a_human.region11;Topology=I
+mtr1a_human	DeepTMHMM	transmembrane_polypeptide_region	231	263	.	.	.	ID=mtr1a_human.region12;Topology=M
+mtr1a_human	DeepTMHMM	outside	264	271	.	.	.	ID=mtr1a_human.region13;Topology=O
+mtr1a_human	DeepTMHMM	transmembrane_polypeptide_region	272	298	.	.	.	ID=mtr1a_human.region14;Topology=M
+mtr1a_human	DeepTMHMM	inside	299	350	.	.	.	ID=mtr1a_human.region15;Topology=I
+##sequence-region mtr1b_human 1 362
+mtr1b_human	DeepTMHMM	outside	1	37	.	.	.	ID=mtr1b_human.region1;Topology=O
+mtr1b_human	DeepTMHMM	transmembrane_polypeptide_region	38	67	.	.	.	ID=mtr1b_human.region2;Topology=M
+mtr1b_human	DeepTMHMM	inside	68	73	.	.	.	ID=mtr1b_human.region3;Topology=I
+mtr1b_human	DeepTMHMM	transmembrane_polypeptide_region	74	102	.	.	.	ID=mtr1b_human.region4;Topology=M
+mtr1b_human	DeepTMHMM	outside	103	109	.	.	.	ID=mtr1b_human.region5;Topology=O
+mtr1b_human	DeepTMHMM	transmembrane_polypeptide_region	110	143	.	.	.	ID=mtr1b_human.region6;Topology=M
+mtr1b_human	DeepTMHMM	inside	144	153	.	.	.	ID=mtr1b_human.region7;Topology=I
+mtr1b_human	DeepTMHMM	transmembrane_polypeptide_region	154	178	.	.	.	ID=mtr1b_human.region8;Topology=M
+mtr1b_human	DeepTMHMM	outside	179	195	.	.	.	ID=mtr1b_human.region9;Topology=O
+mtr1b_human	DeepTMHMM	transmembrane_polypeptide_region	196	229	.	.	.	ID=mtr1b_human.region10;Topology=M
+mtr1b_human	DeepTMHMM	inside	230	243	.	.	.	ID=mtr1b_human.region11;Topology=I
+mtr1b_human	DeepTMHMM	transmembrane_polypeptide_region	244	276	.	.	.	ID=mtr1b_human.region12;Topology=M
+mtr1b_human	DeepTMHMM	outside	277	284	.	.	.	ID=mtr1b_human.region13;Topology=O
+mtr1b_human	DeepTMHMM	transmembrane_polypeptide_region	285	311	.	.	.	ID=mtr1b_human.region14;Topology=M
+mtr1b_human	DeepTMHMM	inside	312	362	.	.	.	ID=mtr1b_human.region15;Topology=I

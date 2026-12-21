@@ -1,4 +1,0 @@
-*.csv text eol=lf
-*.pdb text eol=lf
-*.fasta text eol=lf
-*.3line text eol=lf

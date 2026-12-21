@@ -1,0 +1,16 @@
+Data/distances/*_active/*.csv text eol=lf
+Data/alphafold_pdb/*_active/*.pdb text eol=lf
+Data/sequences/fasta/*_active.fasta text eol=lf
+Data/sequences/tmregions/*_active_predicted_topologies.3line text eol=lf
+Data/sequences/gff3/*_active.gff3 text eol=lf
+Data/GPCRdb_reference_alignments/**/*_active.fasta text eol=lf
+Data/GPCRdb_reference_alignments/**/*_active.columns.csv text eol=lf
+Data/precomputed/*_active/*.fasta text eol=lf
+Data/distances/*_inactive/*.csv text eol=lf
+Data/alphafold_pdb/*_inactive/*.pdb text eol=lf
+Data/sequences/fasta/*_inactive.fasta text eol=lf
+Data/sequences/tmregions/*_inactive_predicted_topologies.3line text eol=lf
+Data/sequences/gff3/*_inactive.gff3 text eol=lf
+Data/GPCRdb_reference_alignments/**/*_inactive.fasta text eol=lf
+Data/GPCRdb_reference_alignments/**/*_inactive.columns.csv text eol=lf
+Data/precomputed/*_inactive/*.fasta text eol=lf
