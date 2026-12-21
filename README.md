@@ -44,7 +44,7 @@ The `Data/` directory is the Transept data root. Dataset names are the stems use
 | `Data/alphafold_json/` | Available AlphaFold confidence/PAE records |
 | `Data/weights/` | Auxiliary confidence-derived weights |
 
-For a state-stratified dataset, the dataset name includes the suffix `_active` or `_inactive`. The same name must be used consistently across the topology filename, PDB directory, distance directory and precomputed directory. Sequence and topology inputs are kept in the functional `sequences/` directories; no parallel `conditions/` tree is required.
+For a state-stratified dataset, the dataset name includes the suffix `_active` or `_inactive`. The same name must be used consistently across the topology filename, PDB directory, distance directory and precomputed directory. Sequence and topology inputs are kept directly in the functional `sequences/` directories.
 
 ### Transept naming convention
 
@@ -72,7 +72,7 @@ The topology file is the authoritative source of protein identifiers, sequences 
 
 ## State-specific data readiness
 
-The six additional Class A panels have matched active/inactive input sets. During the consolidation of the former `Data/conditions/` tree, missing PDBs, distance matrices, residue indices and sequence-only control alignments were installed into their Transept-standard locations. FASTA and topology files were reconciled by receptor identifier and exact sequence/topology-length checks. The active and inactive sequence/topology inputs are identical where the biological sequence set is the same; the structural coordinates and their derived distances remain state-specific.
+The six additional Class A panels have matched active/inactive input sets. During consolidation, missing PDBs, distance matrices, residue indices and sequence-only control alignments were installed into their Transept-standard locations. FASTA and topology files were reconciled by receptor identifier and exact sequence/topology-length checks. The active and inactive sequence/topology inputs are identical where the biological sequence set is the same; the structural coordinates and their derived distances remain state-specific.
 
 **Important — structural readiness is partial across the 28 state-specific datasets.** The 12 state datasets for the six additional panels (Alicarboxylic acid, Melatonin, Nucleotide, Proton, Retinal and Steroid; active and inactive) have matching topology, FASTA, PDB, distance matrix and residue-index files for every receptor. The other 16 state datasets — `classA_001`, `classA_002`, `classA_003`, `classA_004`, `classB1`, `classB2`, `classC` and `classF`, each active and inactive — still contain missing PDBs and/or distance matrices for receptors listed in their topology files. They must not be treated as structurally ready for lDDT until those files are supplied and checked. A topology file or index file alone does not establish that the lDDT structural objective can use that receptor.
 
