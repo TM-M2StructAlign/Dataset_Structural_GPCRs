@@ -303,3 +303,11 @@ Se contrastó el árbol con las convenciones de Transept-core: `sequences/tmregi
 ### Decisión editorial
 
 No se ha modificado el manuscrito Word ni LaTeX en esta actividad. No se ha creado un GitHub Release ni un depósito Zenodo nuevo. La versión v2.0.0 permanece como candidata hasta completar las pruebas pendientes y la revisión científica final.
+
+### Resultado detallado de verificación estática de Transept — 20/12/2026
+
+La inspección de las 43 topologías de tres líneas contrastó cada ID con las rutas que Transept-core usa. Resultado para los 28 conjuntos state-specific:
+
+- **12/28 completos en el nivel de archivos:** los seis paneles adicionales × active/inactive tienen topología, FASTA, PDB, matriz `_D.csv` e índice `_idx.csv` para todos los receptores.
+- **16/28 incompletos:** `classA_001`, `classA_002`, `classA_003`, `classA_004`, `classB1`, `classB2`, `classC` y `classF`, cada uno en active e inactive, tienen receptores sin PDB y/o matrices de distancia. Los índices presentes no sustituyen las matrices.
+- Esta comprobación es estática de archivos y rutas. No se ejecutó el JAR de Transept-core ni se generaron `metadata.json`; por tanto, no se declara una prueba end-to-end completada. La campaña de Transept y la congelación de v2.0.0 deben esperar a la regeneración de los derivados faltantes y la prueba real de carga.
