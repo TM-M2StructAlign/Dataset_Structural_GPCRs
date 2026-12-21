@@ -51,7 +51,7 @@ def run(task):
  (w/'list').write_text(''.join(x+'\n' for x in files))
  cmd,out={'foldmason':(['foldmason/bin/foldmason','easy-msa',*files,'f','tmp','--threads','1'],'f_aa.fa'),
  'mustang':(['mu/usr/bin/mustang','-i',*files,'-o','m','-F','fasta','-s','OFF'],'m.afasta'),
- 'mtmalign':(['mTM-align-code/src/mTM-align','-i','list'],'mTM_result/result.fasta'),
+ 'mtmalign':([os.environ.get('MTM_BINARY','mTM-align-code/src/mTM-align'),'-i','list'],'mTM_result/result.fasta'),
  'usalign':(['USalign-master/USalign','-dir','./','list','-mm','4','-outfmt','1'],'u.fa'),
  'caretta':(['env/bin/python',str(R/'care.py'),*files],'c.fa')}[a]
  cmd[0]=str(R/cmd[0]);dest=D/f'precomputed/{n}/{a}_{n}.fasta'

@@ -21,3 +21,13 @@ Set CP to compiled Transept-core classes and runtime dependencies. Run with JDK 
     java -Xmx2400m -cp ".:$CP" Verify $(basename -a work/Data/alphafold_pdb/*active) > results.csv
 
 Verify.java checks existing files only. Confirm all 280 unique combinations and match hashes before treating the collection as complete.
+
+For classA_001_active, mTM-align was terminated during downstream output processing. Its complete result.fasta had already been closed before the MSTA summary (TMM.cpp, save_seq). All 33 records and 3,834 alignment columns passed FASTA validation. No superimposed coordinate files from this attempt are distributed.
+
+For memory-limited reruns, release each distance matrix after computing its score matrix, skip writing pairwise coordinates and stop after closing the final FASTA. The alignment equations and output writer are unchanged. The modified binary reproduced the original aligned sequences exactly for Melatonin_active and Nucleotide_inactive.
+
+    cp -r mTM-align-code low
+    python lowmem.py
+    make -B -C low/src
+    python lowtest.py
+    MTM_BINARY=low/src/mTM-align python resume.py 1 mtmalign
