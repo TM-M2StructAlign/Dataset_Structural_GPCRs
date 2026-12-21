@@ -63,7 +63,7 @@ def run(task):
  try:
   (w/out).unlink(missing_ok=True)
   with (w/'stdout').open('w') as o,(w/'stderr').open('w') as e:
-   sp.run(cmd,cwd=w,stdout=o,stderr=e,check=True,timeout=7200,env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',NUMBA_NUM_THREADS='1'))
+   sp.run(cmd,cwd=w,stdout=o,stderr=e,check=True,timeout=172800,env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',NUMBA_NUM_THREADS='1'))
   if a=='usalign':(w/out).write_text((w/'stdout').read_text().split('#')[0])
   v=read(w/out);check(v,q)
   dest.write_text(''.join(f'>{i}\n{v[i]}\n' for i in q))
