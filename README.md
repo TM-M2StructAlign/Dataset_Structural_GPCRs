@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23243974.svg)](https://doi.org/10.5281/zenodo.23243974)
 
-This repository provides a comprehensive benchmark dataset for the evaluation of **multiple sequence alignment (MSA) methods**, with a particular emphasis on **structure-aware and transmembrane-aware alignment of G protein-coupled receptors (GPCRs)**.
+This repository provides a targeted benchmark dataset for the evaluation of **multiple sequence alignment (MSA) methods**, with a particular emphasis on **structure-aware and transmembrane-aware alignment of G protein-coupled receptors (GPCRs)**.
 
 The dataset integrates **sequence data, AlphaFold2-predicted structures, distance matrices, transmembrane region annotations, reference alignments**, and **processed alignment results** obtained from multiple software tools.
 
@@ -70,6 +70,27 @@ The local candidate contains 316 human receptor sequences in 15 panels. The nine
 | **Total** | **316** |
 
 [The panel inventory](Data/sequences/panel_inventory.csv) records counts and FASTA hashes. [The sequence manifest](Data/sequences/manifest.csv) records the ordered receptors and sequence hashes. [The Phase 1 audit](Data/audit/phase1/README.md) documents source snapshots, unresolved groups and reproducibility. The seven reduced panels and their original artifacts are available in the archived release.
+
+---
+
+## Inclusion and exclusion criteria
+
+The candidate is a **targeted benchmark**, not an exhaustive census of human GPCRs. Its purpose is to support reproducible sequence-, topology- and structure-aware alignment comparisons within the selected biological panels.
+
+**Inclusion.** Human receptor sequences belonging to the nine historical panels or six selected additional Class A groups (Melatonin, Nucleotide, Steroid, Alicarboxylic acid, Retinal and Proton). The 284 historical sequences and 32 additions form 15 panels (316 unique receptor identifiers). Membership is defined by the [active sequence manifest](Data/sequences/manifest.csv), and no artificial 19-receptor subsets are used in the active benchmark. Eligibility for analyses that require structural coordinates, matched activation states or numbered reference positions is assessed separately using the corresponding metadata.
+
+**Exclusion.** The following groups are outside the scope of the current panel design:
+
+| GPCRdb group | Rationale |
+| --- | --- |
+| Class A Orphan | Integration requires an individual assessment of receptor classification and grouping by sequence homology rather than treating this heterogeneous category as a single alignment panel. |
+| O1 and O2 (olfactory) | Distinct receptor classes outside the Class A expansion; dedicated olfactory panels would need to be defined. |
+| V1 (vomeronasal) | Outside the selected panel design. |
+| Unclassified | Classification requires clarification before assignment to biologically defined panels. |
+
+These are scope decisions, not claims that the excluded receptors lack sequences, structural models or biological relevance. Orphan status is not a general exclusion criterion: seven receptors assigned to Class C Orphan in the archived GPCRdb model inventory are retained in Class C. The exclusion of Class A Orphan must therefore not be interpreted as exclusion of all orphan GPCRs.
+
+For transparency, the [GPCRdb model inventory collected on 18 December 2026](Data/audit/phase1/models.tsv), cross-checked by unique receptor identifier against the active sequence manifest, contains 76 Class A Orphan, 57 O1, 350 O2 and five unclassified entries not represented in the active panels. The seven Class C Orphan identifiers are represented. These counts describe the archived model inventory, not a complete or current human GPCR census; V1 is outside that inventory and is not quantified here. Results on these 15 panels should not be generalized to the excluded groups without further validation.
 
 ---
 
