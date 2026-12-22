@@ -4,6 +4,10 @@
 
 A curated benchmark of human G protein-coupled receptor (GPCR) sequences and structural inputs for evaluating multiple sequence alignment methods, with emphasis on transmembrane-aware and structure-guided alignment.
 
+## Post-v2.0.0 working revision
+
+State-specific seed alignments are being added incrementally. The [inventory](scripts/state_msa/inventory.csv) lists verified and pending combinations. See the [reproduction notes](scripts/state_msa/README.md) and [individual evaluations](scripts/state_msa/scores.csv). These additions are not part of the archived v2.0.0 release.
+
 ## Dataset scope
 
 Version **2.0.0** contains **316 full-length human GPCR sequences across 15 panels**. Each primary panel uses its full receptor membership.

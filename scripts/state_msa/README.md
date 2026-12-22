@@ -1,6 +1,6 @@
 # State-specific alignments after v2.0.0
 
-This development branch tracks 28 panels (226 receptors in each state). The Zenodo DOI in the root README refers only to v2.0.0. Existing projections are retained. Files in Data/precomputed/<panel>/<method>_<panel>.fasta use the same IDs and ungapped sequences as the panel FASTA. Sequence methods are projections from the parent panel with all-gap columns removed. The structural methods run separately on each state's PDB files.
+This post-v2.0.0 revision tracks 28 panels (226 receptors in each state). The Zenodo DOI in the root README refers only to v2.0.0. Existing projections are retained. Files in Data/precomputed/<panel>/<method>_<panel>.fasta use the same IDs and ungapped sequences as the panel FASTA. Sequence methods are projections from the parent panel with all-gap columns removed. The structural methods run separately on each state's PDB files.
 
 The inventory lists all 280 combinations. Pending cells have no output hash. Scores in scores.csv are individual seed evaluations with Transept-core 50ce3074a76941154fd268ef1f875d2ad65f6ff5, Java 21, VERIFIED mapping, without repair or optimization. Only matching file hashes are counted. These values do not establish algorithm superiority.
 
@@ -13,7 +13,7 @@ Use Debian x86-64 with AVX2, Python 3.12 and a C++ compiler. Copy this directory
     python resume.py 2 foldmason mtmalign usalign mustang
     env/bin/python resume.py 1 caretta
 
-The download checksums are mandatory. The upstream USalign master URL may change. Use the matching archive. For a continuation, overlay the branch Data directory onto work/Data before running resume.py. Existing outputs are checked and skipped. Caretta 0.1.2 uses a wrapper flattening single-column weights before scalar addition. The first six two-receptor runs used the original wrapper. The requirements file records the original checkpoint environment. See resume-environment.txt for the continuation.
+The download checksums are mandatory. The upstream USalign master URL may change. Use the matching archive. For a continuation, overlay the updated Data directory onto work/Data before running resume.py. Existing outputs are checked and skipped. Caretta 0.1.2 uses a wrapper flattening single-column weights before scalar addition. The first six two-receptor runs used the original wrapper. The requirements file records the original checkpoint environment. See resume-environment.txt for the continuation.
 
 Set CP to compiled Transept-core classes and runtime dependencies. Run with JDK 21.
 
@@ -31,3 +31,5 @@ For memory-limited reruns, release each distance matrix after computing its scor
     make -B -C low/src
     python lowtest.py
     MTM_BINARY=low/src/mTM-align python resume.py 1 mtmalign
+
+The memory-limited build was used for classA_002_active. See lowmem.py for the exact source changes.
