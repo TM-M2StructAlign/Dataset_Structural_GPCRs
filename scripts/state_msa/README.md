@@ -32,4 +32,4 @@ For memory-limited reruns, release each distance matrix after computing its scor
     python lowtest.py
     MTM_BINARY=low/src/mTM-align python resume.py 1 mtmalign
 
-The memory-limited build was used for classA_002_active. See lowmem.py for the exact source changes.
+The memory-limited build was used for classA_002_active and classA_002_inactive. See lowmem.py for the exact source changes.
